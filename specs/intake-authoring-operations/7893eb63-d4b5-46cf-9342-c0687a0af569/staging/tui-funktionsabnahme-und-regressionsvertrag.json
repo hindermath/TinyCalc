@@ -1,0 +1,201 @@
+{
+  "schemaVersion": "2.0",
+  "documentType": "IntakeReceipt",
+  "receiptId": "9130557d-8b18-45a0-a614-7569f2af409a",
+  "intakeId": "40e85866-18d3-4cc8-b667-a1de8da44b10",
+  "generator": {
+    "preset": "intake-authoring-governance",
+    "version": "0.3.14"
+  },
+  "createdAt": "2026-11-30T21:23:13Z",
+  "operation": {
+    "operationId": "7893eb63-d4b5-46cf-9342-c0687a0af569",
+    "type": "Update",
+    "authorityEvidence": "Thorsten explicitly approved PLEASE IMPLEMENT THIS PLAN: renew all 13 receipt lineages and six assessed source bindings, preserve every intake identity, target byte, historical acceptance, series order/status, 13 targets/4 roots/9 dependencies; validate transactionally, supersede the review, perform separate Series review and Feature 007 Analyze. Local governance only: no product implementation, package/build/test/restore, commit, push or PR. Exclude sheet.mcalc.json."
+  },
+  "status": "ReadyForReview",
+  "target": {
+    "path": "requirements/intakes/active/Lastenheft_TUI-Funktionsabnahme-und-Regressionsvertrag.md",
+    "normalizedSha256": "c07016800b9e02e56f123ed6af187d0b5fedd22c1689a1b8909fcc6e8f70c6ac"
+  },
+  "sources": [
+    {
+      "sourceId": "SRC001",
+      "order": 1,
+      "kind": "File",
+      "label": "First binding source: byte-identical immediate predecessor intake / Bytegleicher unmittelbarer Intake-Vorgaenger",
+      "location": "Repository",
+      "path": "requirements/intakes/history/20261130-receipt-lineage-repair/Lastenheft_TUI-Funktionsabnahme-und-Regressionsvertrag.md",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "c07016800b9e02e56f123ed6af187d0b5fedd22c1689a1b8909fcc6e8f70c6ac",
+      "gitBlob": "N/A",
+      "proofBoundary": "Strict UTF-8 normalized SHA-256; byte-preserved historical input, no product acceptance / Byteerhaltener historischer Eingang, keine Produktabnahme."
+    },
+    {
+      "sourceId": "SRC002",
+      "order": 2,
+      "kind": "File",
+      "label": "Frozen predecessor receipt retains complete historical provenance / Eingefrorenes Vorgaenger-Receipt bewahrt Herkunft",
+      "location": "Repository",
+      "path": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/predecessors/tui-funktionsabnahme-und-regressionsvertrag.json",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "3e97b80460dc39071b7742a2f1ed9066f78b81cd35948dbb218449c3ead92b6f",
+      "gitBlob": "N/A",
+      "proofBoundary": "Strict UTF-8 normalized SHA-256; byte-preserved historical input, no product acceptance / Byteerhaltener historischer Eingang, keine Produktabnahme."
+    },
+    {
+      "sourceId": "SRC003",
+      "order": 3,
+      "kind": "File",
+      "label": "First binding source: byte-identical predecessor intake",
+      "location": "Repository",
+      "path": "requirements/intakes/history/20261104-model-routing-readme-source-renewal/Lastenheft_TUI-Funktionsabnahme-und-Regressionsvertrag.md",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "c07016800b9e02e56f123ed6af187d0b5fedd22c1689a1b8909fcc6e8f70c6ac",
+      "gitBlob": "N/A",
+      "proofBoundary": "Strict UTF-8 normalized SHA-256; source adoption is not product conformance / Quellenbindung ist keine Produktkonformitaet."
+    },
+    {
+      "sourceId": "SRC004",
+      "order": 4,
+      "kind": "File",
+      "label": "Byte-identical prior receipt preserves historical source context",
+      "location": "Repository",
+      "path": "specs/intake-authoring-receipts/history/tui-funktionsabnahme-und-regressionsvertrag.20261104-model-routing-readme-source-renewal.json",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "b64e1a98a4bef81112c6cb9a41068e847678f22848871663f41decbd89507131",
+      "gitBlob": "N/A",
+      "proofBoundary": "Strict UTF-8 normalized SHA-256; source adoption is not product conformance / Quellenbindung ist keine Produktkonformitaet."
+    },
+    {
+      "sourceId": "SRC005",
+      "order": 5,
+      "kind": "File",
+      "label": "Explicitly approved README renewal after Model Routing Governance 0.2.3 documentation change; no intake requirement change",
+      "location": "Repository",
+      "path": "README.md",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "9fe90cea82e36f1ad62dddde08536ef29643a765f0530aae5caaebe4ae7f0cd3",
+      "gitBlob": "N/A",
+      "proofBoundary": "Strict UTF-8 normalized SHA-256; source adoption is not product conformance / Quellenbindung ist keine Produktkonformitaet."
+    }
+  ],
+  "profile": "level2-lastenheft",
+  "languagePolicy": "GermanFirstEnglishSecond",
+  "decisions": [
+    {
+      "id": "IAD001",
+      "status": "Answered",
+      "question": "Which serial order governs functional acceptance, accessibility, and rename?",
+      "answer": "Functional acceptance follows migration; accessibility follows functional acceptance; rename follows accessibility.",
+      "evidence": "Prior intake plus explicit user decision."
+    },
+    {
+      "id": "IAD002",
+      "status": "Answered",
+      "question": "Which recurring regression policy is required?",
+      "answer": "Every pull request and push runs the full automated active contract; major, unclear, dependency, rename, and release impact runs the complete evidence matrix.",
+      "evidence": "Explicit user decision."
+    },
+    {
+      "id": "IAD003",
+      "status": "Answered",
+      "question": "How are dependency versions represented?",
+      "answer": "Requirements remain version-neutral while execution resolves and records the current approved repository pin.",
+      "evidence": "Explicit user decision."
+    },
+    {
+      "id": "IAD004",
+      "status": "Answered",
+      "question": "Where is the current-product baseline fixed?",
+      "answer": "The complete baseline is binding inside the intake and may only be extended during specification.",
+      "evidence": "Explicit user selection: baseline in the intake."
+    },
+    {
+      "id": "IAD005",
+      "status": "Answered",
+      "question": "How are documentation conflicts treated?",
+      "answer": "Substantive advertised behaviour remains contracted; clear syntax, typo, and grid mistakes are documentation defects.",
+      "evidence": "Approved consolidation plan."
+    }
+  ],
+  "openDecisionIds": [],
+  "questionCount": 5,
+  "agentSurface": {
+    "specifyCanonicalId": "speckit.specify",
+    "specifyInvocation": "$speckit-specify",
+    "autonomousCanonicalId": "speckit.autonomous",
+    "autonomousInvocation": "$speckit-autonomous"
+  },
+  "deliveryAuthority": "LocalImplementation",
+  "authorityEvidence": "LocalImplementation boundary only; this repair grants no product execution, commit, push, PR, merge or follow-on feature authority.",
+  "promptState": "Enabled",
+  "provenanceMode": "Supersession",
+  "supersedes": {
+    "targetNormalizedSha256": "c07016800b9e02e56f123ed6af187d0b5fedd22c1689a1b8909fcc6e8f70c6ac",
+    "archiveTargetPath": "requirements/intakes/history/20261130-receipt-lineage-repair/Lastenheft_TUI-Funktionsabnahme-und-Regressionsvertrag.md",
+    "receiptPath": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/predecessors/tui-funktionsabnahme-und-regressionsvertrag.json",
+    "archiveReceiptPath": "specs/intake-authoring-receipts/history/tui-funktionsabnahme-und-regressionsvertrag.20261130-receipt-lineage-repair.json",
+    "receiptNormalizedSha256": "3e97b80460dc39071b7742a2f1ed9066f78b81cd35948dbb218449c3ead92b6f"
+  },
+  "legacyAdoption": {
+    "priorTargetNormalizedSha256": "N/A",
+    "evidenceType": "N/A",
+    "priorGitBlob": "N/A"
+  },
+  "updateAuthorized": true,
+  "updateAuthorityEvidence": "Thorsten explicitly approved PLEASE IMPLEMENT THIS PLAN: renew all 13 receipt lineages and six assessed source bindings, preserve every intake identity, target byte, historical acceptance, series order/status, 13 targets/4 roots/9 dependencies; validate transactionally, supersede the review, perform separate Series review and Feature 007 Analyze. Local governance only: no product implementation, package/build/test/restore, commit, push or PR. Exclude sheet.mcalc.json.",
+  "series": {
+    "seriesId": "5b4523b4-d946-4091-9cbc-11825af94332",
+    "manifestPath": "requirements/intakes/series/tinycalc-delivery/manifest.json",
+    "order": 3,
+    "role": "OrderedMember",
+    "supersedesIntakeIds": []
+  },
+  "nextAction": "$speckit-intake-review requirements/intakes/active/Lastenheft_TUI-Funktionsabnahme-und-Regressionsvertrag.md"
+}

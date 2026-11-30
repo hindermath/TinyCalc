@@ -650,6 +650,14 @@ runtime evidence.*
 | 2026-11-03 | Model Routing Governance 0.2.3 | UpdateRequired: hashgebundenes Release mit strukturiertem Harness-Rückkanal und kanonischem Adapterpfad, ein Preset aktualisiert, andere 13 erhalten; vollständige Resolver-Ressourcen und Root-/Preset-Parität geprüft. Keine Modellaufrufe oder Profilmigration. / Hash-bound release with structured harness result transport and canonical adapter path, one preset updated, other 13 preserved; complete runtime closure and root/preset parity verified. No inference or profile migration. [Evidence](maintenance/model-routing-v023-installation.md). |
 | 2026-11-05 | Model Routing 0.2.6 und Autonomous Run 0.4.10 | N/A | N/A | N/A | UpdateRequired: zwei hashgebundene Presets installiert, andere zwölf erhalten; Matrix, Payloads und lokale Verträge grün. Keine Modellaufrufe oder Profilmigration. / Two hash-bound presets installed, other twelve preserved; matrix, payload and local contracts passed. No model calls or profile migration. [Evidence](maintenance/model-routing-v026-installation.md). |
 
+| 2026-11-30 | Receipt-Lineage-Reparatur und Feature-007-Nachprüfung / Receipt lineage repair and Feature 007 recheck | Branch `codex/feature007-receipt-lineage-repair`, Basis `d9ab83c`; sichtbares Arbeitsfenster genehmigter lokaler Reparaturlauf mit Quellenbewertung, Kandidaten-/Negativprüfungen, getrenntem Serienreview und Analyze, keine Stoppuhrmessung. `0` Produktionscode-, `0` Produkttestzeilen; Zwischensnapshot vor diesem Ledger und abschließender Prüfmetadata: netto `20088` Dokumentations-/Evidenzzeilen, davon `8272` bytekopierte Archivzeilen in 42 Dateien; große JSON-/Snapshotanteile sind generierte Audit-Evidence, keine entsprechende manuelle Neuschöpfung. 13 Receipts erneuert, Intake-IDs und alle Zielbytes erhalten; sechs Quellenbindungen bewertet/erneuert, übrige Quellen erhalten. 68 Prüfungen: bekannte Altfehler, gültige Kandidaten und acht Negativfälle jeweils in PowerShell/Bash; beide Alignment- und Reviewwege Exit 0. Serienreview Ready nur für Dokumentenqualität, kein neuer unabhängiger/humaner Review. Analyze-Lücken SDK/Runtime und bedingte Risiko-Evidence minimal korrigiert; anschließend 28 Anforderungskennungen, acht Abnahmen, 60 offene Tasks vollständig geplant, null offene Befunde. 55 Checklistenpunkte Dokumentenqualität, keine Produktabnahme. NIST SSDF/CWE Top 25 anwendbar; Produkt-TDD/Coverage N/A mit Trigger Codeänderung, Governance-Tests ausgeführt. Lokaler DocFX-Manifestaufruf ohne Tool-Restore nicht verfügbar; vorhandenes versionsgleiches DocFX 2.81.0 mit temporärem Major-Roll-forward erzeugt HTML unter unveränderter Konfiguration, kein Installieren/Restore. HTML-/A11Y-Endergebnisse im Reparaturbericht. Generierter Profil-2-Block bleibt historisch: Check-only DRIFT, Render bis genehmigter sauberer Commit-Grenze offen. Referenzen 80/125 Zeilen/Tag, 7.8 Stunden/Tag und 21.5 Tage/Monat unverändert, keine neue Beschleunigungsbehauptung. Kein Produkt-Build/-Test/Restore, Commit, Push, PR oder Folgefeature; Privatdatei ausgeschlossen. / Local governance repair and complete planned coverage only; generated audit/archive volume is not manual authored effort. Preserve product scope/history, retain actual HTML limits and defer generated statistics without a dirty-guard bypass. |
+
+| 2026-11-30 | Receipt-Reparatur liefern und Statistik getrennt erneuern / Deliver receipt repair and refresh statistics separately | Folgeauftrag: geprüfte Reparaturquellen committen, pushen und einen fokussierten PR eröffnen; danach kanonisches Profil 2 am sauberen Quellencommit vorschauen, rendern, validieren und separat committen/pushen. Kein Merge oder Produktlauf. Frühere Drift- und HTML-Nachweisgrenzen bleiben historische Ergebnisse. Produkt-/Testcode 0/0; keine Paket-/Runtime-/Versionsänderung auf dem codex-Wartungsbranch. Private sheet.mcalc.json bleibt ausgeschlossen. SSDF/CWE betreffen Evidenzintegrität; Produkt-TDD/Coverage N/A mit Wiedervorlage bei Codeänderung. DE/EN B2, textorientierte HTML-Prüfung mit offenen manuellen A11Y-Grenzen; keine allgemeine AA-Zusage. Referenzmodelle 80/125 Zeilen je Arbeitstag bleiben Modelle, keine Zeitmessung. / Authorized source commit, push and PR, then preview/render/check canonical Profile 2 from the clean source commit and deliver statistics separately. No merge, implementation, product build/test/restore or private-sheet change. Preserve historical evidence and distinguish automated checks from incomplete manual accessibility proof. |
+
+| 2026-11-30 | TinyCmdr im Familienkonzept ergänzen / Add TinyCmdr to the family concept | Genehmigte Dokumentationsänderung: vier eigenständige TUI-Apps, TinyCmdr mit zwei Verzeichnisfenstern und sechs grundlegenden Operationen; Orientierung an Norton Commander/Midnight Commander, bewusst kleiner Lernumfang. Konzept und bestehendes Issue #108 DE/EN auf CEFR B2 synchronisieren, Kommentare erhalten. Terminal.Gui und anwendbare WCAG 2.2 AA bleiben Zielbasis; native Nachweisgrenzen aus #107 gelten auch für TinyCmdr. NIST SSDF/CWE Top 25: Dokumentationsintegrität; Produkt-TDD/Coverage N/A ohne Produktcode mit Wiedervorlage bei Codeänderung. Produkt-/Testcode 0/0, keine Implementierung, Lastenheft-/Serienänderung, API-/Paketänderung, Build/Restore, Commit, Push oder PR-Anpassung. Generierter Profil-2-Block bleibt bytegleich; keine neue Statistikberechnung oder Zeit-/Speedup-Behauptung. / Extend only the non-normative concept, existing issue and authored ledger. Preserve current delivery order, issue discussion, generated statistics and private sheet. Check bilingual scope, links, UTF-8/LF, secrets and diff; no general accessibility assurance. |
+
+| 2026-11-30 | TinyCmdr-Konzept liefern / Deliver TinyCmdr concept | Folgefreigabe: Konzept, Ledger und PR-Text committen/pushen; anschließend kanonische Profil-2-Statistik am sauberen Quellencommit vorschauen, rendern, validieren und separat committen/pushen. PR #150 aktualisieren, kein Merge. Dokumentationsimpact UpdateRequired: Issue #108 → Konzept → A11Y-Befunde #107, Thorsten verantwortlich. Produkt-/Testcode 0/0, keine Lastenheft-, API-, Paket- oder Versionsänderung auf dem codex-Wartungsbranch. SSDF/CWE zur Integrität; Produkt-TDD/Coverage N/A mit Wiedervorlage bei Codeänderung. HTML-Smoke textorientiert mit Snapshot, axe und lynx; manuelle Grenzen offen halten. Keine aktive Zeitmessung oder neue Speedup-Aussage, private Tabelle ausgeschlossen. / Authorized source and separate generated-statistics delivery into the existing PR, no merge or implementation. Preserve historical ledger entries, methodology and evidence boundaries; verify exact staged sets and remote synchronization. |
+
 ## Statistikprofil-1-Archiv / Statistics Profile 1 Archive
 Basis dieses Schlussblocks sind die aktuell dokumentierten Snapshot- und
 Phasenwerte aus den Abschnitten `## Gesamtstand des Repositories` und
@@ -1172,27 +1180,27 @@ Profil 2 verwendet Git-getrackte Textdateien und sichtbare Git-Aktivitaet. Die W
 
 | Kennzahl / Metric | Wert / Value |
 |---|---:|
-| Textbasis / Text base | 425114 lines |
-| Textdateien / Text files | 2259 |
-| Beobachtbarer Zeitraum / Observable period | 2025-11-30..2026-11-23 |
-| Aktivtage / Active days | 112 |
-| Relevante Commits / Relevant commits | 375 |
-| Zeilen je Aktivtag / Lines per active day | 3795.7 |
+| Textbasis / Text base | 445516 lines |
+| Textdateien / Text files | 2335 |
+| Beobachtbarer Zeitraum / Observable period | 2025-12-07..2026-11-30 |
+| Aktivtage / Active days | 113 |
+| Relevante Commits / Relevant commits | 377 |
+| Zeilen je Aktivtag / Lines per active day | 3942.6 |
 | Peak-Tag im Fenster / Peak day in window | 2026-10-24 / 58461 |
 | Peak-Woche im Fenster / Peak week in window | 2026-10-18 / 106574 |
 | Laengste Serie / Longest streak | 8 days |
-| Speedup vs. 80 lines/day | 47.4x |
-| Speedup vs. 125 lines/day | 30.4x |
-| Methodik / Methodology | v2; source `956e3fe81ae0` |
+| Speedup vs. 80 lines/day | 49.3x |
+| Speedup vs. 125 lines/day | 31.5x |
+| Methodik / Methodology | v2; source `dbfdb761395c` |
 
 ### Artefaktmix / Artifact Mix
 
 ```text
-Produktiv / Production          [#...................]   0.8% | 3275
-Tests                           [#...................]   4.0% | 17100
-Dokumentation / Documentation   [################....]  79.3% | 336980
-Skripte / Scripts               [##..................]   8.7% | 37112
-Konfiguration / Configuration   [#...................]   6.5% | 27554
+Produktiv / Production          [#...................]   0.7% | 3275
+Tests                           [#...................]   3.8% | 17131
+Dokumentation / Documentation   [###############.....]  76.7% | 341592
+Skripte / Scripts               [##..................]   8.3% | 37112
+Konfiguration / Configuration   [##..................]   9.7% | 43313
 Daten und Medien / Data and media [....................]   0.0% | 0
 Sonstiger Text / Other text     [#...................]   0.7% | 3093
 ```
@@ -1204,25 +1212,25 @@ Die Balken teilen die aktuelle getrackte Textbasis in stabile Kategorien. Prozen
 ### Tagesaktivitaet / Daily Activity
 
 ```text
-Wochen / Weeks 01..26 | 2025-11-30..2026-05-30
-So/Su  0 0 0 0 0 0 0 0 0 0 1 0 0 1 3 0 4 0 0 2 0 0 0 0 0 0
-Mo/Mo  0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 2 0 1 4 0 4 0 0 0
-Di/Tu  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 0 0 0 0 3 0 0 3
-Mi/We  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 3 0 2 0 0 0
-Do/Th  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 0 0 0 1
-Fr/Fr  0 0 0 0 0 0 0 0 0 0 0 0 4 4 0 0 2 4 0 2 4 0 0 0 4 2
-Sa/Sa  0 0 0 0 0 0 0 0 0 4 0 0 4 0 0 0 2 0 0 0 0 0 0 0 0 0
+Wochen / Weeks 01..26 | 2025-12-07..2026-06-06
+So/Su  0 0 0 0 0 0 0 0 0 1 0 0 1 3 0 4 0 0 2 0 0 0 0 0 0 1
+Mo/Mo  0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 2 0 1 4 0 4 0 0 0 0
+Di/Tu  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 0 0 0 0 3 0 0 3 0
+Mi/We  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 3 0 2 0 0 0 2
+Do/Th  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 0 0 0 1 0
+Fr/Fr  0 0 0 0 0 0 0 0 0 0 0 4 4 0 0 2 4 0 2 4 0 0 0 4 2 2
+Sa/Sa  0 0 0 0 0 0 0 0 4 0 0 4 0 0 0 2 0 0 0 0 0 0 0 0 0 0
 ```
 
 ```text
-Wochen / Weeks 27..52 | 2026-05-31..2026-11-28
-So/Su  1 0 4 0 0 0 1 4 4 1 4 4 0 4 4 4 4 0 4 4 4 2 0 4 0 0
-Mo/Mo  0 0 0 0 3 1 4 4 0 0 0 2 0 0 0 0 0 3 3 3 0 0 0 2 0 2
-Di/Tu  0 0 0 0 2 0 3 4 4 0 0 0 0 4 3 4 0 0 4 0 4 0 4 0 0 -
-Mi/We  2 0 4 0 2 0 0 2 4 0 0 0 0 0 0 0 0 0 3 0 4 0 4 0 0 -
-Do/Th  0 4 1 0 0 0 1 4 0 0 4 0 0 3 0 0 0 0 3 0 0 2 4 4 0 -
-Fr/Fr  2 0 3 2 3 4 4 4 1 0 0 0 0 4 3 2 0 0 0 0 0 3 0 4 4 -
-Sa/Sa  0 0 4 0 4 4 0 4 2 0 2 0 3 4 4 0 2 4 4 0 4 0 0 1 0 -
+Wochen / Weeks 27..52 | 2026-06-07..2026-12-05
+So/Su  0 4 0 0 0 1 4 4 1 4 4 0 4 4 4 4 0 4 4 4 2 0 4 0 0 0
+Mo/Mo  0 0 0 3 1 4 4 0 0 0 2 0 0 0 0 0 3 3 3 0 0 0 2 0 2 4
+Di/Tu  0 0 0 2 0 3 4 4 0 0 0 0 4 3 4 0 0 4 0 4 0 4 0 0 0 -
+Mi/We  0 4 0 2 0 0 2 4 0 0 0 0 0 0 0 0 0 3 0 4 0 4 0 0 0 -
+Do/Th  4 1 0 0 0 1 4 0 0 4 0 0 3 0 0 0 0 3 0 0 2 4 4 0 0 -
+Fr/Fr  0 3 2 3 4 4 4 1 0 0 0 0 4 3 2 0 0 0 0 0 3 0 4 4 0 -
+Sa/Sa  0 4 0 4 4 0 4 2 0 2 0 3 4 4 0 2 4 4 0 4 0 0 1 0 0 -
 ```
 
 DE: 0 = keine Aenderung; 1 = 1..79; 2 = 80..399; 3 = 400..1599; 4 = 1600+ geaenderte Textzeilen; - = noch nicht abgelaufen.
@@ -1232,24 +1240,24 @@ DE: 0 = keine Aenderung; 1 = 1..79; 2 = 80..399; 3 = 400..1599; 4 = 1600+ geaend
 ### Wochenvolumen / Weekly Volume
 
 ```text
-Wochen / Weeks 01..26 | 2025-11-30..2026-05-30
+Wochen / Weeks 01..26 | 2025-12-07..2026-06-06
    cap 20000 | . . . . . . . . . . . . . . . . . . . . . . . . . .
        16667 | . . . . . . . . . . . . . . . . . . . . . . . . . .
        13333 | . . . . . . . . . . . . . . . . . . . . . . . . . .
-       10000 | . . . . . . . . . . . . # . . . . . . . # . . . . .
-        6667 | . . . . . . . . . . . . # . . . # . . . # . # . . .
-        3333 | . . . . . . . . . # . . # # . . # . . . # . # . # .
+       10000 | . . . . . . . . . . . # . . . . . . . # . . . . . .
+        6667 | . . . . . . . . . . . # . . . # . . . # . # . . . .
+        3333 | . . . . . . . . # . . # # . . # . . . # . # . # . .
            0 +-----------------------------------------------------
 ```
 
 ```text
-Wochen / Weeks 27..52 | 2026-05-31..2026-11-28
+Wochen / Weeks 27..52 | 2026-06-07..2026-12-05
   cap 200000 | . . . . . . . . . . . . . . . . . . . . . . . . . .
       166667 | . . . . . . . . . . . . . . . . . . . . . . . . . .
       133333 | . . . . . . . . . . . . . . . . . . . . . . . . . .
-      100000 | . . . . . . . . . . . . . . . . . . . . # . . . . .
-       66667 | . . . . . . . . . . . . . . . . . . . . # . . . . .
-       33333 | . . . . . . . # . . . . . . . . . . # . # . . # . .
+      100000 | . . . . . . . . . . . . . . . . . . . # . . . . . .
+       66667 | . . . . . . . . . . . . . . . . . . . # . . . . . .
+       33333 | . . . . . . # . . . . . . . . . . # . # . . # . . .
            0 +-----------------------------------------------------
 ```
 
@@ -1260,24 +1268,24 @@ Das Wochenvolumen zeigt Additionen plus Loeschungen. Es ist Aenderungsaktivitaet
 ### Kumulative Entwicklung / Cumulative Development
 
 ```text
-Wochen / Weeks 01..26 | 2025-11-30..2026-05-30
+Wochen / Weeks 01..26 | 2025-12-07..2026-06-06
   cap 100000 | . . . . . . . . . . . . . . . . . . . . . . . . . .
        83333 | . . . . . . . . . . . . . . . . . . . . . . . . . .
        66667 | . . . . . . . . . . . . . . . . . . . . . . . . . .
-       50000 | . . . . . . . . . . . . . . . . . . . . . # # # # #
-       33333 | . . . . . . . . . . . . . . . . . # # # # # # # # #
-       16667 | . . . . . . . . . . . . # # # # # # # # # # # # # #
+       50000 | . . . . . . . . . . . . . . . . . . . . # # # # # #
+       33333 | . . . . . . . . . . . . . . . . # # # # # # # # # #
+       16667 | . . . . . . . . . . . # # # # # # # # # # # # # # #
            0 +-----------------------------------------------------
 ```
 
 ```text
-Wochen / Weeks 27..52 | 2026-05-31..2026-11-28
+Wochen / Weeks 27..52 | 2026-06-07..2026-12-05
  cap 1000000 | . . . . . . . . . . . . . . . . . . . . . . . . . .
       833333 | . . . . . . . . . . . . . . . . . . . . . . . . . .
       666667 | . . . . . . . . . . . . . . . . . . . . . . . . . .
-      500000 | . . . . . . . . . . . . . . . . . . . . . . . # # #
-      333333 | . . . . . . . . . . . . . . . . . . . . # # # # # #
-      166667 | . . . . . . . . # # # # # # # # # # # # # # # # # #
+      500000 | . . . . . . . . . . . . . . . . . . . . . . # # # #
+      333333 | . . . . . . . . . . . . . . . . . . . # # # # # # #
+      166667 | . . . . . . . # # # # # # # # # # # # # # # # # # #
            0 +-----------------------------------------------------
 ```
 
@@ -1340,8 +1348,8 @@ Die festen Slots halten den Phasenvergleich auch bei fehlenden oder spaeter erga
 
 ```text
 Scale: 0..50x
-80 lines/day       [###################.] 47.4x
-125 lines/day      [############........] 30.4x
+80 lines/day       [####################] 49.3x
+125 lines/day      [#############.......] 31.5x
 ```
 
 Die Faktoren vergleichen sichtbare Lieferdichte mit den dokumentierten manuellen Referenzen. Sie messen keine Arbeitszeit.
@@ -1354,7 +1362,7 @@ Die Faktoren vergleichen sichtbare Lieferdichte mit den dokumentierten manuellen
 Scale: 0..5000 lines/day
 Experienced manual [#...................] 80
 Thorsten solo      [#...................] 125
-Visible repository [###############.....] 3795.7
+Visible repository [################....] 3942.6
 ```
 
 Die gemeinsame Skala vergleicht Referenzen und sichtbare Lieferdichte. Sie schreibt die Git-Aktivitaet keiner Person oder KI pauschal zu.
@@ -1363,9 +1371,9 @@ Die gemeinsame Skala vergleicht Referenzen und sichtbare Lieferdichte. Sie schre
 
 ### Textalternative / Text Alternative
 
-DE: Das Fenster beginnt am 2025-11-30 und endet am 2026-11-23. Es enthaelt 112 aktive und 247 inaktive vergangene Tage. Peak-Tag: 2026-10-24 / 58461. Peak-Woche: 2026-10-18 / 106574. Laengste Serie: 8 Tage (2026-07-19..2026-07-26).
+DE: Das Fenster beginnt am 2025-12-07 und endet am 2026-11-30. Es enthaelt 113 aktive und 246 inaktive vergangene Tage. Peak-Tag: 2026-10-24 / 58461. Peak-Woche: 2026-10-18 / 106574. Laengste Serie: 8 Tage (2026-07-19..2026-07-26).
 
-*EN: The window starts on 2025-11-30 and ends on 2026-11-23. It contains 112 active and 247 inactive elapsed days. Peak day: 2026-10-24 / 58461. Peak week: 2026-10-18 / 106574. Longest streak: 8 days (2026-07-19..2026-07-26).*
+*EN: The window starts on 2025-12-07 and ends on 2026-11-30. It contains 113 active and 246 inactive elapsed days. Peak day: 2026-10-24 / 58461. Peak week: 2026-10-18 / 106574. Longest streak: 8 days (2026-07-19..2026-07-26).*
 
 | Monat / Month | Geaenderte Textzeilen / Changed text lines |
 |---|---:|
@@ -1380,6 +1388,6 @@ DE: Das Fenster beginnt am 2025-11-30 und endet am 2026-11-23. Es enthaelt 112 a
 | 2026-08 | 26210 |
 | 2026-09 | 70997 |
 | 2026-10 | 167479 |
-| 2026-11 | 83862 |
+| 2026-11 | 104868 |
 
 <!-- project-statistics-v2:end -->

@@ -1,102 +1,11 @@
 {
-  "schemaVersion": "1.1",
-  "reviewId": "dce96041-569e-447b-814c-2d5e14103ef9",
-  "mode": "Series",
-  "status": "Ready",
-  "policy": "tinycalc-delivery-v1",
-  "reviewedAt": "2026-11-04T06:36:26Z",
-  "repository": {
-    "root": ".",
-    "head": "0351afd6cd46f121ae795550f09f90ac29e9d37d"
+  "summary": {
+    "critical": 0,
+    "low": 0,
+    "high": 0,
+    "medium": 0
   },
-  "requestEvidence": {
-    "path": "requirements/intakes/series/tinycalc-delivery/intake-review-request.json",
-    "normalizedSha256": "ed0fc26583c7ceddc24df3a413fa7cb0cfd04315c52a890ca91baddca5de4457"
-  },
-  "targets": [
-    {
-      "path": "requirements/intakes/archive/Lastenheft_Constitution_Change.002-constitution-change.md",
-      "role": "Primary",
-      "normalizedSha256": "04c4e1ba93d626463829a07f33b5591a6417b6aeaf89e805b637ab1bf5c26a0a",
-      "gitBlob": "e5baf4a877153692acdc9aed7035afe3999a4acc"
-    },
-    {
-      "path": "requirements/intakes/archive/Lastenheft_TerminalGui_Migration.003-terminalgui-migration.md",
-      "role": "OrderedMember",
-      "normalizedSha256": "01db3bd8f2dc375fe1400a91580ce1a906dfc446c12fb8ad011419fe50fee94d",
-      "gitBlob": "d960bf119005a5d3d09860da90be7d5bbfa22d5a"
-    },
-    {
-      "path": "requirements/intakes/archive/Lastenheft_TUI-Funktionsabnahme-und-Regressionsvertrag.md",
-      "role": "OrderedMember",
-      "normalizedSha256": "c07016800b9e02e56f123ed6af187d0b5fedd22c1689a1b8909fcc6e8f70c6ac",
-      "gitBlob": "4ad418e77fe5bdd39fd05c087ee24aeb73e164ef"
-    },
-    {
-      "path": "requirements/intakes/active/Lastenheft_A11Y_TUI.md",
-      "role": "OrderedMember",
-      "normalizedSha256": "7fec8e9dea123fdeb0753119d06c18a8389a24645a541d3b60413166bbcbd6e2",
-      "gitBlob": "f8f2b83c12c20f67fedc9a22a22675b7d86349c1"
-    },
-    {
-      "path": "requirements/intakes/active/Lastenheft_Rename_MicroCalc_TinyCalc.md",
-      "role": "OrderedMember",
-      "normalizedSha256": "ed761c150526f18c0b1d98d8febac1def260b1890aca6d0a341279dec19985b9",
-      "gitBlob": "bb7999fed59d81aa9b449729321fb03b94868724"
-    },
-    {
-      "path": "requirements/intakes/active/Lastenheft_Didactic-Inline-Code-Comment-Hardening.md",
-      "role": "OrderedMember",
-      "normalizedSha256": "460abc8142179cc40e1d0cfe07928260456088205b3200e7ca6c6e10818e46da",
-      "gitBlob": "206acb40849eceac8d79e10f71464a5e533880c4"
-    },
-    {
-      "path": "requirements/intakes/active/Lastenheft_Secure-Development-Hardening.md",
-      "role": "OrderedMember",
-      "normalizedSha256": "8b52ca4953d74cc5e647b82ecbeea2adfcfbff3ebbc00f58196c8ee36143d402",
-      "gitBlob": "247b031b26538df4b626b9ecacc98fe9be5fb178"
-    },
-    {
-      "path": "requirements/intakes/active/Lastenheft_PL0-Zellfunktionen_V1.md",
-      "role": "OrderedMember",
-      "normalizedSha256": "72c67c9c4b20ee9e1e9ad89e76b0bd51284eda4f9772c05fa6c0ca92a162f7b0",
-      "gitBlob": "bc0b6621be4dbe27ba882fbc93f69d6eb084ef6b"
-    },
-    {
-      "path": "requirements/intakes/active/Lastenheft_Legacy-Kompatibilitaet_V1.md",
-      "role": "OrderedMember",
-      "normalizedSha256": "f24a7ff1c6d1bcde8bca45a57133de5b9f6386c4586a079d1ba743f99479863c",
-      "gitBlob": "f7f47ff2950c14423815e87f658208673718c232"
-    },
-    {
-      "path": "requirements/intakes/active/Lastenheft_Formelkopie-und-Tabellenoperationen_V1.md",
-      "role": "OrderedMember",
-      "normalizedSha256": "7890c8e1358e002044b352adc94fcbe2a104f38e5fc1504f6919830de03d2fb4",
-      "gitBlob": "0935e0d42877e19cc9b446ca71d34a512d666aff"
-    },
-    {
-      "path": "requirements/intakes/active/Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md",
-      "role": "OrderedMember",
-      "normalizedSha256": "b85f66e2d0fc1ce7d47ad4328e61a007821c1f19f9d1b291e9d4533271e079fa",
-      "gitBlob": "ef90813e64c2e62744999c2925c6d23ed91daf90"
-    },
-    {
-      "path": "requirements/intakes/archive/Lastenheft_RL-SE-Checklist-Selbstpruefung.004-rl-se-self-assessment.md",
-      "role": "OrderedMember",
-      "normalizedSha256": "96a5ef9c414d55c69ad117509d41f056f10d005824890bd5a2867eaf8ab948da",
-      "gitBlob": "0cd87941bb49e73b11aa15ec7b529bc36788b245"
-    },
-    {
-      "path": "requirements/intakes/archive/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.005-gsdb-intensive-review.md",
-      "role": "OrderedMember",
-      "normalizedSha256": "f4dcb3fac6cb755faed296847ffd40170f0d008fa3640e5e5fa5bc38e4af5375",
-      "gitBlob": "1df4cd2af93098ab1bb0e95de9e10d2811273210"
-    }
-  ],
-  "findings": [],
-  "questions": [],
-  "acceptedRisks": [],
-  "operatorExceptions": [],
+  "supersedes": "dce96041-569e-447b-814c-2d5e14103ef9",
   "coverage": {
     "individual": [
       "requirements/intakes/archive/Lastenheft_Constitution_Change.002-constitution-change.md",
@@ -114,59 +23,216 @@
       "requirements/intakes/archive/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.005-gsdb-intensive-review.md"
     ],
     "series": [
-      "13 unchanged target contracts; prior accepted semantic assessment explicitly reused for identical normalized hashes. Current provenance, authority and context reviewed afresh.",
-      "Schema 2.0 language, naming, collections and inventory; four roots and nine unique ordered HardCompletionGate edges checked.",
-      "All 13 authoring receipts revalidated after authorized two-receipt renewal. Historical source drift IR002 resolved through archived supersession, not hash bypass.",
-      "Migration -> functional acceptance -> A11Y -> Rename preserved. A11Y remains declared Eligible; Sandbox independent Pending. No implementation authority or native acceptance granted."
+      "13 unchanged semantic targets; exactly four roots and nine hard dependencies, unchanged order/status/authority",
+      "13 new receipt bindings; six assessed source renewals; byte-preserved historical lineage with physically distinct predecessor/archive files",
+      "Schema-2 language/naming/inventory and both shell alignment paths passed"
     ],
     "workers": []
   },
-  "summary": {
-    "critical": 0,
-    "high": 0,
-    "medium": 0,
-    "low": 0
+  "acceptedRisks": [],
+  "mode": "Series",
+  "questions": [],
+  "targets": [
+    {
+      "gitBlob": "e5baf4a877153692acdc9aed7035afe3999a4acc",
+      "path": "requirements/intakes/archive/Lastenheft_Constitution_Change.002-constitution-change.md",
+      "role": "Primary",
+      "normalizedSha256": "04c4e1ba93d626463829a07f33b5591a6417b6aeaf89e805b637ab1bf5c26a0a"
+    },
+    {
+      "gitBlob": "d960bf119005a5d3d09860da90be7d5bbfa22d5a",
+      "path": "requirements/intakes/archive/Lastenheft_TerminalGui_Migration.003-terminalgui-migration.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "01db3bd8f2dc375fe1400a91580ce1a906dfc446c12fb8ad011419fe50fee94d"
+    },
+    {
+      "gitBlob": "4ad418e77fe5bdd39fd05c087ee24aeb73e164ef",
+      "path": "requirements/intakes/archive/Lastenheft_TUI-Funktionsabnahme-und-Regressionsvertrag.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "c07016800b9e02e56f123ed6af187d0b5fedd22c1689a1b8909fcc6e8f70c6ac"
+    },
+    {
+      "gitBlob": "f8f2b83c12c20f67fedc9a22a22675b7d86349c1",
+      "path": "requirements/intakes/active/Lastenheft_A11Y_TUI.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "7fec8e9dea123fdeb0753119d06c18a8389a24645a541d3b60413166bbcbd6e2"
+    },
+    {
+      "gitBlob": "bb7999fed59d81aa9b449729321fb03b94868724",
+      "path": "requirements/intakes/active/Lastenheft_Rename_MicroCalc_TinyCalc.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "ed761c150526f18c0b1d98d8febac1def260b1890aca6d0a341279dec19985b9"
+    },
+    {
+      "gitBlob": "206acb40849eceac8d79e10f71464a5e533880c4",
+      "path": "requirements/intakes/active/Lastenheft_Didactic-Inline-Code-Comment-Hardening.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "460abc8142179cc40e1d0cfe07928260456088205b3200e7ca6c6e10818e46da"
+    },
+    {
+      "gitBlob": "247b031b26538df4b626b9ecacc98fe9be5fb178",
+      "path": "requirements/intakes/active/Lastenheft_Secure-Development-Hardening.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "8b52ca4953d74cc5e647b82ecbeea2adfcfbff3ebbc00f58196c8ee36143d402"
+    },
+    {
+      "gitBlob": "bc0b6621be4dbe27ba882fbc93f69d6eb084ef6b",
+      "path": "requirements/intakes/active/Lastenheft_PL0-Zellfunktionen_V1.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "72c67c9c4b20ee9e1e9ad89e76b0bd51284eda4f9772c05fa6c0ca92a162f7b0"
+    },
+    {
+      "gitBlob": "f7f47ff2950c14423815e87f658208673718c232",
+      "path": "requirements/intakes/active/Lastenheft_Legacy-Kompatibilitaet_V1.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "f24a7ff1c6d1bcde8bca45a57133de5b9f6386c4586a079d1ba743f99479863c"
+    },
+    {
+      "gitBlob": "0935e0d42877e19cc9b446ca71d34a512d666aff",
+      "path": "requirements/intakes/active/Lastenheft_Formelkopie-und-Tabellenoperationen_V1.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "7890c8e1358e002044b352adc94fcbe2a104f38e5fc1504f6919830de03d2fb4"
+    },
+    {
+      "gitBlob": "ef90813e64c2e62744999c2925c6d23ed91daf90",
+      "path": "requirements/intakes/active/Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "b85f66e2d0fc1ce7d47ad4328e61a007821c1f19f9d1b291e9d4533271e079fa"
+    },
+    {
+      "gitBlob": "0cd87941bb49e73b11aa15ec7b529bc36788b245",
+      "path": "requirements/intakes/archive/Lastenheft_RL-SE-Checklist-Selbstpruefung.004-rl-se-self-assessment.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "96a5ef9c414d55c69ad117509d41f056f10d005824890bd5a2867eaf8ab948da"
+    },
+    {
+      "gitBlob": "1df4cd2af93098ab1bb0e95de9e10d2811273210",
+      "path": "requirements/intakes/archive/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.005-gsdb-intensive-review.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "f4dcb3fac6cb755faed296847ffd40170f0d008fa3640e5e5fa5bc38e4af5375"
+    }
+  ],
+  "operatorExceptions": [],
+  "reviewedAt": "2026-11-30T21:29:38Z",
+  "reviewId": "9b53f8f0-b268-4f75-a716-b8db0fb6eac0",
+  "findings": [],
+  "requestEvidence": {
+    "path": "requirements/intakes/series/tinycalc-delivery/intake-review-request.json",
+    "normalizedSha256": "4ed0c1dd970543f9a336ee05d94f05ec00b3def2edd152d6cad372c50165b717"
   },
-  "supersedes": "d4536c4f-4113-4ec5-a996-41ace9efb428",
+  "repository": {
+    "root": ".",
+    "head": "d9ab83cfc9a189a7b6f67dfb14fcd9ccf1d5541d"
+  },
+  "policy": "tinycalc-delivery-v1",
   "evidenceBoundary": {
-    "previousReview": "requirements/intakes/series-archive/tinycalc-delivery/20261104-model-routing-readme-source-renewal/intake-review-result.json",
-    "semanticReview": "requirements/intakes/series-archive/tinycalc-delivery/20261103-dependabot-readme-source-renewal/intake-review-result.json",
     "reusedSemanticTargets": 13,
-    "newIndependentReviewer": false,
-    "implementationApproval": false,
-    "nativeAccessibilityAcceptance": false,
+    "provenanceOperation": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/operation.json",
+    "candidateValidationSha256": "b4e9e15e9243eb7dbbc1a46e0a2d6ab27a75c18e25804f535b42437cf6d9b22e",
+    "workingTreeReview": true,
     "resolvedFindings": [
       {
-        "id": "IR002",
-        "disposition": "Resolved",
-        "evidence": "specs/intake-authoring-operations/c0149c9a-09c8-4108-b493-02e0daccd5b2/lineage.json",
-        "authority": "Thorsten Hindermann explicitly requested on 2026-11-04: Bitte die beiden README-Quellenbindungen regulaer erneuern und anschliessend den TinyCalc-Serienreview erneut durchfuehren. Inhalte und IDs unveraendert lassen. This authorizes source-provenance repair and Series re-review, without product implementation or acceptance.",
-        "reevaluationTrigger": "Any source, target, policy, or graph change"
+        "summary": "13 aliased receipt archives replaced through authorized lineage renewal",
+        "reevaluationTrigger": "Any path, physical alias or receipt change",
+        "evidence": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/lineage.json",
+        "id": "IR101",
+        "disposition": "Resolved"
+      },
+      {
+        "summary": "Six source drifts assessed and rebound without changing product scope",
+        "reevaluationTrigger": "Any bound source change",
+        "evidence": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/source-assessment.md",
+        "id": "IR102",
+        "disposition": "Resolved"
       }
     ],
-    "provenanceOperation": "specs/intake-authoring-operations/c0149c9a-09c8-4108-b493-02e0daccd5b2/operation.json",
-    "readmeNormalizedSha256": "8c3b47ff92d562f1243f64e61864837e9e690ff250399add7d962bd3ebf419be",
-    "protectedInputHashes": {
-      "requirements/intakes/archive/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.005-gsdb-intensive-review.md": "f4dcb3fac6cb755faed296847ffd40170f0d008fa3640e5e5fa5bc38e4af5375",
-      "requirements/intakes/active/Lastenheft_A11Y_TUI.md": "7fec8e9dea123fdeb0753119d06c18a8389a24645a541d3b60413166bbcbd6e2",
-      "requirements/intakes/active/Lastenheft_Formelkopie-und-Tabellenoperationen_V1.md": "7890c8e1358e002044b352adc94fcbe2a104f38e5fc1504f6919830de03d2fb4",
-      "requirements/intakes/archive/Lastenheft_Constitution_Change.002-constitution-change.md": "04c4e1ba93d626463829a07f33b5591a6417b6aeaf89e805b637ab1bf5c26a0a",
-      "requirements/intakes/active/Lastenheft_Didactic-Inline-Code-Comment-Hardening.md": "460abc8142179cc40e1d0cfe07928260456088205b3200e7ca6c6e10818e46da",
-      "requirements/intakes/series/tinycalc-delivery/manifest.json": "b8a6f7d21305766d8917dcfa567e01cbbe5195503d9b08f171de921a6a2305db",
-      "requirements/intakes/archive/Lastenheft_TUI-Funktionsabnahme-und-Regressionsvertrag.md": "c07016800b9e02e56f123ed6af187d0b5fedd22c1689a1b8909fcc6e8f70c6ac",
-      "README.md": "8c3b47ff92d562f1243f64e61864837e9e690ff250399add7d962bd3ebf419be",
-      "Pflichtenheft.md": "74f8376c4c510a0cfdafe5b34353320f84250894ad177b78a5f2f3e8a1049964",
-      "requirements/intakes/active/Lastenheft_PL0-Zellfunktionen_V1.md": "72c67c9c4b20ee9e1e9ad89e76b0bd51284eda4f9772c05fa6c0ca92a162f7b0",
-      "Lastenheft_Abarbeitungsreihenfolge.md": "e37f394c64fa007a18f8f44404d707ea97942f22bb1ceb796a65df891aa92375",
-      "requirements/intake-governance-config.json": "2f88475fecdeb7e3ca03cbef5456a620f3c7c2627ae7541ca75960c7188ff4dd",
-      "requirements/intakes/active/Lastenheft_Secure-Development-Hardening.md": "8b52ca4953d74cc5e647b82ecbeea2adfcfbff3ebbc00f58196c8ee36143d402",
-      "requirements/intakes/archive/Lastenheft_RL-SE-Checklist-Selbstpruefung.004-rl-se-self-assessment.md": "96a5ef9c414d55c69ad117509d41f056f10d005824890bd5a2867eaf8ab948da",
-      "requirements/intakes/active/Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md": "b85f66e2d0fc1ce7d47ad4328e61a007821c1f19f9d1b291e9d4533271e079fa",
-      "requirements/intakes/series/tinycalc-delivery/receipt.json": "2c4eeb74a8e7831a939837ace78c61344f98147e06d40462580e44a3495f1473",
-      "requirements/intakes/archive/Lastenheft_TerminalGui_Migration.003-terminalgui-migration.md": "01db3bd8f2dc375fe1400a91580ce1a906dfc446c12fb8ad011419fe50fee94d",
-      "requirements/intakes/active/Lastenheft_Rename_MicroCalc_TinyCalc.md": "ed761c150526f18c0b1d98d8febac1def260b1890aca6d0a341279dec19985b9",
-      "requirements/intakes/active/Lastenheft_Legacy-Kompatibilitaet_V1.md": "f24a7ff1c6d1bcde8bca45a57133de5b9f6386c4586a079d1ba743f99479863c"
-    },
-    "documentationImpact": "UpdateRequired; bilingual report, operation lineage and machine result. Source-only, no Home sync; owner Thorsten Hindermann."
-  }
+    "lineageSha256": "fcbf8273270c5e378b87c1548f38d46de4a0273c3b119b973f1dd36c197be10b",
+    "implementationApproval": false,
+    "nativeAccessibilityAcceptance": false,
+    "sourceAssessmentSha256": "f91cdfc8c90fc506e3dbaafc3637e3d272581561940c9e4b666ba61c7482dab8",
+    "newIndependentReviewer": false,
+    "previousReview": "requirements/intakes/series-archive/tinycalc-delivery/20261130-receipt-lineage-repair/intake-review-result.json",
+    "receipts": [
+      {
+        "intakeId": "beb93d96-c7eb-4a45-b87b-fe1c6ebd51c0",
+        "receiptId": "cea1bf64-08a2-4355-b414-00ee9ce8ab3b",
+        "path": "specs/intake-authoring-receipts/a11y-tui.json",
+        "normalizedSha256": "e328e13679382eec2a5a5f5474f4e8cb4f990f7b3ac971210a26fe26e06d2d09"
+      },
+      {
+        "intakeId": "d2fc8b6f-4a46-4e96-a19f-daf0a6991d34",
+        "receiptId": "8d87dccd-b94f-4a86-9432-844f5cdf3de2",
+        "path": "specs/intake-authoring-receipts/constitution-change.json",
+        "normalizedSha256": "eb112d09f3448b7fc9217fead441816d0165bcbfb9ddeb66f7201d754aeaa4e1"
+      },
+      {
+        "intakeId": "38c0a42c-96b8-45fb-a3f0-3501eca07ab4",
+        "receiptId": "1db2c44e-514a-4c2f-a517-859ac5db83f9",
+        "path": "specs/intake-authoring-receipts/didactic-inline-code-comment-hardening.json",
+        "normalizedSha256": "6f449512df6c2efed08897440dbea6501efedd1ff43e47aa7f4319a625831798"
+      },
+      {
+        "intakeId": "5f813415-ee1c-42dd-bb0c-7706459d54e9",
+        "receiptId": "1afaf501-033c-4292-90ac-e87715a41a16",
+        "path": "specs/intake-authoring-receipts/formelkopie-und-tabellenoperationen-v1.json",
+        "normalizedSha256": "6f234a1f2324b865b9013641cc1f5e404e121eaadf309c8ec9a767a7f8a35348"
+      },
+      {
+        "intakeId": "7ed22ca9-e6ec-42b9-a9bd-824fa073be40",
+        "receiptId": "8684c617-404e-48d4-bb9c-d5811b1d2d78",
+        "path": "specs/intake-authoring-receipts/gsdb-spec-kit-intensivpruefung.json",
+        "normalizedSha256": "dbab254fef9d4aba66ea17b6d3f2bdc7bf067783a38caccff6052cf854760d81"
+      },
+      {
+        "intakeId": "749660e0-3880-4a4a-a0c4-9dd15582d96e",
+        "receiptId": "93b1c2fe-6fbc-4e40-9066-9e02b0aa3325",
+        "path": "specs/intake-authoring-receipts/legacy-kompatibilitaet-v1.json",
+        "normalizedSha256": "e90d41baa406cbddb0fd6eb1e9e1f3224e0432833cb8be8cb2f1cb53753782c0"
+      },
+      {
+        "intakeId": "7474c2ca-2efe-4d05-a359-9af278333007",
+        "receiptId": "5f13000a-24ed-47c3-b1a1-11adcdb857d5",
+        "path": "specs/intake-authoring-receipts/pl0-zellfunktionen-v1.json",
+        "normalizedSha256": "38338bc032858469a386643bb176e0b9036bb2e984c663a5200ae38cc91d23ea"
+      },
+      {
+        "intakeId": "b4f18668-0276-45ee-8a6f-16a8bd8b833d",
+        "receiptId": "869dc662-be68-4c80-8e76-4f8f48370826",
+        "path": "specs/intake-authoring-receipts/rename-microcalc-tinycalc.json",
+        "normalizedSha256": "77f7a4aadc64be3cb97933c405a9d5dd58a0221a59388b0a57bff3e9482f9a10"
+      },
+      {
+        "intakeId": "b7135933-cde5-4a5b-8409-92f68943e6f6",
+        "receiptId": "e4dcfa0b-d053-4054-a103-88430f3a7b96",
+        "path": "specs/intake-authoring-receipts/rl-se-checklist-selbstpruefung.json",
+        "normalizedSha256": "eb9a2897cae8b7ad7ad6059351da76338f079cb40f87723cc489cb740061606a"
+      },
+      {
+        "intakeId": "04b7b43a-af45-4d3d-9d6e-95dd4d285a9f",
+        "receiptId": "97450043-1704-4319-bdfb-de7bab0f7c38",
+        "path": "specs/intake-authoring-receipts/sandbox-gestuetzte-secure-development-haertung.json",
+        "normalizedSha256": "0ff23dd5975fbf29f095e08292933ec93de8546a8ae9cc90d862ca10511b630a"
+      },
+      {
+        "intakeId": "25157ad2-2db3-45bf-a0e1-8b3dd3c5e82f",
+        "receiptId": "a186daf7-8c12-4b99-9c75-4bb862ece2cf",
+        "path": "specs/intake-authoring-receipts/secure-development-hardening.json",
+        "normalizedSha256": "d275aeb7e67590d2b14b0e61e8188d2bac1b737c0d5eceb9c3ff2fd657578b5f"
+      },
+      {
+        "intakeId": "e53f3eee-b796-428f-9da2-dd61ee926b05",
+        "receiptId": "48dba6ac-2424-49e9-bc16-ddf73bad89ea",
+        "path": "specs/intake-authoring-receipts/terminalgui-migration.json",
+        "normalizedSha256": "debc372958f28f71f5960a901c571c0af20c3d6b4e13041df15c1089df5f37a2"
+      },
+      {
+        "intakeId": "40e85866-18d3-4cc8-b667-a1de8da44b10",
+        "receiptId": "9130557d-8b18-45a0-a614-7569f2af409a",
+        "path": "specs/intake-authoring-receipts/tui-funktionsabnahme-und-regressionsvertrag.json",
+        "normalizedSha256": "d49543fc788426d39ee26a3d77ba12624e720964aed3fdc22765a85ee946ec67"
+      }
+    ]
+  },
+  "status": "Ready",
+  "schemaVersion": "1.1"
 }

@@ -1,10 +1,10 @@
-# TinyCalc · TinyEdit · TinyDB
+# TinyCalc · TinyEdit · TinyDB · TinyCmdr
 
 ## Deutsch
 
 ### Status und Verantwortung
 
-Stand: 12. Oktober 2026. **Produktidee – nicht normativ, keine Ausführungsfreigabe.**
+Stand: 30. November 2026. **Produktidee – nicht normativ, keine Ausführungsfreigabe.**
 Konzeptverantwortung: Thorsten.
 
 Dieses Dokument hält den abgestimmten Konzeptstand fest. Das
@@ -14,8 +14,9 @@ Dokument nicht automatisch; neue Entscheidungen werden ausdrücklich abgestimmt.
 
 ### Gemeinsame Richtung
 
-Die bewusst klassische Kombination aus Tabellenkalkulation, Texteditor und
-Karteiverwaltung bildet eine kleine Lernwerkzeugfamilie. Die Programme sollen
+Die bewusst klassische Kombination aus Tabellenkalkulation, Texteditor,
+Karteiverwaltung und Dateimanager bildet eine kleine Lernwerkzeugfamilie.
+Die Programme sollen
 im bestehenden Repository gebündelt werden, aber jeweils separat startbar sein.
 Verwandte Tastaturbedienung und kleine, nachvollziehbare Abläufe sollen Lernenden
 der vier IHK-IT-Berufe ab dem ersten Ausbildungsjahr helfen, Funktionsweise
@@ -26,8 +27,8 @@ Prüfungs- oder Lehrplanabdeckung. Der Repository-Name bleibt unverändert.
 
 Die gemeinsame TUI-Basis ist Terminal.Gui wie bei TinyCalc. Diese Richtung
 legt keine dauerhafte Paketversion oder neue gemeinsame UI-Bibliothek fest.
-Die Familie bleibt auf drei eigenständige Programme begrenzt; PowerShell
-ergänzt den Zugang zur Fachlogik, ist aber keine vierte App.
+Die Familie umfasst vier eigenständige Programme; PowerShell
+ergänzt den Zugang zur Fachlogik und bleibt ein Automatisierungszugang.
 
 ### Programmkerne
 
@@ -44,6 +45,26 @@ ergänzt den Zugang zur Fachlogik, ist aber keine vierte App.
   und Datensatzmaske bilden die Bedienrichtung. Mehrtabellenverwaltung und
   Beziehungen gehören nicht zum Einstieg. DBF-Kompatibilität oder eine
   dBASE-Programmiersprache werden nicht zugesagt.
+- **TinyCmdr:** einfacher TUI-Dateimanager mit zwei Verzeichnisfenstern und
+  Tastaturbedienung. Norton Commander aus der DOS-Zeit und Midnight Commander
+  geben die Bedienrichtung vor, ohne deren vollständigen Umfang anzustreben.
+  Der Einstieg umfasst Verzeichnisnavigation, Kopieren, Verschieben,
+  Umbenennen, Löschen und Ordner anlegen.
+
+### TinyCmdr: kleiner Einstieg in die Dateiverwaltung
+
+TinyCmdr soll Dateisystem, Pfade, Dateien und Verzeichnisse durch kleine,
+nachvollziehbare Operationen und deren Fehlerfälle erklären. Zwei
+Verzeichnisfenster helfen, Ausgangs- und Zielverzeichnis zu unterscheiden;
+Fokus, Pfade und Aktionen müssen auch textorientiert verständlich bleiben.
+
+Textvorschau, Editor, Archivfunktionen, Netzwerkzugriffe, Shell-Ausführung und
+Plug-ins gehören nicht zum Einstieg. Konkrete Tastenkürzel sowie Regeln für
+Überschreiben, Löschen und Fehlerbehandlung bleiben einem späteren eigenen
+Intake vorbehalten. Dieser Konzeptstand erteilt keine Freigabe für
+Dateioperationen oder eine Implementierung. Terminal.Gui, CEFR B2 und die
+anwendbare WCAG-2.2-AA-Prüfbasis gelten wie für die übrige Familie; die
+Nachweisgrenzen aus Issue #107 gelten ausdrücklich auch für TinyCmdr.
 
 ### TinyDB-Speicherung und Lernvertiefungen
 
@@ -103,7 +124,9 @@ implementiert und legt keine neue gemeinsame UI-Bibliothek fest.
 Die Familie soll Prinzipien größerer Anwendungen an überschaubaren Beispielen
 zeigen: TinyCalc für Zellmodelle, Formeln und Berechnungen; TinyEdit für Texte,
 strukturierte Dateien und kleine Programme; TinyDB für Datensätze, Tabellen
-und Masken. Lernende können Datenfluss, Eingabeprüfung, Speicherung und die
+und Masken; TinyCmdr für Dateisystem, Pfade, Dateien, Verzeichnisse und
+nachvollziehbare Dateioperationen samt Fehlerfällen. Lernende können
+Datenfluss, Eingabeprüfung, Speicherung und die
 Trennung von Bedienung und Fachlogik nachvollziehen.
 
 Ein möglicher Lernweg beginnt beim Bearbeiten und Speichern einer kleinen
@@ -143,8 +166,8 @@ Nachweise erforderlich; eine HTML-Prüfung ersetzt sie nicht.
 
 Die laufende Lastenheft-Abarbeitung, ihre Reihenfolge und ihre Gates bleiben
 unverändert. Diese Dokumentation erzeugt keine neuen Intakes, Features,
-Projekte, Abhängigkeiten oder Implementierungsaufträge. Sie startet weder
-TinyEdit noch TinyDB und ändert weder Produktcode noch Framework.
+Projekte, Abhängigkeiten oder Implementierungsaufträge. Sie startet keines
+der Programme TinyEdit, TinyDB oder TinyCmdr und ändert weder Produktcode noch Framework.
 
 Falls Thorsten die Idee später weiterverfolgen möchte, werden Umfang,
 Lernziele und Priorität gesondert entschieden. Erst danach käme ein eigener
@@ -155,7 +178,7 @@ Abhängigkeit der bestehenden Serie.
 
 ### Status and ownership
 
-Updated: 12 October 2026. **Product idea – non-normative, not an execution approval.**
+Updated: 30 November 2026. **Product idea – non-normative, not an execution approval.**
 Concept owner: Thorsten.
 
 This document records the agreed concept. The
@@ -165,8 +188,9 @@ this document; new decisions need explicit agreement.
 
 ### Shared direction
 
-The deliberately classic combination of spreadsheet, text editor and card-file
-manager forms a small family of learning tools. The programs are intended to
+The deliberately classic combination of spreadsheet, text editor, card-file
+manager and file manager forms a small family of learning tools. The programs
+are intended to
 share the existing repository, but each should start independently.
 Related keyboard controls and small, clear workflows should help trainees in
 the four IHK IT professions understand the behaviour and source code from
@@ -177,8 +201,8 @@ or curriculum. The repository name remains unchanged.
 
 The shared TUI foundation is Terminal.Gui, as used by TinyCalc. This direction
 defines neither a permanent package version nor a new shared UI library. The
-family stays limited to three independent programs; PowerShell adds access
-to domain logic, but is not a fourth app.
+family includes four independent programs; PowerShell adds access
+to domain logic and remains an automation access path.
 
 ### Program cores
 
@@ -194,6 +218,26 @@ to domain logic, but is not a fourth app.
   define the interaction direction. Multi-table management and relationships
   are not part of the introduction. DBF compatibility or a dBASE programming
   language are not promised.
+- **TinyCmdr:** a simple TUI file manager with two directory panes and keyboard
+  controls. DOS-era Norton Commander and Midnight Commander guide the
+  interaction style without aiming for their complete feature sets.
+  The introduction covers directory navigation, copying, moving, renaming,
+  deleting and creating directories.
+
+### TinyCmdr: a small introduction to file management
+
+TinyCmdr should explain file systems, paths, files and directories through
+small, clear operations and their failure cases. Two directory panes help
+distinguish source and destination directories; focus, paths and actions
+must also remain understandable through text.
+
+Text previews, an editor, archive features, network access, shell execution
+and plug-ins are outside the introduction. Specific keyboard shortcuts and
+overwrite, deletion and error-handling rules remain for a later separate
+intake. This concept authorizes neither file operations nor implementation.
+Terminal.Gui, CEFR B2 and the applicable WCAG 2.2 AA review baseline apply as
+for the rest of the family; the evidence limits from issue #107 explicitly
+apply to TinyCmdr too.
 
 ### TinyDB storage and learning extensions
 
@@ -249,6 +293,8 @@ concept direction. It is not implemented and defines no new shared UI library.
 The family should show principles of larger applications through small examples:
 TinyCalc for cell models, formulas and calculations; TinyEdit for text,
 structured files and small programs; TinyDB for records, tables and forms.
+TinyCmdr covers file systems, paths, files, directories and clear file
+operations with their failure cases.
 Trainees can follow data flow, input validation, storage and the separation of
 user interaction from domain logic.
 
@@ -287,8 +333,8 @@ HTML checks do not replace that evidence.
 
 The current requirements work, its order and gates remain unchanged. This
 documentation creates no new intakes, features, projects, dependencies or
-implementation assignments. It starts neither TinyEdit nor TinyDB and changes
-neither product code nor framework.
+implementation assignments. It starts none of TinyEdit, TinyDB or TinyCmdr
+and changes neither product code nor framework.
 
 If Thorsten wants to pursue the idea later, scope, learning objectives and
 priority will be decided separately. Only then could a separate intake be

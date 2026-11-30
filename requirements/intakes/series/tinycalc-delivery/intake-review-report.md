@@ -1,129 +1,99 @@
-# TinyCalc-Serienreview nach README-Erneuerung / Series review after renewal
+# Serienreview nach Receipt-Reparatur / Series review after receipt repair
 
 ## Deutsch
 
-Ergebnis: **Ready** für Intake-Dokumentenqualität und aktuelle Quellenbindung.
-Review-ID `dce96041-569e-447b-814c-2d5e14103ef9`, geprüfte Basis
-`0351afd6cd46f121ae795550f09f90ac29e9d37d`, Datum 04.11.2026 Europe/Berlin;
-genauer UTC-Zeitpunkt im JSON. 13 Ziele, vier Wurzeln, neun harte Abhängigkeiten,
-null Campaign-Worker. Critical 0, High 0, Medium 0, Low 0; keine akzeptierten
-Risiken und keine offenen Klärungsfragen. **IR002 ist behoben.**
+Ergebnis: **Ready** für Intake-Dokumentenqualität. Review-ID
+`9b53f8f0-b268-4f75-a716-b8db0fb6eac0`; Basis
+`d9ab83cfc9a189a7b6f67dfb14fcd9ccf1d5541d`, geprüft am 30.11.2026.
+13 Ziele, vier Wurzeln, neun harte Abhängigkeiten, null Campaign-Worker.
+Null offene Befunde jeder Schwere, null akzeptierte Risiken und offene Fragen.
+Dies ist ein Review des lokalen uncommitteten Dateistands.
 
-### Erneuerung und Identität
+Ein Receipt ist ein Herkunftsnachweis, ein Hash ein Inhaltsfingerabdruck.
+Der aktuelle Agent prüft Herkunft, Quellen, Reihenfolge und Autorität frisch.
+Er ist kein neuer unabhängiger oder menschlicher Reviewer. Die bestehende
+Fachprüfung zu Zielgruppe, Vorwissen, Begriffen, vollständigem Umfang und
+Nicht-Zielen, atomaren Anforderungen, messbarer Abnahme, DE-/EN-B2 und
+textorientierten Sicherheits-/A11Y-/Plattformgrenzen wird für genau 13
+übereinstimmende Zielhashes ausdrücklich weiterverwendet.
 
-Die ausdrücklich genehmigte Operation `c0149c9a-09c8-4108-b493-02e0daccd5b2`
-erneuert ausschließlich die README-Bindungen für Rename und TUI-Funktionsvertrag.
-Die Ergänzung aus #133 beschreibt Model Routing Governance 0.2.3; sie ändert
-keine Intake-Anforderung. Beide neuen Receipts binden den README-SHA-256
-`8c3b47ff92d562f1243f64e61864837e9e690ff250399add7d962bd3ebf419be`.
-Ihre Vorgänger und zugehörigen Intake-Dateien sind bytegleich archiviert.
-Die Intake-IDs bleiben erhalten: Rename `b4f18668-0276-45ee-8a6f-16a8bd8b833d`,
-TUI-Vertrag `40e85866-18d3-4cc8-b667-a1de8da44b10`. Nur Receipt-IDs sind neu.
+### Herkunft, Quellen und Prüfung
 
-Der blockierte Review `d4536c4f-4113-4ec5-a996-41ace9efb428` mit Request,
-Ergebnis, Bericht und Prüfprotokoll bleibt im Serienarchiv
-`20261104-model-routing-readme-source-renewal/` erhalten und wird ausdrücklich
-ersetzt. Seine historische Aussage wird nicht umgeschrieben. Die Operation
-unter `specs/intake-authoring-operations/` enthält Freigabe und Hash-Lineage.
+- Alle 13 Intake-IDs bleiben erhalten; neue Receipt-IDs und eine Operation-ID.
+- Vorgänger-Snapshots und Archivkopien sind byteidentisch, physisch getrennt.
+  Alle 13 Intake-Archive sind ebenfalls byteidentisch; alte Archive bleiben.
+- Genau sechs Quellenbindungen in fünf Receipts sind nach Inhaltsvergleich
+  erneuert. Andere ursprüngliche Quellen/Hashes/Reihenfolge bleiben erhalten;
+  unmittelbares Intake-Archiv und Vorgänger-Receipt werden vorangestellt.
+- Assurance präzisiert bedingte Risiko-Evidence; AGENTS verweist auf Detailregeln;
+  README trennt SDK 11 und net10.0. Kein neuer fachlicher A11Y-Umfang,
+  Upgrade oder Risikoannahme. Details: source-assessment.md der Operation.
+- Beide vollständigen Alignment-Wege bestehen mit Exit 0: 13 Receipts,
+  Quellen, Inventar, Manifest und Serienreceipt. 68 Validatorprüfungen binden
+  bekannte Altfehler, gültige Kandidaten und acht Negativfälle in beiden Shells.
+- Erledigte Reparaturbefunde IR101 (13 Aliasbindungen) und IR102 (sechs
+  Quellenabweichungen) sind separat gebunden; keine offenen Befunde.
 
-### Abdeckung und Grenzen
+### Bindung, Grenzen und nächster Schritt
 
-Alle 13 Zieldateien werden strikt als UTF-8 ohne NUL gelesen. Normalisierte
-Hashes und Git-Blobs stehen im Ergebnis. Alle Zielhashes stimmen exakt mit
-dem archivierten angenommenen Review `0cb1a45b-9f8e-40a6-b102-1477e13b1332`
-überein; dessen fachliche Bewertung wird für unveränderte Inhalte ausdrücklich
-weiterverwendet. Dies ist kein neuer unabhängiger Fachreview. Aktuelle
-Quellenbindung, Kontext, Berechtigung, Identität und Übergaben werden neu geprüft.
+Review `dce96041-569e-447b-814c-2d5e14103ef9` ist ausdrücklich supersediert.
+Request, Ergebnis und Bericht bleiben bytegleich unter
+`requirements/intakes/series-archive/tinycalc-delivery/20261130-receipt-lineage-repair/`.
+Das neue Ergebnis bindet Request, 13 Zielhashes, alle 13 Receipts, Lineage,
+Quellenbewertung und Kandidatenprüfungen.
 
-Wiederverwendete fachliche Abdeckung: Zielgruppe, Vorwissen, Begriffserklärungen,
-DE/EN-B2 und textorientierte Leserpfade; Ziel, Scope/Nicht-Ziele, atomare
-Anforderungen und messbare Abnahmen; Sicherheit, Datenschutz, A11Y, Plattform,
-Supply-Chain, Risiken, Referenzen und normativ übereinstimmende Prompts.
-Historische oder erledigte Intakes bleiben historische Quellen. Frühere
-Produkt-Pass-Aussagen werden nicht als heutige Tests übernommen. IR001 bleibt
-erledigt; es entsteht keine neue Risikoannahme oder Produktfreigabe.
+Migration → Funktionsabnahme → A11Y → Rename, alle Status und historischen
+Abnahmen bleiben erhalten. A11Y ist allein Eligible, Sandbox eine unabhängige
+Pending-Wurzel. Ready/Eligible erteilen keine Umsetzungserlaubnis.
+Abgeschlossene Intakes bleiben abgeschlossen. Externe TinyPl0-Lieferung
+ersetzt keinen TinyCalc-Preflight.
 
-Die unveränderte Serie umfasst:
+NIST SSDF/CWE Top 25 gelten für Evidenzintegrität. Produkt-ASVS, Zero Trust
+und Produkt-AI-SBOM sind für diese lokale Dokumentenreparatur N/A; bei Dienst-,
+Architektur- oder KI-Runtimeänderung neu prüfen. Produkt-TDD/Coverage N/A
+ohne Codeänderung, Trigger Codeänderung; Governance-Tests bleiben Pflicht.
+Spätere Produkt-SBOM/VEX/SLSA, vollständige Regression sowie native
+VoiceOver-/Plattform-/Braille-Nachweise bleiben getrennt. Keine neue Rechts-
+oder Risikoentscheidung, menschliche Freigabe oder allgemeine WCAG-Zusage.
 
-1. Constitution Change — Completed, erste Wurzel.
-2. Terminal.Gui Migration — Completed.
-3. TUI-Funktionsabnahme und Regressionsvertrag — Completed.
-4. A11Y TUI — deklarierter Eligible-Kandidat.
-5. Rename MicroCalc/TinyCalc — Blocked durch A11Y.
-6. Didactic Inline Code Comment Hardening — Blocked durch Rename.
-7. Secure Development Hardening — Blocked durch Kommentar-Hardening.
-8. PL/0-Zellfunktionen V1 — Blocked durch Secure Development.
-9. Legacy-Kompatibilität V1 — Blocked durch PL/0.
-10. Formelkopie und Tabellenoperationen V1 — Blocked durch Legacy-Kompatibilität.
-11. Sandbox-Härtung — unabhängige Pending-Wurzel.
-12. RL-SE-Selbstprüfung — unabhängige Completed-Wurzel.
-13. GSDB-Intensivprüfung — unabhängige Completed-Wurzel.
-
-Neun HardCompletionGate-Kanten verbinden die ersten zehn Ziele in dieser
-Reihenfolge. Schema 2.0 trennt de-DE von der Implementierungssprache;
-Benennungsprofil, vier Rollen, sechs Sammlungen, Index, begrenzte Archiv-Aliasse
-und Inventar stimmen überein. Keine neue Lücke, Überschneidung oder Zuständigkeit
-aus der README-Ergänzung. Alle 13 Intake-Inhalte, Manifest, Serienreceipt,
-Reihenfolge und Lebenszyklusstatus bleiben bytegleich. Eligible ist keine
-Startfreigabe. A11Y und Rename behalten ihre Funktions-/Plattform-Gates.
-
-### Prüfungen und nächster Schritt
-
-Aktuelle Ausgänge stehen in `review-validation.json`: vollständiges Alignment
-in Bash und PowerShell mit allen 13 Receipts, Manifest, Serienreceipt und
-Review; beide Operationsvalidatoren; Byte-/Hash-Erhaltung, UTF-8/LF, Secrets
-und Diffprüfung. Erst diese Prüfungen schließen die isolierte Erneuerung ab.
-Keine historischen DocFX- oder Screenreader-Prüfungen werden als neu ausgeführt
-ausgegeben; kein Produkt-Build oder Restore ist für diesen Dokumentenauftrag nötig.
-
-Dokumentationsentscheidung **UpdateRequired**, Owner Thorsten Hindermann;
-Wartungsnachweis `docs/maintenance/tinycalc-readme-source-renewal-2026-11-04.md`.
-Kanonisch sind Request, gebundene Intakes und genehmigte Operation.
-Textorientiertes Markdown/JSON mit DE/EN, Source-only, kein Home-Sync.
-Neubewertung bei README-, Quellen-, Ziel-, Policy- oder Seriendrift.
-Keine Produkt-, native VoiceOver- oder Plattformabnahme.
-
-Nächster separater Befehl: `$speckit-intake-series-next tinycalc-delivery`.
-Er ermittelt Kandidaten und Blocker, ohne Produktimplementierung zu starten.
+Nächster separat genehmigter Schritt: `$speckit-analyze` für Feature 007.
+Keinen Produktlauf oder Folgefeature starten.
 
 ## English
 
-Outcome **Ready** for written intake quality and current provenance. Review
-identity, exact base and UTC timestamp are bound in the JSON. Coverage:
-13 targets, four roots, nine hard dependencies, zero campaign workers. No
-Critical/High/Medium/Low findings, accepted risks or unanswered questions.
-IR002 is resolved through explicitly authorized renewal, not hash bypass.
+Outcome: **Ready** for written intake quality at the stated base and local
+uncommitted snapshot. Coverage: 13 targets, four roots, nine hard edges,
+zero workers. No open findings, accepted risks or questions.
 
-The #133 README addition documents Model Routing Governance 0.2.3 and changes
-no intake requirement. Both new receipts bind the current README hash above.
-Predecessor receipts and target files are archived byte for byte. Intake IDs,
-all 13 intake contents, manifest, series receipt, graph, order and lifecycle
-states remain unchanged. The previous blocked review is archived and explicitly
-superseded without rewriting history. New receipt IDs identify new provenance.
+The current agent freshly assesses provenance, sources, order and authority,
+without claiming a new independent or human review. Explicitly reuse prior
+semantic assessment only for all thirteen matching target hashes: audience,
+knowledge/terms, complete scope/non-goals, atomic requirements, acceptance,
+bilingual B2 and text-first governance boundaries.
 
-All strict UTF-8 normalized target hashes match the archived accepted review.
-Its assessment of audience, prior knowledge, terminology, equivalent DE/EN B2,
-text-first usability, scope, atomic requirements, measurable acceptance,
-security/privacy/A11Y/platform/supply-chain, risks, references and prompt
-authority is explicitly reused. This is not a new independent semantic review.
-Current provenance, context, authority, identities and handoffs are reviewed
-again. Historical product evidence is not presented as a current run.
+Thirteen receipts retain intake identities and receive new receipt IDs.
+Predecessor snapshots and archive copies have identical bytes but distinct
+physical identities; intake archives also preserve exact bytes. Six assessed
+source bindings change across five receipts. Preserve every other source,
+hash and relative order, preceded by immediate predecessor sources.
+Assurance clarifies conditional risk evidence, AGENTS references detailed
+guidance and README distinguishes SDK 11 from net10.0; add no functional
+scope, upgrade or risk acceptance.
 
-The thirteen-member inventory above preserves the order: Constitution, GUI
-migration and functional contract are completed; A11Y is Eligible; Rename,
-comments, secure development, PL/0, legacy compatibility and table operations
-remain blocked in sequence. Sandbox is an independent Pending root; RL-SE and
-GSDB are independent Completed roots. The first ten members have nine ordered
-hard gates. Schema 2.0 language, naming, four roles, six collections, index,
-archive aliases and inventory agree. The README addition creates no gap,
-overlap or ownership change. Eligible grants no execution authority.
+Both full alignment paths pass with exit 0. Sixty-eight checks bind original
+failures, positive candidates and eight negative scenarios in both shells.
+Retain resolved repair findings IR101/IR102 separately. Explicitly supersede
+the previous review while retaining its exact archived request/result/report.
+Bind current request, targets, receipts and repair evidence.
 
-Current Bash/PowerShell alignment, operation, preservation, encoding, secret
-and diff outcomes are recorded in review-validation.json. No product build,
-restore, new DocFX proof or native acceptance is claimed. Documentation impact
-UpdateRequired; owner Thorsten Hindermann; bilingual maintenance record above;
-source-only, no Home sync. Re-evaluate on source, target, README, policy or graph
-drift. No human risk acceptance or product implementation is implied.
+Preserve order, statuses, history and acceptance. A11Y remains solely Eligible,
+Sandbox independently Pending; neither Ready nor eligibility grants execution.
+Completed intakes are not reactivated. External TinyPl0 delivery is not
+TinyCalc integration preflight.
 
-Next separate command: `$speckit-intake-series-next tinycalc-delivery`.
-It lists candidates and blockers; it does not start product implementation.
+SSDF/CWE govern integrity. Product ASVS/Zero Trust/AI-SBOM and TDD/coverage are
+N/A for this document task, with service/architecture/runtime/code changes as
+triggers. Governance tests remain mandatory. Retain later supply-chain,
+regression and native evidence without general WCAG, security, legal, human
+or Braille claims. The next separately authorized step is Feature 007 Analyze,
+without product execution or a subsequent feature.

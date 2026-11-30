@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "2.0",
+  "documentType": "IntakeReceipt",
+  "receiptId": "3f215855-e5df-4062-9ed4-d7b6f8eae911",
+  "intakeId": "beb93d96-c7eb-4a45-b87b-fe1c6ebd51c0",
+  "generator": {
+    "version": "0.3.6",
+    "preset": "intake-authoring-governance"
+  },
+  "createdAt": "2026-10-03T23:56:45Z",
+  "operation": {
+    "type": "Update",
+    "authorityEvidence": "Thorsten explicitly approved the eight bounded language updates, both README bindings, archive/lineage/series evidence and full re-review on 2026-10-04. Current maintenance delivery is MergeAndSync with admin bypass for formal merge rules only. Future intake scope and authority remain unchanged.",
+    "operationId": "be28da42-dfa3-406b-9d12-e84e02f1cf5f"
+  },
+  "status": "ReadyForReview",
+  "target": {
+    "path": "requirements/intakes/active/Lastenheft_A11Y_TUI.md",
+    "normalizedSha256": "7fec8e9dea123fdeb0753119d06c18a8389a24645a541d3b60413166bbcbd6e2"
+  },
+  "sources": [
+    {
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "contentType": "N/A",
+      "redirectChain": [],
+      "kind": "File",
+      "requestedUrl": "N/A",
+      "contentLength": "N/A",
+      "httpStatus": "N/A",
+      "path": "requirements/intakes/history/20261004-language-repair/Lastenheft_A11Y_TUI.md",
+      "order": 1,
+      "label": "First binding source: unchanged predecessor intake",
+      "finalUrl": "N/A",
+      "sourceId": "SRC001",
+      "gitBlob": "N/A",
+      "normalizedSha256": "820e10c7229720fbda87360b9ee1abf6ac907aa2b27a1d9dc42bfa7b110a2a01",
+      "retrievedAt": "N/A",
+      "rawSha256": "N/A",
+      "location": "Repository",
+      "proofBoundary": "Repository file; strict UTF-8 normalized SHA-256; archive preserves predecessor bytes"
+    },
+    {
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "contentType": "N/A",
+      "redirectChain": [],
+      "kind": "File",
+      "requestedUrl": "N/A",
+      "contentLength": "N/A",
+      "httpStatus": "N/A",
+      "path": "specs/intake-authoring-receipts/history/a11y-tui.20261004-language-repair.json",
+      "order": 2,
+      "label": "Archived prior receipt preserves the full original ordered source inventory",
+      "finalUrl": "N/A",
+      "sourceId": "SRC002",
+      "gitBlob": "N/A",
+      "normalizedSha256": "6a2892453458fcd2bc82703d540e7d69115c9bf5fb08522a14716e25458d592e",
+      "retrievedAt": "N/A",
+      "rawSha256": "N/A",
+      "location": "Repository",
+      "proofBoundary": "Repository file; strict UTF-8 normalized SHA-256; archive preserves predecessor bytes"
+    },
+    {
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "contentType": "N/A",
+      "redirectChain": [],
+      "kind": "File",
+      "requestedUrl": "N/A",
+      "contentLength": "N/A",
+      "httpStatus": "N/A",
+      "path": "requirements/intakes/series-archive/tinycalc-delivery/20261004-language-repair/intake-review-result.json",
+      "order": 3,
+      "label": "Binding six-finding review and approved repair boundary",
+      "finalUrl": "N/A",
+      "sourceId": "SRC003",
+      "gitBlob": "N/A",
+      "normalizedSha256": "f76344f4e2c16654362670ee4c8747438d6280ebb39e0dc5616cac194a685c3f",
+      "retrievedAt": "N/A",
+      "rawSha256": "N/A",
+      "location": "Repository",
+      "proofBoundary": "Repository file; strict UTF-8 normalized SHA-256; archive preserves predecessor bytes"
+    },
+    {
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "contentType": "N/A",
+      "redirectChain": [],
+      "kind": "Inline",
+      "requestedUrl": "N/A",
+      "contentLength": "N/A",
+      "httpStatus": "N/A",
+      "path": "N/A",
+      "order": 4,
+      "label": "Explicit current approval",
+      "finalUrl": "N/A",
+      "sourceId": "SRC004",
+      "gitBlob": "N/A",
+      "normalizedSha256": "408ec0967f777b7bf13d4a28181edef9b8ea95eedf19b9216d07af21a4360041",
+      "retrievedAt": "N/A",
+      "rawSha256": "N/A",
+      "location": "SnapshotOnly",
+      "proofBoundary": "Exact authority text retained in operation.authorityEvidence and updateAuthorityEvidence"
+    }
+  ],
+  "profile": "level2-lastenheft",
+  "languagePolicy": "GermanFirstEnglishSecond",
+  "decisions": [
+    {
+      "id": "IAD001",
+      "status": "Answered",
+      "question": "Is the Terminal.Gui migration still part of this intake?",
+      "answer": "No. The migration is technically complete; this intake verifies current interaction and accessibility behaviour.",
+      "evidence": "Repository state and approved consolidation plan."
+    },
+    {
+      "id": "IAD002",
+      "status": "Answered",
+      "question": "Which execution order is binding?",
+      "answer": "Functional acceptance precedes A11Y acceptance, and rename release-closeout follows it.",
+      "evidence": "Explicit user decision and active series."
+    },
+    {
+      "id": "IAD003",
+      "status": "Answered",
+      "question": "Does the intake permanently require one Terminal.Gui version?",
+      "answer": "No. Execution resolves the then-current explicitly approved repository pin and classifies drift without an automatic dependency upgrade.",
+      "evidence": "Explicit user decision."
+    },
+    {
+      "id": "IAD004",
+      "status": "Answered",
+      "question": "When are PTY, VoiceOver, DocFX, axe, and lynx evidence required?",
+      "answer": "The binding impact matrix selects proportionate gates; major, unclear, dependency, rename, and release-closeout changes require the full matrix.",
+      "evidence": "Approved functional contract and this intake."
+    }
+  ],
+  "openDecisionIds": [],
+  "questionCount": 4,
+  "agentSurface": {
+    "specifyCanonicalId": "speckit.specify",
+    "specifyInvocation": "$speckit-specify",
+    "autonomousCanonicalId": "speckit.autonomous",
+    "autonomousInvocation": "$speckit-autonomous"
+  },
+  "deliveryAuthority": "LocalImplementation",
+  "authorityEvidence": "The user explicitly requested implementation of the approved intake-only consolidation plan. No product implementation, commit, push, pull request, merge, bypass, provider, or follow-up-feature authority is granted.",
+  "promptState": "Enabled",
+  "provenanceMode": "Supersession",
+  "supersedes": {
+    "receiptPath": "specs/intake-authoring-receipts/history/a11y-tui.20261004-language-repair.json",
+    "receiptNormalizedSha256": "6a2892453458fcd2bc82703d540e7d69115c9bf5fb08522a14716e25458d592e",
+    "archiveReceiptPath": "specs/intake-authoring-receipts/history/a11y-tui.20261004-language-repair.json",
+    "archiveTargetPath": "requirements/intakes/history/20261004-language-repair/Lastenheft_A11Y_TUI.md",
+    "targetNormalizedSha256": "820e10c7229720fbda87360b9ee1abf6ac907aa2b27a1d9dc42bfa7b110a2a01"
+  },
+  "legacyAdoption": {
+    "priorTargetNormalizedSha256": "N/A",
+    "evidenceType": "N/A",
+    "priorGitBlob": "N/A"
+  },
+  "updateAuthorized": true,
+  "updateAuthorityEvidence": "Thorsten explicitly approved the eight bounded language updates, both README bindings, archive/lineage/series evidence and full re-review on 2026-10-04. Current maintenance delivery is MergeAndSync with admin bypass for formal merge rules only. Future intake scope and authority remain unchanged.",
+  "series": {
+    "seriesId": "5b4523b4-d946-4091-9cbc-11825af94332",
+    "manifestPath": "requirements/intakes/series/tinycalc-delivery/manifest.json",
+    "order": 4,
+    "role": "OrderedMember",
+    "supersedesIntakeIds": []
+  },
+  "nextAction": "$speckit-intake-review requirements/intakes/active/Lastenheft_A11Y_TUI.md"
+}

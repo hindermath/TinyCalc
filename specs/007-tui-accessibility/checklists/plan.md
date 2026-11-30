@@ -94,3 +94,17 @@ Frühere Checkboxen und Ergebnisse bleiben historische Dokumentenprüfungen. Die
 Dokumentennachprüfung am 21.10.2026 durch den unabhängigen Reviewer: GOV007-01 und GOV007-02 nach Korrektur IR001 erfüllt. Nur Dokumentenqualität, keine Umsetzung oder Produkt-/Screenreader-Abnahme. Hashgebundener Nachweis: `specs/intake-authoring-operations/44f5901d-e5d9-42b8-b975-4693195d034f/independent-review.json`.
 
 *Independent document recheck on 21 October 2026: both new checks passed after correction IR001. This confirms document quality only, not implementation or product/screenreader acceptance. The separate review evidence binds the final source hashes.*
+
+## Dokumentennachprüfung 2026-11-30 / Document Recheck 2026-11-30
+
+- [x] GOV007-03 Aktuelle Governance- und Umgebungsbindung ist additiv abgedeckt.
+  Durchführung: global.json/net10.0, aktuellen Assurance-Vertrag und
+  GA-007-04 mit T003/T005/T047/T048 vergleichen; scope/rationale, gültiges
+  nicht abgelaufenes UTC-reviewDue und assessmentIds-Abdeckung kontrollieren.
+  Die zehn A11Y-Anforderungen, acht Abnahmen, CQ-001/CQ-002 und 60 offenen
+  Tasks müssen erhalten bleiben. Ergebnis: als Dokumentenprüfung durch den
+  aktuellen Agenten erfüllt; keine unabhängige oder native Produktabnahme.
+  *Instructions: compare SDK/runtime, current Assurance contract and
+  GA-007-04 with the four tasks. Check risk fields and full obligation mapping;
+  retain all intake criteria, decisions and unchecked tasks. Passed as current
+  author-agent document review only, not independent/native acceptance.*

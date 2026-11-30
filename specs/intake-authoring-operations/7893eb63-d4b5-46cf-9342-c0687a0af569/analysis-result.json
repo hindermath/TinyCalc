@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0",
+  "status": "Pass",
+  "scope": "Separate read-only re-analysis after authorized minimal corrections; document quality, no implementation authority",
+  "feature": "specs/007-tui-accessibility",
+  "metrics": {
+    "requirements": 28,
+    "acceptanceCriteria": 8,
+    "openTasks": 60,
+    "completedTasks": 0,
+    "checklistItems": 55,
+    "plannedCoveragePercent": 100,
+    "openFindings": 0
+  },
+  "resolvedFindings": [
+    {
+      "id": "I001",
+      "severity": "Medium",
+      "resolution": "Explicit SDK from global.json versus net10.0 runtime separation; preflight stops on inconsistent binding sources"
+    },
+    {
+      "id": "G001",
+      "severity": "Medium",
+      "resolution": "Additive GA-007-04 and existing task mapping for conditional accepted-risk scope/rationale/reviewDue/assessmentIds; no risk accepted"
+    }
+  ],
+  "inputRawSha256": {
+    "specs/007-tui-accessibility/spec.md": "919dde32e8ab910a323d69971f8da4c7b25b9b19770341f590161c239a364d61",
+    "specs/007-tui-accessibility/plan.md": "7843b10f9c955fa35dd3181a0c1be5b8045d80d6bdf36655477b795c3ec3670b",
+    "specs/007-tui-accessibility/tasks.md": "e3e74ce3bc2d5c27ee415353ecd452a6e61257a153581325aff266abbd0f0c45",
+    "specs/007-tui-accessibility/checklists/requirements.md": "bf8e51f62cfe5d8008ed797bf7a5cd02cadddc52136d92bc4bf44081841baf49",
+    "specs/007-tui-accessibility/checklists/plan.md": "fb2e2eb9794894682f15c7ad179c51f6a5ff468e640e67f7bdb47c86a889477c",
+    "specs/007-tui-accessibility/checklists/a11y.md": "ab78a4665dfd274498ba132fe54daa43d9b3836291a8141c1a6dd2048bda2a2c",
+    "requirements/intakes/series/tinycalc-delivery/intake-review-request.json": "4ed0c1dd970543f9a336ee05d94f05ec00b3def2edd152d6cad372c50165b717",
+    "requirements/intakes/series/tinycalc-delivery/intake-review-result.json": "7cf8e3ed1ce376217c0955aef509b1383a2a56667459080574d81f139c07dc94"
+  }
+}
