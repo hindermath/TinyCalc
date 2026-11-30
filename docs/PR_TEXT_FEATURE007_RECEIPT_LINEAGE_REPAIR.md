@@ -33,6 +33,23 @@ jetzt Quellencommit, Push und PR sowie danach einen separaten Statistikcommit
 mit Vorschau, Render und Check. Kein Merge oder Implementierungsauftrag.
 Produktbuild, Produkttest und Restore bleiben außerhalb des Umfangs.
 
+### Ergänzung: TinyCmdr im Familienkonzept
+
+Der Folgeauftrag erweitert ausschließlich das unverbindliche Familienkonzept
+und Issue #108: TinyCmdr ist die vierte eigenständige TUI-App. Zwei
+Verzeichnisfenster und Tastaturbedienung orientieren sich an Norton Commander
+und Midnight Commander. Der Einstieg umfasst Verzeichnisnavigation, Kopieren,
+Verschieben, Umbenennen, Löschen und Ordner anlegen. Weitere Werkzeuge und
+konkrete Operationsregeln bleiben einem späteren eigenen Intake vorbehalten.
+Terminal.Gui, CEFR B2 und WCAG 2.2 AA soweit anwendbar gelten weiterhin;
+Issue #107 begrenzt die A11Y-Nachweise auch für TinyCmdr.
+
+Documentation Impact: UpdateRequired für Konzept und bestehendes Issue #108;
+Leserpfad Issue → Familienkonzept → A11Y-Befunde #107, Verantwortung Thorsten.
+Keine Lastenheft-/Serienänderung oder Implementierungsfreigabe. Der Auftrag
+umfasst Quellencommit/Push und einen separaten Statistikcommit/Push in PR #150,
+aber keinen Merge. Die bisherigen Reparaturergebnisse bleiben erhalten.
+
 ## English
 
 Thirteen aliased predecessor/archive bindings and six stale source hashes
@@ -60,3 +77,20 @@ tests remain mandatory. The repair itself stayed local. The subsequent
 separate statistics commit after preview, render and checks. No merge or
 implementation is authorized; product builds, tests and restores remain out
 of scope.
+
+### Addition: TinyCmdr in the family concept
+
+The follow-up extends only the non-binding family concept and issue #108:
+TinyCmdr is the fourth independent TUI app. Two directory panes and keyboard
+controls take inspiration from Norton Commander and Midnight Commander.
+The introduction covers directory navigation, copying, moving, renaming,
+deleting and creating directories. Further tools and concrete operation
+rules remain for a later separate intake. Terminal.Gui, CEFR B2 and WCAG
+2.2 AA wherever applicable remain the baseline; issue #107 also limits
+TinyCmdr accessibility evidence.
+
+Documentation Impact is UpdateRequired for the concept and existing issue
+#108, owned by Thorsten. Follow issue → family concept → A11Y findings #107.
+No requirements/series change or implementation approval. Authorize a source
+commit/push and a separate statistics commit/push in PR #150, with no merge.
+Preserve the earlier receipt-repair results.
