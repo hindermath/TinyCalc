@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "2.0",
+  "documentType": "IntakeReceipt",
+  "receiptId": "8684c617-404e-48d4-bb9c-d5811b1d2d78",
+  "intakeId": "7ed22ca9-e6ec-42b9-a9bd-824fa073be40",
+  "generator": {
+    "preset": "intake-authoring-governance",
+    "version": "0.3.14"
+  },
+  "createdAt": "2026-11-30T21:23:13Z",
+  "operation": {
+    "operationId": "7893eb63-d4b5-46cf-9342-c0687a0af569",
+    "type": "Update",
+    "authorityEvidence": "Thorsten explicitly approved PLEASE IMPLEMENT THIS PLAN: renew all 13 receipt lineages and six assessed source bindings, preserve every intake identity, target byte, historical acceptance, series order/status, 13 targets/4 roots/9 dependencies; validate transactionally, supersede the review, perform separate Series review and Feature 007 Analyze. Local governance only: no product implementation, package/build/test/restore, commit, push or PR. Exclude sheet.mcalc.json."
+  },
+  "status": "ReadyForReview",
+  "target": {
+    "path": "requirements/intakes/active/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.005-gsdb-intensive-review.md",
+    "normalizedSha256": "f4dcb3fac6cb755faed296847ffd40170f0d008fa3640e5e5fa5bc38e4af5375"
+  },
+  "sources": [
+    {
+      "sourceId": "SRC001",
+      "order": 1,
+      "kind": "File",
+      "label": "First binding source: byte-identical immediate predecessor intake / Bytegleicher unmittelbarer Intake-Vorgaenger",
+      "location": "Repository",
+      "path": "requirements/intakes/history/20261130-receipt-lineage-repair/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.005-gsdb-intensive-review.md",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "f4dcb3fac6cb755faed296847ffd40170f0d008fa3640e5e5fa5bc38e4af5375",
+      "gitBlob": "N/A",
+      "proofBoundary": "Strict UTF-8 normalized SHA-256; byte-preserved historical input, no product acceptance / Byteerhaltener historischer Eingang, keine Produktabnahme."
+    },
+    {
+      "sourceId": "SRC002",
+      "order": 2,
+      "kind": "File",
+      "label": "Frozen predecessor receipt retains complete historical provenance / Eingefrorenes Vorgaenger-Receipt bewahrt Herkunft",
+      "location": "Repository",
+      "path": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/predecessors/gsdb-spec-kit-intensivpruefung.json",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "486ad79b054a77864eb554a0fce619a41c9ecfb0054be0b237abfba03960a423",
+      "gitBlob": "N/A",
+      "proofBoundary": "Strict UTF-8 normalized SHA-256; byte-preserved historical input, no product acceptance / Byteerhaltener historischer Eingang, keine Produktabnahme."
+    },
+    {
+      "sourceId": "SRC003",
+      "order": 3,
+      "kind": "File",
+      "label": "Archived predecessor intake",
+      "location": "Repository",
+      "path": "requirements/intakes/history/pre-intake-split-20260726/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.md",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "6afdafc02e890e420351d7de2eafb68ce096b640f4a5bb2f0372aade623d86d0",
+      "gitBlob": "N/A",
+      "proofBoundary": "Repository predecessor and normalized SHA-256"
+    }
+  ],
+  "profile": "level2-lastenheft",
+  "languagePolicy": "GermanFirstEnglishSecond",
+  "decisions": [
+    {
+      "id": "IAD001",
+      "status": "Answered",
+      "question": "Welcher Zielpfad ist nach der Konsolidierung verbindlich?",
+      "answer": "requirements/intakes/active/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.005-gsdb-intensive-review.md",
+      "evidence": "specs/requirements-reconciliation-20260726/migration-proposal.json"
+    },
+    {
+      "id": "IAD002",
+      "status": "Answered",
+      "question": "Welche Delivery Authority gilt?",
+      "answer": "LocalImplementation",
+      "evidence": "The migration grants no feature-delivery authority."
+    }
+  ],
+  "openDecisionIds": [],
+  "questionCount": 0,
+  "agentSurface": {
+    "specifyCanonicalId": "speckit.specify",
+    "specifyInvocation": "$speckit-specify",
+    "autonomousCanonicalId": "speckit.autonomous",
+    "autonomousInvocation": "$speckit-autonomous"
+  },
+  "deliveryAuthority": "LocalImplementation",
+  "authorityEvidence": "LocalImplementation boundary only; this repair grants no product execution, commit, push, PR, merge or follow-on feature authority.",
+  "promptState": "Enabled",
+  "provenanceMode": "Supersession",
+  "supersedes": {
+    "targetNormalizedSha256": "f4dcb3fac6cb755faed296847ffd40170f0d008fa3640e5e5fa5bc38e4af5375",
+    "archiveTargetPath": "requirements/intakes/history/20261130-receipt-lineage-repair/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.005-gsdb-intensive-review.md",
+    "receiptPath": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/predecessors/gsdb-spec-kit-intensivpruefung.json",
+    "archiveReceiptPath": "specs/intake-authoring-receipts/history/gsdb-spec-kit-intensivpruefung.20261130-receipt-lineage-repair.json",
+    "receiptNormalizedSha256": "486ad79b054a77864eb554a0fce619a41c9ecfb0054be0b237abfba03960a423"
+  },
+  "legacyAdoption": {
+    "evidenceType": "N/A",
+    "priorTargetNormalizedSha256": "N/A",
+    "priorGitBlob": "N/A"
+  },
+  "updateAuthorized": true,
+  "updateAuthorityEvidence": "Thorsten explicitly approved PLEASE IMPLEMENT THIS PLAN: renew all 13 receipt lineages and six assessed source bindings, preserve every intake identity, target byte, historical acceptance, series order/status, 13 targets/4 roots/9 dependencies; validate transactionally, supersede the review, perform separate Series review and Feature 007 Analyze. Local governance only: no product implementation, package/build/test/restore, commit, push or PR. Exclude sheet.mcalc.json.",
+  "series": {
+    "seriesId": "5b4523b4-d946-4091-9cbc-11825af94332",
+    "manifestPath": "requirements/intakes/series/tinycalc-delivery/manifest.json",
+    "order": 13,
+    "role": "OrderedMember",
+    "supersedesIntakeIds": []
+  },
+  "nextAction": "$speckit-intake-review requirements/intakes/active/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.005-gsdb-intensive-review.md"
+}

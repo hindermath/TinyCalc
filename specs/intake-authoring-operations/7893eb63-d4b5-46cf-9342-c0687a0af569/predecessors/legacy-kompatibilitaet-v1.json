@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "2.0",
+  "documentType": "IntakeReceipt",
+  "receiptId": "8852efb7-1a9f-4e86-acd9-b6ae30c4c78c",
+  "intakeId": "749660e0-3880-4a4a-a0c4-9dd15582d96e",
+  "generator": {
+    "version": "0.3.6",
+    "preset": "intake-authoring-governance"
+  },
+  "createdAt": "2026-10-03T23:56:45Z",
+  "operation": {
+    "type": "Update",
+    "authorityEvidence": "Thorsten explicitly approved the eight bounded language updates, both README bindings, archive/lineage/series evidence and full re-review on 2026-10-04. Current maintenance delivery is MergeAndSync with admin bypass for formal merge rules only. Future intake scope and authority remain unchanged.",
+    "operationId": "7246550b-35ae-4f6a-bfa0-7feb97fa6498"
+  },
+  "status": "ReadyForReview",
+  "target": {
+    "path": "requirements/intakes/active/Lastenheft_Legacy-Kompatibilitaet_V1.md",
+    "normalizedSha256": "f24a7ff1c6d1bcde8bca45a57133de5b9f6386c4586a079d1ba743f99479863c"
+  },
+  "sources": [
+    {
+      "finalUrl": "N/A",
+      "sourceId": "SRC001",
+      "path": "requirements/intakes/history/20261004-language-repair/Lastenheft_Legacy-Kompatibilitaet_V1.md",
+      "location": "Repository",
+      "gitBlob": "N/A",
+      "etag": "N/A",
+      "rawSha256": "N/A",
+      "retrievedAt": "N/A",
+      "kind": "File",
+      "label": "First binding source: unchanged predecessor intake",
+      "contentLength": "N/A",
+      "requestedUrl": "N/A",
+      "httpStatus": "N/A",
+      "order": 1,
+      "normalizedSha256": "2e6a8036d18e7d3ed7360623f841a31411d245c5acf1441f0fe9d5877fc475b1",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "contentType": "N/A",
+      "proofBoundary": "Repository file; strict UTF-8 normalized SHA-256; archive preserves predecessor bytes"
+    },
+    {
+      "finalUrl": "N/A",
+      "sourceId": "SRC002",
+      "path": "specs/intake-authoring-receipts/history/legacy-kompatibilitaet-v1.20261004-language-repair.json",
+      "location": "Repository",
+      "gitBlob": "N/A",
+      "etag": "N/A",
+      "rawSha256": "N/A",
+      "retrievedAt": "N/A",
+      "kind": "File",
+      "label": "Archived prior receipt preserves the full original ordered source inventory",
+      "contentLength": "N/A",
+      "requestedUrl": "N/A",
+      "httpStatus": "N/A",
+      "order": 2,
+      "normalizedSha256": "7035f195514e94275854c49fa3c120f6ced984fc8a0b4a94f8012dce3ec3af7e",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "contentType": "N/A",
+      "proofBoundary": "Repository file; strict UTF-8 normalized SHA-256; archive preserves predecessor bytes"
+    },
+    {
+      "finalUrl": "N/A",
+      "sourceId": "SRC003",
+      "path": "requirements/intakes/series-archive/tinycalc-delivery/20261004-language-repair/intake-review-result.json",
+      "location": "Repository",
+      "gitBlob": "N/A",
+      "etag": "N/A",
+      "rawSha256": "N/A",
+      "retrievedAt": "N/A",
+      "kind": "File",
+      "label": "Binding six-finding review and approved repair boundary",
+      "contentLength": "N/A",
+      "requestedUrl": "N/A",
+      "httpStatus": "N/A",
+      "order": 3,
+      "normalizedSha256": "f76344f4e2c16654362670ee4c8747438d6280ebb39e0dc5616cac194a685c3f",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "contentType": "N/A",
+      "proofBoundary": "Repository file; strict UTF-8 normalized SHA-256; archive preserves predecessor bytes"
+    },
+    {
+      "finalUrl": "N/A",
+      "sourceId": "SRC004",
+      "path": "N/A",
+      "location": "SnapshotOnly",
+      "gitBlob": "N/A",
+      "etag": "N/A",
+      "rawSha256": "N/A",
+      "retrievedAt": "N/A",
+      "kind": "Inline",
+      "label": "Explicit current approval",
+      "contentLength": "N/A",
+      "requestedUrl": "N/A",
+      "httpStatus": "N/A",
+      "order": 4,
+      "normalizedSha256": "408ec0967f777b7bf13d4a28181edef9b8ea95eedf19b9216d07af21a4360041",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "contentType": "N/A",
+      "proofBoundary": "Exact authority text retained in operation.authorityEvidence and updateAuthorityEvidence"
+    }
+  ],
+  "profile": "level2-lastenheft",
+  "languagePolicy": "GermanFirstEnglishSecond",
+  "decisions": [
+    {
+      "id": "IAD001",
+      "status": "Answered",
+      "question": "Should legacy parity and structural spreadsheet features share one intake?",
+      "answer": "No. Legacy compatibility is completed first and structural spreadsheet extensions follow separately.",
+      "evidence": "Explicit user decision."
+    },
+    {
+      "id": "IAD002",
+      "status": "Answered",
+      "question": "Which MCS variants are supported?",
+      "answer": "Version 1 imports the evidenced standard and 8087 variants; JSON is the only write format.",
+      "evidence": "Explicit user decision."
+    },
+    {
+      "id": "IAD003",
+      "status": "Answered",
+      "question": "How is historical platform-specific behaviour treated?",
+      "answer": "Useful semantics receive accessible modern paths; obsolete device, path, scan-code, and video mechanics are non-goals.",
+      "evidence": "Approved source comparison."
+    },
+    {
+      "id": "IAD004",
+      "status": "Answered",
+      "question": "What counts as an authentic fixture?",
+      "answer": "A file generated and read back with the original matching compiler toolchain under a reproducible DOS environment is compiler-authentic.",
+      "evidence": "Explicit user selection."
+    },
+    {
+      "id": "IAD005",
+      "status": "Answered",
+      "question": "How is TURBOBCD.COM treated?",
+      "answer": "BCD is excluded from Version 1 because the historical MicroCalc source cannot compile with it; only authentic counter-evidence and an approved intake update can reopen scope.",
+      "evidence": "User-approved result of the BCD research gate and CALC.INC source evidence."
+    }
+  ],
+  "openDecisionIds": [],
+  "questionCount": 5,
+  "agentSurface": {
+    "specifyCanonicalId": "speckit.specify",
+    "specifyInvocation": "$speckit-specify",
+    "autonomousCanonicalId": "speckit.autonomous",
+    "autonomousInvocation": "$speckit-autonomous"
+  },
+  "deliveryAuthority": "LocalImplementation",
+  "authorityEvidence": "The user explicitly requested implementation of the approved intake-only consolidation plan. No product implementation, commit, push, pull request, merge, bypass, provider, or follow-up-feature authority is granted.",
+  "promptState": "Enabled",
+  "provenanceMode": "Supersession",
+  "supersedes": {
+    "archiveReceiptPath": "specs/intake-authoring-receipts/history/legacy-kompatibilitaet-v1.20261004-language-repair.json",
+    "archiveTargetPath": "requirements/intakes/history/20261004-language-repair/Lastenheft_Legacy-Kompatibilitaet_V1.md",
+    "targetNormalizedSha256": "2e6a8036d18e7d3ed7360623f841a31411d245c5acf1441f0fe9d5877fc475b1",
+    "receiptNormalizedSha256": "7035f195514e94275854c49fa3c120f6ced984fc8a0b4a94f8012dce3ec3af7e",
+    "receiptPath": "specs/intake-authoring-receipts/history/legacy-kompatibilitaet-v1.20261004-language-repair.json"
+  },
+  "legacyAdoption": {
+    "priorTargetNormalizedSha256": "N/A",
+    "priorGitBlob": "N/A",
+    "evidenceType": "N/A"
+  },
+  "updateAuthorized": true,
+  "updateAuthorityEvidence": "Thorsten explicitly approved the eight bounded language updates, both README bindings, archive/lineage/series evidence and full re-review on 2026-10-04. Current maintenance delivery is MergeAndSync with admin bypass for formal merge rules only. Future intake scope and authority remain unchanged.",
+  "series": {
+    "seriesId": "5b4523b4-d946-4091-9cbc-11825af94332",
+    "manifestPath": "requirements/intakes/series/tinycalc-delivery/manifest.json",
+    "order": 9,
+    "role": "OrderedMember",
+    "supersedesIntakeIds": []
+  },
+  "nextAction": "$speckit-intake-review requirements/intakes/active/Lastenheft_Legacy-Kompatibilitaet_V1.md"
+}

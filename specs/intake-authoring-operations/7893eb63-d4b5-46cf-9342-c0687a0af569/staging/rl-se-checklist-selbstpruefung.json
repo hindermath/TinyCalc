@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "2.0",
+  "documentType": "IntakeReceipt",
+  "receiptId": "e4dcfa0b-d053-4054-a103-88430f3a7b96",
+  "intakeId": "b7135933-cde5-4a5b-8409-92f68943e6f6",
+  "generator": {
+    "preset": "intake-authoring-governance",
+    "version": "0.3.14"
+  },
+  "createdAt": "2026-11-30T21:23:13Z",
+  "operation": {
+    "operationId": "7893eb63-d4b5-46cf-9342-c0687a0af569",
+    "type": "Update",
+    "authorityEvidence": "Thorsten explicitly approved PLEASE IMPLEMENT THIS PLAN: renew all 13 receipt lineages and six assessed source bindings, preserve every intake identity, target byte, historical acceptance, series order/status, 13 targets/4 roots/9 dependencies; validate transactionally, supersede the review, perform separate Series review and Feature 007 Analyze. Local governance only: no product implementation, package/build/test/restore, commit, push or PR. Exclude sheet.mcalc.json."
+  },
+  "status": "ReadyForReview",
+  "target": {
+    "path": "requirements/intakes/active/Lastenheft_RL-SE-Checklist-Selbstpruefung.004-rl-se-self-assessment.md",
+    "normalizedSha256": "96a5ef9c414d55c69ad117509d41f056f10d005824890bd5a2867eaf8ab948da"
+  },
+  "sources": [
+    {
+      "sourceId": "SRC001",
+      "order": 1,
+      "kind": "File",
+      "label": "First binding source: byte-identical immediate predecessor intake / Bytegleicher unmittelbarer Intake-Vorgaenger",
+      "location": "Repository",
+      "path": "requirements/intakes/history/20261130-receipt-lineage-repair/Lastenheft_RL-SE-Checklist-Selbstpruefung.004-rl-se-self-assessment.md",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "96a5ef9c414d55c69ad117509d41f056f10d005824890bd5a2867eaf8ab948da",
+      "gitBlob": "N/A",
+      "proofBoundary": "Strict UTF-8 normalized SHA-256; byte-preserved historical input, no product acceptance / Byteerhaltener historischer Eingang, keine Produktabnahme."
+    },
+    {
+      "sourceId": "SRC002",
+      "order": 2,
+      "kind": "File",
+      "label": "Frozen predecessor receipt retains complete historical provenance / Eingefrorenes Vorgaenger-Receipt bewahrt Herkunft",
+      "location": "Repository",
+      "path": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/predecessors/rl-se-checklist-selbstpruefung.json",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "1d1d5c342157a9e86825ceca9a2691d2a29b95d791f956fcbef15d25f51d7daa",
+      "gitBlob": "N/A",
+      "proofBoundary": "Strict UTF-8 normalized SHA-256; byte-preserved historical input, no product acceptance / Byteerhaltener historischer Eingang, keine Produktabnahme."
+    },
+    {
+      "sourceId": "SRC003",
+      "order": 3,
+      "kind": "File",
+      "label": "Archived predecessor intake",
+      "location": "Repository",
+      "path": "requirements/intakes/history/pre-intake-split-20260726/Lastenheft_RL-SE-Checklist-Selbstpruefung.md",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "9b327114465b18d8201ab6a9f975d1475bb1bfdfaa1f5f3570f7439e11b22071",
+      "gitBlob": "N/A",
+      "proofBoundary": "Repository predecessor and normalized SHA-256"
+    }
+  ],
+  "profile": "level2-lastenheft",
+  "languagePolicy": "GermanFirstEnglishSecond",
+  "decisions": [
+    {
+      "id": "IAD001",
+      "status": "Answered",
+      "question": "Welcher Zielpfad ist nach der Konsolidierung verbindlich?",
+      "answer": "requirements/intakes/active/Lastenheft_RL-SE-Checklist-Selbstpruefung.004-rl-se-self-assessment.md",
+      "evidence": "specs/requirements-reconciliation-20260726/migration-proposal.json"
+    },
+    {
+      "id": "IAD002",
+      "status": "Answered",
+      "question": "Welche Delivery Authority gilt?",
+      "answer": "LocalImplementation",
+      "evidence": "The migration grants no feature-delivery authority."
+    }
+  ],
+  "openDecisionIds": [],
+  "questionCount": 0,
+  "agentSurface": {
+    "specifyCanonicalId": "speckit.specify",
+    "specifyInvocation": "$speckit-specify",
+    "autonomousCanonicalId": "speckit.autonomous",
+    "autonomousInvocation": "$speckit-autonomous"
+  },
+  "deliveryAuthority": "LocalImplementation",
+  "authorityEvidence": "LocalImplementation boundary only; this repair grants no product execution, commit, push, PR, merge or follow-on feature authority.",
+  "promptState": "Enabled",
+  "provenanceMode": "Supersession",
+  "supersedes": {
+    "targetNormalizedSha256": "96a5ef9c414d55c69ad117509d41f056f10d005824890bd5a2867eaf8ab948da",
+    "archiveTargetPath": "requirements/intakes/history/20261130-receipt-lineage-repair/Lastenheft_RL-SE-Checklist-Selbstpruefung.004-rl-se-self-assessment.md",
+    "receiptPath": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/predecessors/rl-se-checklist-selbstpruefung.json",
+    "archiveReceiptPath": "specs/intake-authoring-receipts/history/rl-se-checklist-selbstpruefung.20261130-receipt-lineage-repair.json",
+    "receiptNormalizedSha256": "1d1d5c342157a9e86825ceca9a2691d2a29b95d791f956fcbef15d25f51d7daa"
+  },
+  "legacyAdoption": {
+    "evidenceType": "N/A",
+    "priorTargetNormalizedSha256": "N/A",
+    "priorGitBlob": "N/A"
+  },
+  "updateAuthorized": true,
+  "updateAuthorityEvidence": "Thorsten explicitly approved PLEASE IMPLEMENT THIS PLAN: renew all 13 receipt lineages and six assessed source bindings, preserve every intake identity, target byte, historical acceptance, series order/status, 13 targets/4 roots/9 dependencies; validate transactionally, supersede the review, perform separate Series review and Feature 007 Analyze. Local governance only: no product implementation, package/build/test/restore, commit, push or PR. Exclude sheet.mcalc.json.",
+  "series": {
+    "seriesId": "5b4523b4-d946-4091-9cbc-11825af94332",
+    "manifestPath": "requirements/intakes/series/tinycalc-delivery/manifest.json",
+    "order": 12,
+    "role": "OrderedMember",
+    "supersedesIntakeIds": []
+  },
+  "nextAction": "$speckit-intake-review requirements/intakes/active/Lastenheft_RL-SE-Checklist-Selbstpruefung.004-rl-se-self-assessment.md"
+}

@@ -1,17 +1,17 @@
 {
   "schemaVersion": "2.0",
   "documentType": "IntakeReceipt",
-  "receiptId": "098464e1-cbf6-4812-8b42-c88a55d3c192",
+  "receiptId": "48dba6ac-2424-49e9-bc16-ddf73bad89ea",
   "intakeId": "e53f3eee-b796-428f-9da2-dd61ee926b05",
   "generator": {
     "preset": "intake-authoring-governance",
-    "version": "0.2.1"
+    "version": "0.3.14"
   },
-  "createdAt": "2026-07-26T21:00:00Z",
+  "createdAt": "2026-11-30T21:23:13Z",
   "operation": {
-    "operationId": "9d791f78-d8ad-4076-aab6-acd550bcc331",
+    "operationId": "7893eb63-d4b5-46cf-9342-c0687a0af569",
     "type": "Update",
-    "authorityEvidence": "User-approved TinyCalc requirements and intake consolidation plan"
+    "authorityEvidence": "Thorsten explicitly approved PLEASE IMPLEMENT THIS PLAN: renew all 13 receipt lineages and six assessed source bindings, preserve every intake identity, target byte, historical acceptance, series order/status, 13 targets/4 roots/9 dependencies; validate transactionally, supersede the review, perform separate Series review and Feature 007 Analyze. Local governance only: no product implementation, package/build/test/restore, commit, push or PR. Exclude sheet.mcalc.json."
   },
   "status": "ReadyForReview",
   "target": {
@@ -22,6 +22,48 @@
     {
       "sourceId": "SRC001",
       "order": 1,
+      "kind": "File",
+      "label": "First binding source: byte-identical immediate predecessor intake / Bytegleicher unmittelbarer Intake-Vorgaenger",
+      "location": "Repository",
+      "path": "requirements/intakes/history/20261130-receipt-lineage-repair/Lastenheft_TerminalGui_Migration.003-terminalgui-migration.md",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "01db3bd8f2dc375fe1400a91580ce1a906dfc446c12fb8ad011419fe50fee94d",
+      "gitBlob": "N/A",
+      "proofBoundary": "Strict UTF-8 normalized SHA-256; byte-preserved historical input, no product acceptance / Byteerhaltener historischer Eingang, keine Produktabnahme."
+    },
+    {
+      "sourceId": "SRC002",
+      "order": 2,
+      "kind": "File",
+      "label": "Frozen predecessor receipt retains complete historical provenance / Eingefrorenes Vorgaenger-Receipt bewahrt Herkunft",
+      "location": "Repository",
+      "path": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/predecessors/terminalgui-migration.json",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "d948db6fd9164269a260de52897daa08f66062c2f24fa7b290b448ac9bb0691a",
+      "gitBlob": "N/A",
+      "proofBoundary": "Strict UTF-8 normalized SHA-256; byte-preserved historical input, no product acceptance / Byteerhaltener historischer Eingang, keine Produktabnahme."
+    },
+    {
+      "sourceId": "SRC003",
+      "order": 3,
       "kind": "File",
       "label": "Archived predecessor intake",
       "location": "Repository",
@@ -68,14 +110,15 @@
     "autonomousInvocation": "$speckit-autonomous"
   },
   "deliveryAuthority": "LocalImplementation",
-  "authorityEvidence": "Default: this migration grants no remote feature-delivery authority.",
+  "authorityEvidence": "LocalImplementation boundary only; this repair grants no product execution, commit, push, PR, merge or follow-on feature authority.",
   "promptState": "Enabled",
   "provenanceMode": "Supersession",
   "supersedes": {
-    "receiptPath": "specs/intake-authoring-receipts/history/terminalgui-migration.schema-1.1.json",
-    "targetNormalizedSha256": "3450414273d371c025e6f9303f9add3e0abf5da2754c7be5953c09b96a579bb1",
-    "archiveTargetPath": "requirements/intakes/history/pre-intake-split-20260726/Lastenheft_TerminalGui_Migration.md",
-    "archiveReceiptPath": "specs/intake-authoring-receipts/history/terminalgui-migration.schema-1.1.json"
+    "targetNormalizedSha256": "01db3bd8f2dc375fe1400a91580ce1a906dfc446c12fb8ad011419fe50fee94d",
+    "archiveTargetPath": "requirements/intakes/history/20261130-receipt-lineage-repair/Lastenheft_TerminalGui_Migration.003-terminalgui-migration.md",
+    "receiptPath": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/predecessors/terminalgui-migration.json",
+    "archiveReceiptPath": "specs/intake-authoring-receipts/history/terminalgui-migration.20261130-receipt-lineage-repair.json",
+    "receiptNormalizedSha256": "d948db6fd9164269a260de52897daa08f66062c2f24fa7b290b448ac9bb0691a"
   },
   "legacyAdoption": {
     "evidenceType": "N/A",
@@ -83,7 +126,7 @@
     "priorGitBlob": "N/A"
   },
   "updateAuthorized": true,
-  "updateAuthorityEvidence": "User-approved migration preserves predecessor evidence.",
+  "updateAuthorityEvidence": "Thorsten explicitly approved PLEASE IMPLEMENT THIS PLAN: renew all 13 receipt lineages and six assessed source bindings, preserve every intake identity, target byte, historical acceptance, series order/status, 13 targets/4 roots/9 dependencies; validate transactionally, supersede the review, perform separate Series review and Feature 007 Analyze. Local governance only: no product implementation, package/build/test/restore, commit, push or PR. Exclude sheet.mcalc.json.",
   "series": {
     "seriesId": "5b4523b4-d946-4091-9cbc-11825af94332",
     "manifestPath": "requirements/intakes/series/tinycalc-delivery/manifest.json",

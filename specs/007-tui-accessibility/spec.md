@@ -408,3 +408,34 @@ English: This bounded addendum aligns PRs #113/#114 without implementing Feature
 - GA-007-01: Bind the checked GSDB 3.4.4, Assurance 0.1.5 and 50-control map during the later source preflight; later drift needs revalidation. The 157-ID pilot matrix and RL-SE status are inputs, not A11Y acceptance.
 - GA-007-02: Separate applicability, implementation and gate outcome using the values above. N/A requires a reason/trigger; open or incomplete items need nextAction/owner/dueAt. Future product evidence remains Not Assessed until verified; open or unfulfilled mandatory items forbid Ready.
 - GA-007-03: Later Assurance evidence must bind its source documents as required by the installed validator: exact document versions in their first metadata blocks, checklist identity, compendium baseline, and exactly the two named guideline metadata sections with their version tables. Missing, duplicate or body-only versions are invalid. Do not transfer withdrawn positives or historical passes, replace native screenreader proof, or invent human risk acceptance.
+
+## Governance-Nachprüfung 2026-11-30 / Governance Recheck 2026-11-30
+
+Deutsch: Die genehmigte Receipt-Reparatur erneuert Herkunft, keinen fachlichen
+A11Y-Umfang. Frühere datierte Receipt-/Review-/Paketangaben bleiben historische
+Prüfstände; vor Umsetzung die aktuellen Dateien und Freigaben neu binden.
+SDK ist das Werkzeug zum Bauen, Runtime die Laufzeit: global.json verlangt
+derzeit SDK 11.0.100, die Projekte zielen weiterhin auf net10.0. Dies ist eine
+beobachtete Repository-Vorgabe, kein Upgrade oder dauerhafter Feature-Pin.
+Umgebungs-, Quellen- oder Freigabewidersprüche stoppen den späteren Preflight.
+
+- GA-007-04: Nur falls eine gesondert befugte menschliche Entscheidung später
+  Risiken akzeptiert, muss Assurance-Evidence zusätzlich scope, rationale und
+  ein gültiges, noch nicht abgelaufenes UTC-reviewDue enthalten. Bei
+  ReadyWithAcceptedRisks muss jeder offene oder nicht erfüllte Pflichtpunkt
+  ausdrücklich über assessmentIds zugeordnet sein. Aktuellen installierten
+  Vertrag samt Validator binden; der Agent akzeptiert kein Risiko.
+
+English: Authorized receipt repair renews provenance without adding functional
+accessibility scope. Retain dated receipt/review/package statements as historical
+snapshots; bind current files and approvals before implementation. SDK means
+the build tool and runtime means the execution environment. global.json
+currently requires SDK 11.0.100 while projects still target net10.0. This
+observes repository policy rather than upgrading or permanently pinning a
+feature. Environment/source/approval contradictions stop later preflight.
+
+- GA-007-04: Only after separately authorized human risk acceptance, Assurance
+  evidence must additionally contain scope, rationale and a valid unexpired UTC
+  reviewDue. ReadyWithAcceptedRisks requires every open or unfulfilled required
+  assessment to be explicitly covered through assessmentIds. Bind the current
+  installed contract and validator; the agent accepts no risk.

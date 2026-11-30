@@ -24,7 +24,7 @@ Die Umsetzung beginnt erst nach separatem Auftrag mit Quellen-/Dependency-Prefli
 
 | Bereich / Area | Verbindlicher Kontext / Binding context |
 |---|---|
-| Sprache / Language | C# mit .NET 10 (`net10.0`), C#-14-Toolchain gemäß Planvorlage; C# ist MSL / memory-safe C# |
+| Sprache / Language | C# mit .NET-10-Ziellaufzeit (`net10.0`); Build-SDK aus `global.json`, bei Nachprüfung 30.11.2026 SDK 11.0.100; Compiler-/Sprachstand später prüfen, C# bleibt MSL / net10.0 runtime with repository-selected build SDK, verified later |
 | Abhängigkeiten / Dependencies | Aktuell deklarierter Terminal.Gui-Pin `2.4.17`; späteren freigegebenen Pin samt vier Locks prüfen, keine normative Dauerbindung / inspect the later approved pin and four locks without permanent pinning here |
 | Produkt / Product | Lokale TUI; `Program`, interne `TuiSession`, `GridColorScheme`, `TerminalStateLease`, `HelpDocument`; getrennte Core-Engine / local TUI with separate Core |
 | Speicherung / Storage | Bestehende einzelne JSON-Tabelle, Textdruck und Hilferessource; kein neues Produktformat / existing JSON sheet, text print and help resource |
@@ -196,3 +196,27 @@ Deutsch: Akzeptanz dieses Dokumentenabgleichs bedeutet nur vollständige Zuordnu
 English: Existing tasks T003/T005/T047/T048 cover GA-007-01–03 without a new architecture, API or product capability. Bind current sources, the impact map and successor Series review; separate all three status axes with owned deadlines/triggers; validate exact bound-source metadata and bilingual guideline sections fail-closed; bind actual supply-chain proof without transferring old positives. The checked 3.4.4/0.1.5 sources are not an upgrade order or permanent dependency pin.
 
 English: Document acceptance requires complete mappings and independent document review only. All 60 tasks remain open. Preserve historical evidence, order, native feasibility gates, full regression denominators and human product boundaries. Existing regulatory questions do not create an external role gate. Current authority covers this alignment and separate Series review only; earlier dated authority statements remain historical.
+
+## Governance-Nachprüfung 2026-11-30 / Governance Recheck 2026-11-30
+
+Deutsch: GA-007-04 wird T005/T047/T048 zugeordnet: nur bei späterer ausdrücklich
+befugter menschlicher Risikoannahme scope/rationale, gültiges noch nicht
+abgelaufenes UTC-reviewDue und vollständige assessmentIds-Zuordnung prüfen.
+Keine Risikoannahme oder neue Produktfunktion in diesem Dokumentenlauf.
+T003 bindet das Build-SDK aus global.json getrennt von net10.0 und den aktuell
+freigegebenen Pin/Locks. Die Tabelle nennt bei Dependencies den historischen
+Planungsstand 2.4.17; am 30.11.2026 deklariert das Projekt 2.6.0. Daraus weder
+Freigabe noch AlreadySatisfied ableiten: Drift verlangt die bestehende
+Vollmatrix und frischen nativen Nachweis. Keine Paket-/Runtimeänderung jetzt.
+Prinzipien der Verfassung und aktuelle ausführbare Profilmatrix gemeinsam
+prüfen; widersprüchliche Bindungen bleiben ein Preflight-Stopp.
+
+English: Map GA-007-04 to T005/T047/T048: only after separately authorized human
+risk acceptance, verify scope/rationale, valid unexpired UTC reviewDue and full
+assessmentIds coverage. This document run accepts no risk or product scope.
+T003 binds the global.json build SDK separately from net10.0 and approved
+pin/locks. The dependency table retains historical 2.4.17 planning context;
+the project declares 2.6.0 on recheck. Infer neither approval nor AlreadySatisfied;
+drift requires the existing full matrix and fresh native proof. Change no package
+or runtime now. Check constitutional principles and current executable profile
+together; contradictory bindings remain a preflight stop.

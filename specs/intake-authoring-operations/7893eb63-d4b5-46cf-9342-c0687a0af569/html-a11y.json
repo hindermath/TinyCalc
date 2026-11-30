@@ -1,0 +1,204 @@
+{
+  "schemaVersion": "1.0",
+  "browser": "Existing Microsoft Edge through Playwright; no browser installation",
+  "axeIntegrity": "sha512-9WTZxEjsZ7b13TH8JPmbV2z8CHbl80/2hm3XPEG4JgNdQLK81IBRXmSxHfMAOkSqQeRxT/0dwNDz2GOm3zzpcQ==",
+  "pages": [
+    {
+      "path": "/docs/maintenance/feature007-receipt-lineage-repair-2026-11-30.html",
+      "http": 200,
+      "axeVersion": "4.14.0",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "snapshotSha256": "0a4edad4cf41aa0b01f9a25f1ac43b80ae752b8da6dbf0b6970a827be7ed7386",
+      "snapshotLines": 108,
+      "snapshotExcerpt": [
+        "- banner:",
+        "  - navigation:",
+        "    - link \"MicroCalc\":",
+        "      - /url: ../../README.html",
+        "  - list:",
+        "    - listitem",
+        "- main:",
+        "  - article:",
+        "    - heading \"Receipt-Reparatur für Feature 007 / Receipt repair for Feature 007\" [level=1]",
+        "    - heading \"Anchor Deutsch\" [level=2]:",
+        "      - link \"Anchor\":",
+        "        - /url: \"#deutsch\"",
+        "        - text: ",
+        "      - text: Deutsch",
+        "    - paragraph:",
+        "      - text: \"Die genehmigte lokale Reparatur beseitigt die 13 unzulässigen Vorgänger-/Archivbindungen und erneuert sechs fachlich geprüfte Quellenbindungen. Basis:\"",
+        "      - code: d9ab83cfc9a189a7b6f67dfb14fcd9ccf1d5541d",
+        "      - text: \". Branch:\"",
+        "      - code: codex/feature007-receipt-lineage-repair",
+        "      - text: \". Operation:\""
+      ],
+      "lynxSha256": "6b5a4fd91a36e9317f6a6ad6e7c929accc4b84b646cdcd464c81d2851bbd9f9d",
+      "lynxLines": 211,
+      "brokenLocalLinks": []
+    },
+    {
+      "path": "/docs/PR_TEXT_FEATURE007_RECEIPT_LINEAGE_REPAIR.html",
+      "http": 200,
+      "axeVersion": "4.14.0",
+      "violations": [],
+      "incomplete": [
+        "color-contrast",
+        "link-in-text-block"
+      ],
+      "snapshotSha256": "040d51116c03a40de00d925f4aacc24e7e756664f7c73c44960c6771e5386524",
+      "snapshotLines": 45,
+      "snapshotExcerpt": [
+        "- banner:",
+        "  - navigation:",
+        "    - link \"MicroCalc\":",
+        "      - /url: ../README.html",
+        "  - list:",
+        "    - listitem",
+        "- main:",
+        "  - article:",
+        "    - heading \"Receipt-Lineage für Feature 007 / Receipt lineage for Feature 007\" [level=1]",
+        "    - heading \"Anchor Deutsch\" [level=2]:",
+        "      - link \"Anchor\":",
+        "        - /url: \"#deutsch\"",
+        "        - text: ",
+        "      - text: Deutsch",
+        "    - paragraph: Die aktuelle Governance-Prüfung scheiterte an 13 Vorgänger-/Archiv-Aliassen und sechs veralteten Quellenbindungen. Die lokale Reparatur erneuert die Receipts mit getrennten byteidentischen Vorgänger-/Archivdateien und belegten Quellenänderungen. Intake-Texte, Identitäten, Serie, historische Abnahmen und Produktcode bleiben erhalten.",
+        "    - paragraph: Der getrennte Serienreview ist Ready für Dokumentenqualität. Analyze ergänzt minimal SDK-/Runtime-Trennung und bedingte Assurance-Risikofelder, anschließend keine offenen Befunde. Alle 60 Implementierungsaufgaben bleiben offen.",
+        "    - paragraph:",
+        "      - link \"Prüfbericht und Nachweisgrenzen\":",
+        "        - /url: maintenance/feature007-receipt-lineage-repair-2026-11-30.html",
+        "      - text: \". 68 Receipt-/Negativprüfungen, beide Alignment- und Reviewwege bestanden. Fünf HTML-Seiten sind mit Snapshot, axe und lynx geprüft: keine automatisierten Verstöße, aber offene manuelle Bewertungen und drei historische Evidenzlinks mit HTML-404 auf der Statistikseite. Statistikrender bleibt genehmigungsgemäß offen; Homogenität meldet ausschließlich diesen Drift. Details im Bericht. Kein allgemeiner A11Y-/Produkt-Pass. Hauptrisiko: Herkunfts- und Dokumentenqualität könnte als Produktfreigabe missverstanden werden; der Bericht trennt diese Aussagen ausdrücklich.\""
+      ],
+      "lynxSha256": "3d36416f77e3ddc3f2658b63b7b82f11bd97837ce78294164c1284a9f0b2dc2c",
+      "lynxLines": 78,
+      "brokenLocalLinks": []
+    },
+    {
+      "path": "/docs/project-statistics.html",
+      "http": 200,
+      "axeVersion": "4.14.0",
+      "violations": [],
+      "incomplete": [
+        "color-contrast",
+        "link-in-text-block"
+      ],
+      "snapshotSha256": "1791260d1f51be21b2260a3924cf672237c91b0828c9839a6ccb58d2303a7558",
+      "snapshotLines": 3783,
+      "snapshotExcerpt": [
+        "- banner:",
+        "  - navigation:",
+        "    - link \"MicroCalc\":",
+        "      - /url: ../README.html",
+        "  - list:",
+        "    - listitem",
+        "- main:",
+        "  - article:",
+        "    - heading \"Projektstatistik MicroCalc\" [level=1]",
+        "    - paragraph: \"Stand: 2026-06-19 (aktualisiert nach Lastenheft-Abarbeitungsreihenfolge)\"",
+        "    - heading \"Anchor Zweck und Pflege\" [level=2]:",
+        "      - link \"Anchor\":",
+        "        - /url: \"#zweck-und-pflege\"",
+        "        - text: ",
+        "      - text: Zweck und Pflege",
+        "    - paragraph: Diese Datei ist das fortlaufende Statistik-Register fuer MicroCalc. Sie wird nach jeder abgeschlossenen Spec-Kit-Implementierungsphase, nach jeder agentischen Aenderung am Repository und auf explizite Anforderung fortgeschrieben.",
+        "    - heading \"Anchor Methodik\" [level=2]:",
+        "      - link \"Anchor\":",
+        "        - /url: \"#methodik\"",
+        "        - text: "
+      ],
+      "lynxSha256": "219901b7cd451f0855e7a9913e247e1d272c4075a27a8d1c891226bafb420499",
+      "lynxLines": 3975,
+      "brokenLocalLinks": [
+        {
+          "url": "http://localhost:8193/requirements/intakes/series-archive/tinycalc-delivery/20261004-language-repair/intake-review-report.md",
+          "status": 404
+        },
+        {
+          "url": "http://localhost:8193/requirements/intakes/series/tinycalc-delivery/intake-review-report.md",
+          "status": 404
+        },
+        {
+          "url": "http://localhost:8193/docs/documentation-impact/npm-cache-boundary-2026-11-13.json",
+          "status": 404
+        }
+      ]
+    },
+    {
+      "path": "/README.html",
+      "http": 200,
+      "axeVersion": "4.14.0",
+      "violations": [],
+      "incomplete": [
+        "color-contrast",
+        "link-in-text-block"
+      ],
+      "snapshotSha256": "e3c016dc66bfc831da334992bcb3556b88250856a92d69c1194b088d38a4be76",
+      "snapshotLines": 1050,
+      "snapshotExcerpt": [
+        "- banner:",
+        "  - navigation:",
+        "    - link \"MicroCalc\":",
+        "      - /url: README.html",
+        "  - list:",
+        "    - listitem",
+        "- main:",
+        "  - article:",
+        "    - heading \"MicroCalc .NET 10 (Terminal.Gui)\" [level=1]",
+        "    - paragraph:",
+        "      - text: Model Routing Governance",
+        "      - strong: 0.2.6",
+        "      - text: und Autonomous Run Governance",
+        "      - strong: 0.4.10",
+        "      - text: \": Diese Lieferung aktualisiert die lokale Preset-Integration und den geprüften normalen Ausführungspfad.\"",
+        "      - link \"Nachweis und Grenzen\":",
+        "        - /url: docs/maintenance/model-routing-v026-installation.html",
+        "      - text: .",
+        "    - paragraph:",
+        "      - link \"Aktueller Dokumentationspatch-Pilot / Current documentation patch pilot\":"
+      ],
+      "lynxSha256": "308477d846fed2625d594084c0662e618b6be7284c4a606a3669762bc8fe1b11",
+      "lynxLines": 628,
+      "brokenLocalLinks": []
+    },
+    {
+      "path": "/requirements/intakes/active/Lastenheft_A11Y_TUI.html",
+      "http": 200,
+      "axeVersion": "4.14.0",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "snapshotSha256": "97b69f5179a63658d395efe78edac9e5073e742016cb6ab4279e3e9877a073bb",
+      "snapshotLines": 445,
+      "snapshotExcerpt": [
+        "- banner:",
+        "  - navigation:",
+        "    - link \"MicroCalc\":",
+        "      - /url: ../../../README.html",
+        "  - list:",
+        "    - listitem",
+        "- main:",
+        "  - article:",
+        "    - 'heading \"Lastenheft: Barrierefreiheit der TinyCalc TUI (A11Y)\" [level=1]'",
+        "    - heading \"Anchor Lesehilfe und Workflow / Reading Guide and Workflow\" [level=2]:",
+        "      - link \"Anchor\":",
+        "        - /url: \"#lesehilfe-und-workflow--reading-guide-and-workflow\"",
+        "        - text: ",
+        "      - text: Lesehilfe und Workflow / Reading Guide and Workflow",
+        "    - paragraph:",
+        "      - text: \"Deutsch: Grundlegende Tabellen-, Datei- und Tastaturbedienung genügt zum Einstieg; Spec-Kit- oder Security-Erfahrung wird nicht vorausgesetzt. Ein Intake legt den Umfang fest.\"",
+        "      - code: Specify",
+        "      - text: erstellt nur",
+        "      - code: spec.md",
+        "      - text: (Anforderungen),"
+      ],
+      "lynxSha256": "e1ee2448af0e57e4075b19c52d90d98cfd79932d317b2ec26907964ea3d1140d",
+      "lynxLines": 449,
+      "brokenLocalLinks": []
+    }
+  ],
+  "boundary": "Automated text smoke only; incomplete/manual/language-of-parts/native screenreader or Braille claims remain unverified"
+}

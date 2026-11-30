@@ -1,17 +1,17 @@
 {
   "schemaVersion": "2.0",
   "documentType": "IntakeReceipt",
-  "receiptId": "c941279d-a91f-423d-ba42-de381961b90f",
+  "receiptId": "97450043-1704-4319-bdfb-de7bab0f7c38",
   "intakeId": "04b7b43a-af45-4d3d-9d6e-95dd4d285a9f",
   "generator": {
     "preset": "intake-authoring-governance",
-    "version": "0.3.10"
+    "version": "0.3.14"
   },
-  "createdAt": "2026-10-24T17:44:42Z",
+  "createdAt": "2026-11-30T21:23:13Z",
   "operation": {
-    "authorityEvidence": "Thorsten explicitly authorized exactly five source-hash lineage corrections on 2026-10-24: PL0, Rename, sandbox-supported hardening, secure-development hardening and TUI acceptance/regression. Preserve target bytes, intake IDs, scope, DAG, order and lifecycle states. Archive predecessors, renew receipts and operation IDs, supersede old review evidence without claiming a current Ready result. No product run, product/risk/release approval, or validator weakening.",
-    "operationId": "363e883c-a20c-4a98-b4da-62a1a3b5a0f2",
-    "type": "Update"
+    "operationId": "7893eb63-d4b5-46cf-9342-c0687a0af569",
+    "type": "Update",
+    "authorityEvidence": "Thorsten explicitly approved PLEASE IMPLEMENT THIS PLAN: renew all 13 receipt lineages and six assessed source bindings, preserve every intake identity, target byte, historical acceptance, series order/status, 13 targets/4 roots/9 dependencies; validate transactionally, supersede the review, perform separate Series review and Feature 007 Analyze. Local governance only: no product implementation, package/build/test/restore, commit, push or PR. Exclude sheet.mcalc.json."
   },
   "status": "ReadyForReview",
   "target": {
@@ -22,6 +22,48 @@
     {
       "sourceId": "SRC001",
       "order": 1,
+      "kind": "File",
+      "label": "First binding source: byte-identical immediate predecessor intake / Bytegleicher unmittelbarer Intake-Vorgaenger",
+      "location": "Repository",
+      "path": "requirements/intakes/history/20261130-receipt-lineage-repair/Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "b85f66e2d0fc1ce7d47ad4328e61a007821c1f19f9d1b291e9d4533271e079fa",
+      "gitBlob": "N/A",
+      "proofBoundary": "Strict UTF-8 normalized SHA-256; byte-preserved historical input, no product acceptance / Byteerhaltener historischer Eingang, keine Produktabnahme."
+    },
+    {
+      "sourceId": "SRC002",
+      "order": 2,
+      "kind": "File",
+      "label": "Frozen predecessor receipt retains complete historical provenance / Eingefrorenes Vorgaenger-Receipt bewahrt Herkunft",
+      "location": "Repository",
+      "path": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/predecessors/sandbox-gestuetzte-secure-development-haertung.json",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "0c0581ca22f6fc4432c6cdc3d6d3ba7a92c4d4c2eef1bfd68d599990f0628e90",
+      "gitBlob": "N/A",
+      "proofBoundary": "Strict UTF-8 normalized SHA-256; byte-preserved historical input, no product acceptance / Byteerhaltener historischer Eingang, keine Produktabnahme."
+    },
+    {
+      "sourceId": "SRC003",
+      "order": 3,
       "kind": "File",
       "label": "First binding source: byte-identical predecessor intake",
       "location": "Repository",
@@ -41,8 +83,8 @@
       "proofBoundary": "Strict UTF-8 normalized SHA-256; source adoption is not product conformance / Quellenbindung ist keine Produktkonformitaet."
     },
     {
-      "sourceId": "SRC002",
-      "order": 2,
+      "sourceId": "SRC004",
+      "order": 4,
       "kind": "File",
       "label": "Byte-identical prior receipt preserves historical source order",
       "location": "Repository",
@@ -62,8 +104,8 @@
       "proofBoundary": "Strict UTF-8 normalized SHA-256; source adoption is not product conformance / Quellenbindung ist keine Produktkonformitaet."
     },
     {
-      "sourceId": "SRC003",
-      "order": 3,
+      "sourceId": "SRC005",
+      "order": 5,
       "kind": "File",
       "label": "Approved governance change source; no product acceptance inferred",
       "location": "Repository",
@@ -83,8 +125,8 @@
       "proofBoundary": "Strict UTF-8 normalized SHA-256; source adoption is not product conformance / Quellenbindung ist keine Produktkonformitaet."
     },
     {
-      "sourceId": "SRC004",
-      "order": 4,
+      "sourceId": "SRC006",
+      "order": 6,
       "kind": "File",
       "label": "Approved governance change source; no product acceptance inferred",
       "location": "Repository",
@@ -99,7 +141,7 @@
       "lastModified": "N/A",
       "redirectChain": [],
       "rawSha256": "N/A",
-      "normalizedSha256": "cd471d1c3b6d40717aee4d306e0b9e3d8a3627c39121c8114816411c411e171d",
+      "normalizedSha256": "dde3500a80dd392ae88076d6361ee0d9dd51d7bdd511e3d57e7d3d187d441fc8",
       "gitBlob": "N/A",
       "proofBoundary": "Strict UTF-8 normalized SHA-256; source adoption is not product conformance / Quellenbindung ist keine Produktkonformitaet."
     }
@@ -131,15 +173,15 @@
     "autonomousInvocation": "$speckit-autonomous"
   },
   "deliveryAuthority": "LocalImplementation",
-  "authorityEvidence": "Default: this migration grants no remote feature-delivery authority.",
+  "authorityEvidence": "LocalImplementation boundary only; this repair grants no product execution, commit, push, PR, merge or follow-on feature authority.",
   "promptState": "Enabled",
   "provenanceMode": "Supersession",
   "supersedes": {
-    "receiptPath": "specs/intake-authoring-receipts/history/sandbox-gestuetzte-secure-development-haertung.20261024-documentation-patch-lineage.json",
-    "receiptNormalizedSha256": "86ea4a406d731fb9c6633d931a625958425ffa6f7ead62a162f4fdb2f75f9f1f",
-    "archiveReceiptPath": "specs/intake-authoring-receipts/history/sandbox-gestuetzte-secure-development-haertung.20261024-documentation-patch-lineage.json",
     "targetNormalizedSha256": "b85f66e2d0fc1ce7d47ad4328e61a007821c1f19f9d1b291e9d4533271e079fa",
-    "archiveTargetPath": "requirements/intakes/history/20261024-documentation-patch-lineage/Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md"
+    "archiveTargetPath": "requirements/intakes/history/20261130-receipt-lineage-repair/Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md",
+    "receiptPath": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/predecessors/sandbox-gestuetzte-secure-development-haertung.json",
+    "archiveReceiptPath": "specs/intake-authoring-receipts/history/sandbox-gestuetzte-secure-development-haertung.20261130-receipt-lineage-repair.json",
+    "receiptNormalizedSha256": "0c0581ca22f6fc4432c6cdc3d6d3ba7a92c4d4c2eef1bfd68d599990f0628e90"
   },
   "legacyAdoption": {
     "evidenceType": "N/A",
@@ -147,7 +189,7 @@
     "priorGitBlob": "N/A"
   },
   "updateAuthorized": true,
-  "updateAuthorityEvidence": "Thorsten explicitly authorized exactly five source-hash lineage corrections on 2026-10-24: PL0, Rename, sandbox-supported hardening, secure-development hardening and TUI acceptance/regression. Preserve target bytes, intake IDs, scope, DAG, order and lifecycle states. Archive predecessors, renew receipts and operation IDs, supersede old review evidence without claiming a current Ready result. No product run, product/risk/release approval, or validator weakening.",
+  "updateAuthorityEvidence": "Thorsten explicitly approved PLEASE IMPLEMENT THIS PLAN: renew all 13 receipt lineages and six assessed source bindings, preserve every intake identity, target byte, historical acceptance, series order/status, 13 targets/4 roots/9 dependencies; validate transactionally, supersede the review, perform separate Series review and Feature 007 Analyze. Local governance only: no product implementation, package/build/test/restore, commit, push or PR. Exclude sheet.mcalc.json.",
   "series": {
     "seriesId": "5b4523b4-d946-4091-9cbc-11825af94332",
     "manifestPath": "requirements/intakes/series/tinycalc-delivery/manifest.json",

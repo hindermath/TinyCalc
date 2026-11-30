@@ -172,3 +172,27 @@ Inkremente dienen der unabhängigen Prüfung, nicht einer Teilabnahme: zuerst na
 Deutsch: T003/T005/T047/T048 konkretisieren GA-007-01–03 innerhalb der vorhandenen Aufgaben. IDs, Abhängigkeiten und Gates bleiben unverändert; keine Aufgabe wurde ausgeführt oder als erledigt markiert. Dieser Auftrag erlaubt nur den Dokumentenabgleich und getrennten Serienreview, keinen Featurelauf und keine Lieferung.
 
 English: T003/T005/T047/T048 clarify GA-007-01–03 within existing tasks. IDs, dependencies and gates are unchanged; none was executed or marked complete. This request permits document alignment and separate Series review only, not a feature run or delivery.
+
+## Additiver Governance-Abgleich 2026-11-30 / Additive Governance Alignment 2026-11-30
+
+Deutsch: Keine neue Aufgabe und kein gesetztes Erledigt-Häkchen.
+T003 muss global.json/Build-SDK und Projekt-Ziellaufzeit getrennt binden:
+beobachtet SDK 11.0.100 und net10.0, kein automatisches Upgrade. Aktuell
+deklarierter Terminal.Gui-Pin 2.6.0 ersetzt keinen freigegebenen Pin-/Lock-/
+Kompatibilitätsnachweis; frühere 2.4.17-Angaben bleiben historisch.
+GA-007-04 ergänzt T005/T047/T048: nur bei gesondert befugter menschlicher
+Risikoannahme scope/rationale, gültiges nicht abgelaufenes UTC-reviewDue und
+vollständige assessmentIds-Abdeckung offener/unerfüllter Pflichtpunkte prüfen.
+Fehlende Angaben müssen ReadyWithAcceptedRisks verhindern; der Agent darf
+weder Risikoannahme noch Freigabe erfinden. Aktuellen Assurance-Vertrag und
+Validator binden. Verfassungs-/Profil-/Freigabewidersprüche stoppen T003.
+
+English: Add no task or completed checkbox. T003 separately binds global.json
+build SDK and target runtime: observed SDK 11.0.100/net10.0, with no upgrade.
+Declared Terminal.Gui 2.6.0 is no substitute for approved pin/lock/compatibility
+proof; old 2.4.17 references remain historical. GA-007-04 supplements
+T005/T047/T048 only after separately authorized human risk acceptance:
+verify scope/rationale, valid unexpired UTC reviewDue and full assessmentIds
+coverage of open/unfulfilled obligations. Missing fields prevent
+ReadyWithAcceptedRisks; invent no acceptance or release. Bind the current
+contract/validator. Constitution/profile/approval conflicts stop T003.

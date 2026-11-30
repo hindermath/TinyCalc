@@ -1,17 +1,17 @@
 {
   "schemaVersion": "2.0",
   "documentType": "IntakeReceipt",
-  "receiptId": "8852efb7-1a9f-4e86-acd9-b6ae30c4c78c",
+  "receiptId": "93b1c2fe-6fbc-4e40-9066-9e02b0aa3325",
   "intakeId": "749660e0-3880-4a4a-a0c4-9dd15582d96e",
   "generator": {
-    "version": "0.3.6",
+    "version": "0.3.14",
     "preset": "intake-authoring-governance"
   },
-  "createdAt": "2026-10-03T23:56:45Z",
+  "createdAt": "2026-11-30T21:23:13Z",
   "operation": {
+    "operationId": "7893eb63-d4b5-46cf-9342-c0687a0af569",
     "type": "Update",
-    "authorityEvidence": "Thorsten explicitly approved the eight bounded language updates, both README bindings, archive/lineage/series evidence and full re-review on 2026-10-04. Current maintenance delivery is MergeAndSync with admin bypass for formal merge rules only. Future intake scope and authority remain unchanged.",
-    "operationId": "7246550b-35ae-4f6a-bfa0-7feb97fa6498"
+    "authorityEvidence": "Thorsten explicitly approved PLEASE IMPLEMENT THIS PLAN: renew all 13 receipt lineages and six assessed source bindings, preserve every intake identity, target byte, historical acceptance, series order/status, 13 targets/4 roots/9 dependencies; validate transactionally, supersede the review, perform separate Series review and Feature 007 Analyze. Local governance only: no product implementation, package/build/test/restore, commit, push or PR. Exclude sheet.mcalc.json."
   },
   "status": "ReadyForReview",
   "target": {
@@ -20,8 +20,50 @@
   },
   "sources": [
     {
-      "finalUrl": "N/A",
       "sourceId": "SRC001",
+      "order": 1,
+      "kind": "File",
+      "label": "First binding source: byte-identical immediate predecessor intake / Bytegleicher unmittelbarer Intake-Vorgaenger",
+      "location": "Repository",
+      "path": "requirements/intakes/history/20261130-receipt-lineage-repair/Lastenheft_Legacy-Kompatibilitaet_V1.md",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "f24a7ff1c6d1bcde8bca45a57133de5b9f6386c4586a079d1ba743f99479863c",
+      "gitBlob": "N/A",
+      "proofBoundary": "Strict UTF-8 normalized SHA-256; byte-preserved historical input, no product acceptance / Byteerhaltener historischer Eingang, keine Produktabnahme."
+    },
+    {
+      "sourceId": "SRC002",
+      "order": 2,
+      "kind": "File",
+      "label": "Frozen predecessor receipt retains complete historical provenance / Eingefrorenes Vorgaenger-Receipt bewahrt Herkunft",
+      "location": "Repository",
+      "path": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/predecessors/legacy-kompatibilitaet-v1.json",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "4d7bdc786aa59cfe0ce3cc49b36f735f91a154a8a44ca2200093ddeacab3867a",
+      "gitBlob": "N/A",
+      "proofBoundary": "Strict UTF-8 normalized SHA-256; byte-preserved historical input, no product acceptance / Byteerhaltener historischer Eingang, keine Produktabnahme."
+    },
+    {
+      "finalUrl": "N/A",
+      "sourceId": "SRC003",
       "path": "requirements/intakes/history/20261004-language-repair/Lastenheft_Legacy-Kompatibilitaet_V1.md",
       "location": "Repository",
       "gitBlob": "N/A",
@@ -33,7 +75,7 @@
       "contentLength": "N/A",
       "requestedUrl": "N/A",
       "httpStatus": "N/A",
-      "order": 1,
+      "order": 3,
       "normalizedSha256": "2e6a8036d18e7d3ed7360623f841a31411d245c5acf1441f0fe9d5877fc475b1",
       "lastModified": "N/A",
       "redirectChain": [],
@@ -42,7 +84,7 @@
     },
     {
       "finalUrl": "N/A",
-      "sourceId": "SRC002",
+      "sourceId": "SRC004",
       "path": "specs/intake-authoring-receipts/history/legacy-kompatibilitaet-v1.20261004-language-repair.json",
       "location": "Repository",
       "gitBlob": "N/A",
@@ -54,7 +96,7 @@
       "contentLength": "N/A",
       "requestedUrl": "N/A",
       "httpStatus": "N/A",
-      "order": 2,
+      "order": 4,
       "normalizedSha256": "7035f195514e94275854c49fa3c120f6ced984fc8a0b4a94f8012dce3ec3af7e",
       "lastModified": "N/A",
       "redirectChain": [],
@@ -63,7 +105,7 @@
     },
     {
       "finalUrl": "N/A",
-      "sourceId": "SRC003",
+      "sourceId": "SRC005",
       "path": "requirements/intakes/series-archive/tinycalc-delivery/20261004-language-repair/intake-review-result.json",
       "location": "Repository",
       "gitBlob": "N/A",
@@ -75,7 +117,7 @@
       "contentLength": "N/A",
       "requestedUrl": "N/A",
       "httpStatus": "N/A",
-      "order": 3,
+      "order": 5,
       "normalizedSha256": "f76344f4e2c16654362670ee4c8747438d6280ebb39e0dc5616cac194a685c3f",
       "lastModified": "N/A",
       "redirectChain": [],
@@ -84,7 +126,7 @@
     },
     {
       "finalUrl": "N/A",
-      "sourceId": "SRC004",
+      "sourceId": "SRC006",
       "path": "N/A",
       "location": "SnapshotOnly",
       "gitBlob": "N/A",
@@ -96,7 +138,7 @@
       "contentLength": "N/A",
       "requestedUrl": "N/A",
       "httpStatus": "N/A",
-      "order": 4,
+      "order": 6,
       "normalizedSha256": "408ec0967f777b7bf13d4a28181edef9b8ea95eedf19b9216d07af21a4360041",
       "lastModified": "N/A",
       "redirectChain": [],
@@ -152,15 +194,15 @@
     "autonomousInvocation": "$speckit-autonomous"
   },
   "deliveryAuthority": "LocalImplementation",
-  "authorityEvidence": "The user explicitly requested implementation of the approved intake-only consolidation plan. No product implementation, commit, push, pull request, merge, bypass, provider, or follow-up-feature authority is granted.",
+  "authorityEvidence": "LocalImplementation boundary only; this repair grants no product execution, commit, push, PR, merge or follow-on feature authority.",
   "promptState": "Enabled",
   "provenanceMode": "Supersession",
   "supersedes": {
-    "archiveReceiptPath": "specs/intake-authoring-receipts/history/legacy-kompatibilitaet-v1.20261004-language-repair.json",
-    "archiveTargetPath": "requirements/intakes/history/20261004-language-repair/Lastenheft_Legacy-Kompatibilitaet_V1.md",
-    "targetNormalizedSha256": "2e6a8036d18e7d3ed7360623f841a31411d245c5acf1441f0fe9d5877fc475b1",
-    "receiptNormalizedSha256": "7035f195514e94275854c49fa3c120f6ced984fc8a0b4a94f8012dce3ec3af7e",
-    "receiptPath": "specs/intake-authoring-receipts/history/legacy-kompatibilitaet-v1.20261004-language-repair.json"
+    "targetNormalizedSha256": "f24a7ff1c6d1bcde8bca45a57133de5b9f6386c4586a079d1ba743f99479863c",
+    "archiveTargetPath": "requirements/intakes/history/20261130-receipt-lineage-repair/Lastenheft_Legacy-Kompatibilitaet_V1.md",
+    "receiptPath": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/predecessors/legacy-kompatibilitaet-v1.json",
+    "archiveReceiptPath": "specs/intake-authoring-receipts/history/legacy-kompatibilitaet-v1.20261130-receipt-lineage-repair.json",
+    "receiptNormalizedSha256": "4d7bdc786aa59cfe0ce3cc49b36f735f91a154a8a44ca2200093ddeacab3867a"
   },
   "legacyAdoption": {
     "priorTargetNormalizedSha256": "N/A",
@@ -168,7 +210,7 @@
     "evidenceType": "N/A"
   },
   "updateAuthorized": true,
-  "updateAuthorityEvidence": "Thorsten explicitly approved the eight bounded language updates, both README bindings, archive/lineage/series evidence and full re-review on 2026-10-04. Current maintenance delivery is MergeAndSync with admin bypass for formal merge rules only. Future intake scope and authority remain unchanged.",
+  "updateAuthorityEvidence": "Thorsten explicitly approved PLEASE IMPLEMENT THIS PLAN: renew all 13 receipt lineages and six assessed source bindings, preserve every intake identity, target byte, historical acceptance, series order/status, 13 targets/4 roots/9 dependencies; validate transactionally, supersede the review, perform separate Series review and Feature 007 Analyze. Local governance only: no product implementation, package/build/test/restore, commit, push or PR. Exclude sheet.mcalc.json.",
   "series": {
     "seriesId": "5b4523b4-d946-4091-9cbc-11825af94332",
     "manifestPath": "requirements/intakes/series/tinycalc-delivery/manifest.json",

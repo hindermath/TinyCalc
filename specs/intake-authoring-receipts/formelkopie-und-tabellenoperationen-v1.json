@@ -1,17 +1,17 @@
 {
   "schemaVersion": "2.0",
   "documentType": "IntakeReceipt",
-  "receiptId": "e8dc933c-8a2c-4aef-bb82-2c81ee06b186",
+  "receiptId": "1afaf501-033c-4292-90ac-e87715a41a16",
   "intakeId": "5f813415-ee1c-42dd-bb0c-7706459d54e9",
   "generator": {
     "preset": "intake-authoring-governance",
-    "version": "0.3.6"
+    "version": "0.3.14"
   },
-  "createdAt": "2026-10-03T23:56:45Z",
+  "createdAt": "2026-11-30T21:23:13Z",
   "operation": {
+    "operationId": "7893eb63-d4b5-46cf-9342-c0687a0af569",
     "type": "Update",
-    "authorityEvidence": "Thorsten explicitly approved the eight bounded language updates, both README bindings, archive/lineage/series evidence and full re-review on 2026-10-04. Current maintenance delivery is MergeAndSync with admin bypass for formal merge rules only. Future intake scope and authority remain unchanged.",
-    "operationId": "fa75fce9-4382-4382-abf1-041d6a6b6beb"
+    "authorityEvidence": "Thorsten explicitly approved PLEASE IMPLEMENT THIS PLAN: renew all 13 receipt lineages and six assessed source bindings, preserve every intake identity, target byte, historical acceptance, series order/status, 13 targets/4 roots/9 dependencies; validate transactionally, supersede the review, perform separate Series review and Feature 007 Analyze. Local governance only: no product implementation, package/build/test/restore, commit, push or PR. Exclude sheet.mcalc.json."
   },
   "status": "ReadyForReview",
   "target": {
@@ -19,6 +19,48 @@
     "normalizedSha256": "7890c8e1358e002044b352adc94fcbe2a104f38e5fc1504f6919830de03d2fb4"
   },
   "sources": [
+    {
+      "sourceId": "SRC001",
+      "order": 1,
+      "kind": "File",
+      "label": "First binding source: byte-identical immediate predecessor intake / Bytegleicher unmittelbarer Intake-Vorgaenger",
+      "location": "Repository",
+      "path": "requirements/intakes/history/20261130-receipt-lineage-repair/Lastenheft_Formelkopie-und-Tabellenoperationen_V1.md",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "7890c8e1358e002044b352adc94fcbe2a104f38e5fc1504f6919830de03d2fb4",
+      "gitBlob": "N/A",
+      "proofBoundary": "Strict UTF-8 normalized SHA-256; byte-preserved historical input, no product acceptance / Byteerhaltener historischer Eingang, keine Produktabnahme."
+    },
+    {
+      "sourceId": "SRC002",
+      "order": 2,
+      "kind": "File",
+      "label": "Frozen predecessor receipt retains complete historical provenance / Eingefrorenes Vorgaenger-Receipt bewahrt Herkunft",
+      "location": "Repository",
+      "path": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/predecessors/formelkopie-und-tabellenoperationen-v1.json",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "9171d97bd88c430b0aa2a7635116a573c458c9eea006967d9b73ac8bc294de17",
+      "gitBlob": "N/A",
+      "proofBoundary": "Strict UTF-8 normalized SHA-256; byte-preserved historical input, no product acceptance / Byteerhaltener historischer Eingang, keine Produktabnahme."
+    },
     {
       "finalUrl": "N/A",
       "label": "First binding source: unchanged predecessor intake",
@@ -30,9 +72,9 @@
       "contentType": "N/A",
       "lastModified": "N/A",
       "location": "Repository",
-      "sourceId": "SRC001",
+      "sourceId": "SRC003",
       "httpStatus": "N/A",
-      "order": 1,
+      "order": 3,
       "gitBlob": "N/A",
       "requestedUrl": "N/A",
       "rawSha256": "N/A",
@@ -51,9 +93,9 @@
       "contentType": "N/A",
       "lastModified": "N/A",
       "location": "Repository",
-      "sourceId": "SRC002",
+      "sourceId": "SRC004",
       "httpStatus": "N/A",
-      "order": 2,
+      "order": 4,
       "gitBlob": "N/A",
       "requestedUrl": "N/A",
       "rawSha256": "N/A",
@@ -72,9 +114,9 @@
       "contentType": "N/A",
       "lastModified": "N/A",
       "location": "Repository",
-      "sourceId": "SRC003",
+      "sourceId": "SRC005",
       "httpStatus": "N/A",
-      "order": 3,
+      "order": 5,
       "gitBlob": "N/A",
       "requestedUrl": "N/A",
       "rawSha256": "N/A",
@@ -93,9 +135,9 @@
       "contentType": "N/A",
       "lastModified": "N/A",
       "location": "SnapshotOnly",
-      "sourceId": "SRC004",
+      "sourceId": "SRC006",
       "httpStatus": "N/A",
-      "order": 4,
+      "order": 6,
       "gitBlob": "N/A",
       "requestedUrl": "N/A",
       "rawSha256": "N/A",
@@ -152,15 +194,15 @@
     "autonomousInvocation": "$speckit-autonomous"
   },
   "deliveryAuthority": "LocalImplementation",
-  "authorityEvidence": "The user explicitly requested implementation of the approved intake-only consolidation plan. No product implementation, commit, push, pull request, merge, bypass, provider, or follow-up-feature authority is granted.",
+  "authorityEvidence": "LocalImplementation boundary only; this repair grants no product execution, commit, push, PR, merge or follow-on feature authority.",
   "promptState": "Enabled",
   "provenanceMode": "Supersession",
   "supersedes": {
-    "archiveTargetPath": "requirements/intakes/history/20261004-language-repair/Lastenheft_Formelkopie-und-Tabellenoperationen_V1.md",
-    "receiptNormalizedSha256": "c53e84690282b7b342f0297dd14ffaa21970edfa0c60286135e78ca62eb9e3a6",
-    "targetNormalizedSha256": "3bf64c36fde0c6e109f3e331d2595a06232deb275b3a8eb65a5136e0fd27aec8",
-    "receiptPath": "specs/intake-authoring-receipts/history/formelkopie-und-tabellenoperationen-v1.20261004-language-repair.json",
-    "archiveReceiptPath": "specs/intake-authoring-receipts/history/formelkopie-und-tabellenoperationen-v1.20261004-language-repair.json"
+    "targetNormalizedSha256": "7890c8e1358e002044b352adc94fcbe2a104f38e5fc1504f6919830de03d2fb4",
+    "archiveTargetPath": "requirements/intakes/history/20261130-receipt-lineage-repair/Lastenheft_Formelkopie-und-Tabellenoperationen_V1.md",
+    "receiptPath": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/predecessors/formelkopie-und-tabellenoperationen-v1.json",
+    "archiveReceiptPath": "specs/intake-authoring-receipts/history/formelkopie-und-tabellenoperationen-v1.20261130-receipt-lineage-repair.json",
+    "receiptNormalizedSha256": "9171d97bd88c430b0aa2a7635116a573c458c9eea006967d9b73ac8bc294de17"
   },
   "legacyAdoption": {
     "priorTargetNormalizedSha256": "N/A",
@@ -168,7 +210,7 @@
     "evidenceType": "N/A"
   },
   "updateAuthorized": true,
-  "updateAuthorityEvidence": "Thorsten explicitly approved the eight bounded language updates, both README bindings, archive/lineage/series evidence and full re-review on 2026-10-04. Current maintenance delivery is MergeAndSync with admin bypass for formal merge rules only. Future intake scope and authority remain unchanged.",
+  "updateAuthorityEvidence": "Thorsten explicitly approved PLEASE IMPLEMENT THIS PLAN: renew all 13 receipt lineages and six assessed source bindings, preserve every intake identity, target byte, historical acceptance, series order/status, 13 targets/4 roots/9 dependencies; validate transactionally, supersede the review, perform separate Series review and Feature 007 Analyze. Local governance only: no product implementation, package/build/test/restore, commit, push or PR. Exclude sheet.mcalc.json.",
   "series": {
     "seriesId": "5b4523b4-d946-4091-9cbc-11825af94332",
     "manifestPath": "requirements/intakes/series/tinycalc-delivery/manifest.json",

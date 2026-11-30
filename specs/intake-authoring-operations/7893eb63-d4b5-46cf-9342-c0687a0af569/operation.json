@@ -1,0 +1,82 @@
+{
+  "authorityEvidence": "Thorsten explicitly approved PLEASE IMPLEMENT THIS PLAN: renew all 13 receipt lineages and six assessed source bindings, preserve every intake identity, target byte, historical acceptance, series order/status, 13 targets/4 roots/9 dependencies; validate transactionally, supersede the review, perform separate Series review and Feature 007 Analyze. Local governance only: no product implementation, package/build/test/restore, commit, push or PR. Exclude sheet.mcalc.json.",
+  "publishedReceipts": [
+    "specs/intake-authoring-receipts/a11y-tui.json",
+    "specs/intake-authoring-receipts/constitution-change.json",
+    "specs/intake-authoring-receipts/didactic-inline-code-comment-hardening.json",
+    "specs/intake-authoring-receipts/formelkopie-und-tabellenoperationen-v1.json",
+    "specs/intake-authoring-receipts/gsdb-spec-kit-intensivpruefung.json",
+    "specs/intake-authoring-receipts/legacy-kompatibilitaet-v1.json",
+    "specs/intake-authoring-receipts/pl0-zellfunktionen-v1.json",
+    "specs/intake-authoring-receipts/rename-microcalc-tinycalc.json",
+    "specs/intake-authoring-receipts/rl-se-checklist-selbstpruefung.json",
+    "specs/intake-authoring-receipts/sandbox-gestuetzte-secure-development-haertung.json",
+    "specs/intake-authoring-receipts/secure-development-hardening.json",
+    "specs/intake-authoring-receipts/terminalgui-migration.json",
+    "specs/intake-authoring-receipts/tui-funktionsabnahme-und-regressionsvertrag.json"
+  ],
+  "nextAction": "Stop and report; no speckit-implement or delivery action authorized",
+  "rollbackBoundary": "Keep byte-preserved predecessor receipts and review; publish only after all candidate validators and negative cases pass. Restore originals on publication failure.",
+  "status": "Published",
+  "createdAt": "2026-11-30T21:23:13Z",
+  "reviewStatus": "Ready",
+  "validatedReceipts": [
+    "specs/intake-authoring-receipts/a11y-tui.json",
+    "specs/intake-authoring-receipts/constitution-change.json",
+    "specs/intake-authoring-receipts/didactic-inline-code-comment-hardening.json",
+    "specs/intake-authoring-receipts/formelkopie-und-tabellenoperationen-v1.json",
+    "specs/intake-authoring-receipts/gsdb-spec-kit-intensivpruefung.json",
+    "specs/intake-authoring-receipts/legacy-kompatibilitaet-v1.json",
+    "specs/intake-authoring-receipts/pl0-zellfunktionen-v1.json",
+    "specs/intake-authoring-receipts/rename-microcalc-tinycalc.json",
+    "specs/intake-authoring-receipts/rl-se-checklist-selbstpruefung.json",
+    "specs/intake-authoring-receipts/sandbox-gestuetzte-secure-development-haertung.json",
+    "specs/intake-authoring-receipts/secure-development-hardening.json",
+    "specs/intake-authoring-receipts/terminalgui-migration.json",
+    "specs/intake-authoring-receipts/tui-funktionsabnahme-und-regressionsvertrag.json"
+  ],
+  "operationId": "7893eb63-d4b5-46cf-9342-c0687a0af569",
+  "type": "Update",
+  "targetBytesUnchanged": true,
+  "intendedReceipts": [
+    "specs/intake-authoring-receipts/a11y-tui.json",
+    "specs/intake-authoring-receipts/constitution-change.json",
+    "specs/intake-authoring-receipts/didactic-inline-code-comment-hardening.json",
+    "specs/intake-authoring-receipts/formelkopie-und-tabellenoperationen-v1.json",
+    "specs/intake-authoring-receipts/gsdb-spec-kit-intensivpruefung.json",
+    "specs/intake-authoring-receipts/legacy-kompatibilitaet-v1.json",
+    "specs/intake-authoring-receipts/pl0-zellfunktionen-v1.json",
+    "specs/intake-authoring-receipts/rename-microcalc-tinycalc.json",
+    "specs/intake-authoring-receipts/rl-se-checklist-selbstpruefung.json",
+    "specs/intake-authoring-receipts/sandbox-gestuetzte-secure-development-haertung.json",
+    "specs/intake-authoring-receipts/secure-development-hardening.json",
+    "specs/intake-authoring-receipts/terminalgui-migration.json",
+    "specs/intake-authoring-receipts/tui-funktionsabnahme-und-regressionsvertrag.json"
+  ],
+  "proposalNormalizedSha256": "eeae2a52ba6d60e27317f4af244fa717acf6e6e8e0291339513a8669c80aa950",
+  "documentType": "IntakeSourceLineageOperation",
+  "proposalPath": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/proposal.json",
+  "schemaVersion": "1.0",
+  "publication": {
+    "candidateValidationSha256": "b4e9e15e9243eb7dbbc1a46e0a2d6ab27a75c18e25804f535b42437cf6d9b22e",
+    "oldReviewId": "dce96041-569e-447b-814c-2d5e14103ef9",
+    "reviewVerdict": "Pending",
+    "publishedAt": "2026-11-30T21:28:10Z",
+    "sourceAssessmentSha256": "f91cdfc8c90fc506e3dbaafc3637e3d272581561940c9e4b666ba61c7482dab8",
+    "newReviewId": "9b53f8f0-b268-4f75-a716-b8db0fb6eac0"
+  },
+  "completion": {
+    "seriesReviewId": "9b53f8f0-b268-4f75-a716-b8db0fb6eac0",
+    "seriesReviewVerdict": "Ready",
+    "analyzeStatus": "Pass",
+    "analysisResultPath": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/analysis-result.json",
+    "validationPath": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/final-validation.json",
+    "validationNormalizedSha256": "4f116e2796ae1b33a8fb534cbf0ff5201654992b93bec3a22400de201ca749dd",
+    "allImplementationTasks": "60 open",
+    "deferred": [
+      "Generated statistics clean-source render",
+      "Incomplete HTML manual accessibility assessments and three historical evidence HTML links"
+    ],
+    "delivery": "None; no commit, push or PR"
+  }
+}

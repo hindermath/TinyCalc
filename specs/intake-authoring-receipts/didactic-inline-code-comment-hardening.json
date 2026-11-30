@@ -1,17 +1,17 @@
 {
   "schemaVersion": "2.0",
   "documentType": "IntakeReceipt",
-  "receiptId": "fd3667ea-9958-48c6-864f-0c0753007535",
+  "receiptId": "1db2c44e-514a-4c2f-a517-859ac5db83f9",
   "intakeId": "38c0a42c-96b8-45fb-a3f0-3501eca07ab4",
   "generator": {
     "preset": "intake-authoring-governance",
-    "version": "0.3.4"
+    "version": "0.3.14"
   },
-  "createdAt": "2026-09-13T17:28:29Z",
+  "createdAt": "2026-11-30T21:23:13Z",
   "operation": {
-    "operationId": "6ad7011d-e755-4342-90ee-7f2cf697a159",
+    "operationId": "7893eb63-d4b5-46cf-9342-c0687a0af569",
     "type": "Update",
-    "authorityEvidence": "$speckit-intake-repair specs/intake-review-remediation/20260913/didactic-inline-code-comment-hardening/result.json"
+    "authorityEvidence": "Thorsten explicitly approved PLEASE IMPLEMENT THIS PLAN: renew all 13 receipt lineages and six assessed source bindings, preserve every intake identity, target byte, historical acceptance, series order/status, 13 targets/4 roots/9 dependencies; validate transactionally, supersede the review, perform separate Series review and Feature 007 Analyze. Local governance only: no product implementation, package/build/test/restore, commit, push or PR. Exclude sheet.mcalc.json."
   },
   "status": "ReadyForReview",
   "target": {
@@ -22,6 +22,48 @@
     {
       "sourceId": "SRC001",
       "order": 1,
+      "kind": "File",
+      "label": "First binding source: byte-identical immediate predecessor intake / Bytegleicher unmittelbarer Intake-Vorgaenger",
+      "location": "Repository",
+      "path": "requirements/intakes/history/20261130-receipt-lineage-repair/Lastenheft_Didactic-Inline-Code-Comment-Hardening.md",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "460abc8142179cc40e1d0cfe07928260456088205b3200e7ca6c6e10818e46da",
+      "gitBlob": "N/A",
+      "proofBoundary": "Strict UTF-8 normalized SHA-256; byte-preserved historical input, no product acceptance / Byteerhaltener historischer Eingang, keine Produktabnahme."
+    },
+    {
+      "sourceId": "SRC002",
+      "order": 2,
+      "kind": "File",
+      "label": "Frozen predecessor receipt retains complete historical provenance / Eingefrorenes Vorgaenger-Receipt bewahrt Herkunft",
+      "location": "Repository",
+      "path": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/predecessors/didactic-inline-code-comment-hardening.json",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "a6a74db4a009b4833e11b3d3454a6a9095d6cbae927a3b7fe6285b372bbb7e5a",
+      "gitBlob": "N/A",
+      "proofBoundary": "Strict UTF-8 normalized SHA-256; byte-preserved historical input, no product acceptance / Byteerhaltener historischer Eingang, keine Produktabnahme."
+    },
+    {
+      "sourceId": "SRC003",
+      "order": 3,
       "kind": "File",
       "label": "Byte-identical immediately preceding intake",
       "location": "Repository",
@@ -41,8 +83,8 @@
       "proofBoundary": "Immutable predecessor archive; normalized SHA-256"
     },
     {
-      "sourceId": "SRC002",
-      "order": 2,
+      "sourceId": "SRC004",
+      "order": 4,
       "kind": "File",
       "label": "Current Single review finding IR002",
       "location": "Repository",
@@ -62,8 +104,8 @@
       "proofBoundary": "Hash-bound NeedsRemediation result authorizing only the documented residual repair"
     },
     {
-      "sourceId": "SRC003",
-      "order": 3,
+      "sourceId": "SRC005",
+      "order": 5,
       "kind": "File",
       "label": "Explicitly authorized IR002 repair proposal",
       "location": "Repository",
@@ -124,14 +166,15 @@
     "autonomousInvocation": "$speckit-autonomous"
   },
   "deliveryAuthority": "LocalImplementation",
-  "authorityEvidence": "The user explicitly authorized repair of the current review finding. No commit, push, pull request, merge, bypass, provider, product implementation or follow-up-feature authority is granted.",
+  "authorityEvidence": "LocalImplementation boundary only; this repair grants no product execution, commit, push, PR, merge or follow-on feature authority.",
   "promptState": "Enabled",
   "provenanceMode": "Supersession",
   "supersedes": {
-    "receiptPath": "specs/intake-authoring-receipts/history/didactic-inline-code-comment-hardening.20260913-ir002-residual-terms.json",
-    "targetNormalizedSha256": "9c2db073ff7e3dc34b2667d2f2574bfbb1354a44e1d8a47ac929dc1c3b36aed9",
-    "archiveTargetPath": "requirements/intakes/archive/didactic-inline-code-comment-hardening/20260913-ir002-residual-terms/Lastenheft_Didactic-Inline-Code-Comment-Hardening.md",
-    "archiveReceiptPath": "specs/intake-authoring-receipts/history/didactic-inline-code-comment-hardening.20260913-ir002-residual-terms.json"
+    "targetNormalizedSha256": "460abc8142179cc40e1d0cfe07928260456088205b3200e7ca6c6e10818e46da",
+    "archiveTargetPath": "requirements/intakes/history/20261130-receipt-lineage-repair/Lastenheft_Didactic-Inline-Code-Comment-Hardening.md",
+    "receiptPath": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/predecessors/didactic-inline-code-comment-hardening.json",
+    "archiveReceiptPath": "specs/intake-authoring-receipts/history/didactic-inline-code-comment-hardening.20261130-receipt-lineage-repair.json",
+    "receiptNormalizedSha256": "a6a74db4a009b4833e11b3d3454a6a9095d6cbae927a3b7fe6285b372bbb7e5a"
   },
   "legacyAdoption": {
     "evidenceType": "N/A",
@@ -139,7 +182,7 @@
     "priorGitBlob": "N/A"
   },
   "updateAuthorized": true,
-  "updateAuthorityEvidence": "$speckit-intake-repair specs/intake-review-remediation/20260913/didactic-inline-code-comment-hardening/result.json",
+  "updateAuthorityEvidence": "Thorsten explicitly approved PLEASE IMPLEMENT THIS PLAN: renew all 13 receipt lineages and six assessed source bindings, preserve every intake identity, target byte, historical acceptance, series order/status, 13 targets/4 roots/9 dependencies; validate transactionally, supersede the review, perform separate Series review and Feature 007 Analyze. Local governance only: no product implementation, package/build/test/restore, commit, push or PR. Exclude sheet.mcalc.json.",
   "series": {
     "seriesId": "5b4523b4-d946-4091-9cbc-11825af94332",
     "manifestPath": "requirements/intakes/series/tinycalc-delivery/manifest.json",
