@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.5.1](https://github.com/hindermath/TinyCalc/compare/v0.5.0...v0.5.1) (2026-11-30)
+
+
+### Documentation / Dokumentation
+
+* add TinyCmdr to the tiny tools family concept ([dbfdb76](https://github.com/hindermath/TinyCalc/commit/dbfdb761395c37b95488aad7b9a83d6f82d2a336))
+* refresh statistics after receipt lineage repair ([743ff45](https://github.com/hindermath/TinyCalc/commit/743ff45563e97928880ddfbb7fc1ac8e4319cda6))
+* refresh statistics after TinyCmdr concept update ([ee9979a](https://github.com/hindermath/TinyCalc/commit/ee9979a83b1971cebdc395ca1bc47faeb5b2f07f))
+* refresh statistics for dependency update ([ddf70d2](https://github.com/hindermath/TinyCalc/commit/ddf70d2d6cff53ebc90564930ec4432617d86597))
+* repair intake receipt lineage and align feature 007 ([a27e675](https://github.com/hindermath/TinyCalc/commit/a27e675c15f59f574b7185e73babd1d2763333b4))
+* repair intake receipts and extend the Tiny family concept ([100e59c](https://github.com/hindermath/TinyCalc/commit/100e59c2c895c3b45a58f1c7e1542492b0c09ffe))
+
 ## [0.5.0](https://github.com/hindermath/TinyCalc/compare/v0.4.0...v0.5.0) (2026-11-20)
 
 
