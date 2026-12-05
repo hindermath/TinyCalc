@@ -1,4 +1,4 @@
-# MicroCalc .NET 10 (Terminal.Gui)
+# MicroCalc .NET 11 (Terminal.Gui)
 
 Model Routing Governance **0.2.6** und Autonomous Run Governance **0.4.10**:
 Diese Lieferung aktualisiert die lokale Preset-Integration und den geprüften
@@ -39,14 +39,14 @@ and WCAG 2.2 Level AA are the review baseline wherever applicable.*
 Dieses Repository ist ein oeffentliches Anschauungsprojekt fuer eine agentische Portierung:
 
 - Ausgangspunkt: historische Borland MicroCalc Beispielanwendung in Pascal
-- Ziel: moderne C#/.NET 10 Beispielanwendung mit Terminal UI
+- Ziel: moderne C# 15/.NET 11 Beispielanwendung mit Terminal UI
 - Zweck: nachvollziehbar zeigen, wie Agentic-AI einen strukturierten Port von Legacy-Code umsetzen kann
 
 ## Projektziel
 
 Die alte MicroCalc-Beispielanwendung (`CALC.PAS`, `CALC.INC`, `CALC.HLP`) wurde als Referenz analysiert und in eine neue Architektur ueberfuehrt:
 
-- Runtime: .NET 10
+- Runtime: .NET 11
 - UI: Terminal.Gui
 - Domainenlogik: getrennt von UI
 - Tests: Core-Tests + erweiterte Regressionstests
@@ -231,10 +231,10 @@ In `tests/MicroCalc.Tui.Tests` (in erweiterten PR-Branches):
 ## Lokales Starten
 
 Zum Bauen das in `global.json` angegebene .NET SDK 11 verwenden. Für Tests
-und die Ausführung wird .NET 10 (`net10.0`) benötigt.
+und die Ausführung wird .NET 11 (`net11.0`) benötigt.
 
 Build with the .NET 11 SDK specified in `global.json`. Tests and execution
-require .NET 10 (`net10.0`).
+require .NET 11 (`net11.0`).
 
 
 ```bash

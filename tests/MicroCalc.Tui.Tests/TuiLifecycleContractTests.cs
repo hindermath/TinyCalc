@@ -1,6 +1,7 @@
 using MicroCalc.Core.Model;
 using Terminal.Gui.Input;
 using System.Diagnostics;
+using System.Reflection;
 using System.Text.Json.Nodes;
 using MicroCalc.ContractEvidence;
 
@@ -20,8 +21,11 @@ public sealed class TuiLifecycleContractTests
     {
         var proof = new ExecutedPathProof(id);
         using var directory = new OwnedContractDirectory();
-        var configuration = AppContext.BaseDirectory.Contains($"{Path.DirectorySeparatorChar}Release{Path.DirectorySeparatorChar}", StringComparison.Ordinal) ? "Release" : "Debug";
-        var source = Path.Combine(FormulaContractCases.RepositoryRoot, "src/MicroCalc.Tui/bin", configuration, "net10.0");
+        var appAssembly = typeof(TuiLifecycleContractTests).Assembly
+            .GetCustomAttributes<AssemblyMetadataAttribute>()
+            .Single(attribute => attribute.Key == "MicroCalcSmokeTargetPath").Value;
+        Assert.True(File.Exists(appAssembly), $"Built MicroCalc application not found: {appAssembly}");
+        var source = Path.GetDirectoryName(appAssembly)!;
         // DE: Fehlende Hilfe nur in einer eigenen Binary-Kopie simulieren; laufende Benutzer-Apps bleiben unberührt.
         // EN: Simulate missing help only in an owned binary copy; leave running user applications untouched.
         foreach (var file in Directory.GetFiles(source, "*", SearchOption.AllDirectories))
@@ -32,7 +36,7 @@ public sealed class TuiLifecycleContractTests
             File.Copy(file, target);
         }
         var start = new ProcessStartInfo("dotnet") { UseShellExecute = false, RedirectStandardOutput = true, RedirectStandardError = true, WorkingDirectory = directory.Path };
-        start.ArgumentList.Add(Path.Combine(directory.Path, "MicroCalc.Tui.dll"));
+        start.ArgumentList.Add(Path.Combine(directory.Path, Path.GetFileName(appAssembly)!));
         start.ArgumentList.Add("--smoke");
         proof.BeginExecution();
         using var process = Process.Start(start)!;

@@ -15,7 +15,7 @@ public sealed class PtyCaptureAdapterTests
         await RunFixture("delayed", (exit, output, directory) =>
         {
             Assert.True(exit == 0, output);
-            Assert.Contains("MicroCalc .NET 10", File.ReadAllText(Path.Combine(directory, "grid.bin")));
+            Assert.Contains("MicroCalc .NET 11", File.ReadAllText(Path.Combine(directory, "grid.bin")));
             var grid = new TerminalScreen(80, 24);
             grid.Feed(File.ReadAllText(Path.Combine(directory, "grid.bin")));
             Assert.True(grid.IsComplete);
@@ -65,7 +65,7 @@ public sealed class PtyCaptureAdapterTests
                 [ "$mode" != early-exit ] || exit 0
                 if [ "$mode" = delayed ]; then sleep 4; fi
                 if [ "$mode" != missing-grid ]; then
-                  printf 'MicroCalc .NET 10\nF\033[0mile\n01 G\nA1  Text  AutoCalc: ON\n'
+                  printf 'MicroCalc .NET 11\nF\033[0mile\n01 G\nA1  Text  AutoCalc: ON\n'
                 fi
                 IFS= read -r -n 1 key
                 [ "$key" = 7 ] || exit 9
