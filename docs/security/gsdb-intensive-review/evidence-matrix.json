@@ -783,8 +783,8 @@
       "sourceClass": "Constitution",
       "path": "constitution.md",
       "version": "Current",
-      "reviewedAt": "2026-11-13",
-      "normalizedSha256": "6c29da01bf10fe4738fb822ae04b2b46412a5da796d2fc4b43b52c7f5056b731",
+      "reviewedAt": "2026-12-06",
+      "normalizedSha256": "853cb3f11f870f415575ec7f73df6d65972ea0ccf1e1c2b3a49611ce7210b9de",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -798,8 +798,8 @@
       "sourceClass": "Constitution",
       "path": ".specify/memory/constitution.md",
       "version": "Current",
-      "reviewedAt": "2026-11-13",
-      "normalizedSha256": "6c29da01bf10fe4738fb822ae04b2b46412a5da796d2fc4b43b52c7f5056b731",
+      "reviewedAt": "2026-12-06",
+      "normalizedSha256": "853cb3f11f870f415575ec7f73df6d65972ea0ccf1e1c2b3a49611ce7210b9de",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
