@@ -12,19 +12,7 @@ public sealed class PtyCaptureAdapterTests
     public async Task DelayedStates_AreCapturedBeforeInputAdvances()
     {
         if (!OperatingSystem.IsMacOS()) return; // Native Expect proof is macOS-only, not cross-platform product evidence.
-        await RunFixture("delayed", (exit, output, directory) =>
-        {
-            Assert.True(exit == 0, output);
-            Assert.Contains("MicroCalc .NET 11", File.ReadAllText(Path.Combine(directory, "grid.bin")));
-            var grid = new TerminalScreen(80, 24);
-            grid.Feed(File.ReadAllText(Path.Combine(directory, "grid.bin")));
-            Assert.True(grid.IsComplete);
-            Assert.Contains("File", grid.Text);
-            Assert.Contains("Edit A1", File.ReadAllText(Path.Combine(directory, "editor.bin")));
-            Assert.Contains("7.00", File.ReadAllText(Path.Combine(directory, "committed.bin"),
-                new System.Text.UTF8Encoding(false, true)));
-            Assert.Contains("PTY_RESTORED|0", File.ReadAllText(Path.Combine(directory, "restored.bin")));
-        });
+        await RunFixture("delayed", expectSuccess: true);
     }
 
     /// <summary>Fehlende Zustände und Prozessfehler bleiben blockierend. / Missing states and process failures remain blocking.</summary>
@@ -40,18 +28,13 @@ public sealed class PtyCaptureAdapterTests
     public async Task InvalidProcess_CannotProduceSuccessfulCapture(string mode)
     {
         if (!OperatingSystem.IsMacOS()) return;
-        await RunFixture(mode, (exit, output, _) =>
-        {
-            Assert.NotEqual(0, exit);
-            Assert.Contains("PTY_CAPTURE_FAIL:", output);
-        });
+        await RunFixture(mode, expectSuccess: false);
     }
 
-    private static async Task RunFixture(string mode, Action<int, string, string> verify)
+    private static async Task RunFixture(string mode, bool expectSuccess)
     {
         Assert.Contains(mode, new[] { "delayed", "missing-grid", "missing-value", "early-exit", "bad-exit", "invalid-utf8", "partial-ansi" });
-        var directory = Path.Combine(Path.GetTempPath(), "tinycalc-pty-adapter-" + Guid.NewGuid().ToString("N"));
-        Directory.CreateDirectory(directory);
+        var directory = Directory.CreateTempSubdirectory("tinycalc-pty-adapter-").FullName;
         try
         {
             var script = Path.Combine(directory, "fixture.sh");
@@ -109,7 +92,28 @@ public sealed class PtyCaptureAdapterTests
                 await process.WaitForExitAsync(cleanup.Token);
                 throw new TimeoutException("Owned adapter fixture exceeded the unchanged PTY deadline.");
             }
-            verify(process.ExitCode, (await stdout) + (await stderr), directory);
+            var exit = process.ExitCode;
+            var output = (await stdout) + (await stderr);
+            if (!expectSuccess)
+            {
+                Assert.NotEqual(0, exit);
+                Assert.Contains("PTY_CAPTURE_FAIL:", output);
+                return;
+            }
+
+            // DE: Nur feste Dateinamen im selbst erstellten Verzeichnis lesen.
+            // EN: Read only fixed file names beneath the directory created by this fixture.
+            Assert.True(exit == 0, output);
+            var gridText = File.ReadAllText(Path.Combine(directory, "grid.bin"));
+            Assert.Contains("MicroCalc .NET 11", gridText);
+            var grid = new TerminalScreen(80, 24);
+            grid.Feed(gridText);
+            Assert.True(grid.IsComplete);
+            Assert.Contains("File", grid.Text);
+            Assert.Contains("Edit A1", File.ReadAllText(Path.Combine(directory, "editor.bin")));
+            Assert.Contains("7.00", File.ReadAllText(Path.Combine(directory, "committed.bin"),
+                new System.Text.UTF8Encoding(false, true)));
+            Assert.Contains("PTY_RESTORED|0", File.ReadAllText(Path.Combine(directory, "restored.bin")));
         }
         finally { Directory.Delete(directory, recursive: true); }
     }
