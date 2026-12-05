@@ -1,22 +1,22 @@
 {
   "schemaVersion": "2.0",
   "documentType": "IntakeReceipt",
-  "receiptId": "97450043-1704-4319-bdfb-de7bab0f7c38",
+  "receiptId": "79cdf7a8-55cd-4e4e-a68a-079a1a69da4c",
   "intakeId": "04b7b43a-af45-4d3d-9d6e-95dd4d285a9f",
   "generator": {
     "preset": "intake-authoring-governance",
     "version": "0.3.14"
   },
-  "createdAt": "2026-11-30T21:23:13Z",
+  "createdAt": "2026-12-05T21:45:10Z",
   "operation": {
-    "operationId": "7893eb63-d4b5-46cf-9342-c0687a0af569",
+    "operationId": "648010e0-0048-446f-a66d-efac60971ce6",
     "type": "Update",
-    "authorityEvidence": "Thorsten explicitly approved PLEASE IMPLEMENT THIS PLAN: renew all 13 receipt lineages and six assessed source bindings, preserve every intake identity, target byte, historical acceptance, series order/status, 13 targets/4 roots/9 dependencies; validate transactionally, supersede the review, perform separate Series review and Feature 007 Analyze. Local governance only: no product implementation, package/build/test/restore, commit, push or PR. Exclude sheet.mcalc.json."
+    "authorityEvidence": "Thorsten asked to correct the reviewed intakes locally on 2026-12-05. No execution, baseline approval, deployment, commit, or remote delivery."
   },
   "status": "ReadyForReview",
   "target": {
     "path": "requirements/intakes/active/Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md",
-    "normalizedSha256": "b85f66e2d0fc1ce7d47ad4328e61a007821c1f19f9d1b291e9d4533271e079fa"
+    "normalizedSha256": "58f5f7ce72fd6aab5d125ab5e2163de0398e40e26e2f65c34dd17b94ad867f68"
   },
   "sources": [
     {
@@ -144,6 +144,27 @@
       "normalizedSha256": "dde3500a80dd392ae88076d6361ee0d9dd51d7bdd511e3d57e7d3d187d441fc8",
       "gitBlob": "N/A",
       "proofBoundary": "Strict UTF-8 normalized SHA-256; source adoption is not product conformance / Quellenbindung ist keine Produktkonformitaet."
+    },
+    {
+      "kind": "File",
+      "label": "TinyCalc assessment predecessor context",
+      "location": "Repository",
+      "path": "requirements/intakes/active/Lastenheft_Secure-Development-Hardening.md",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "8b52ca4953d74cc5e647b82ecbeea2adfcfbff3ebbc00f58196c8ee36143d402",
+      "gitBlob": "N/A",
+      "proofBoundary": "ContextOnlyNotSeriesGate",
+      "order": 7,
+      "sourceId": "SRC007"
     }
   ],
   "profile": "level2-lastenheft",
@@ -173,15 +194,15 @@
     "autonomousInvocation": "$speckit-autonomous"
   },
   "deliveryAuthority": "LocalImplementation",
-  "authorityEvidence": "LocalImplementation boundary only; this repair grants no product execution, commit, push, PR, merge or follow-on feature authority.",
+  "authorityEvidence": "Thorsten asked to correct the reviewed intakes locally on 2026-12-05. No execution, baseline approval, deployment, commit, or remote delivery.",
   "promptState": "Enabled",
   "provenanceMode": "Supersession",
   "supersedes": {
-    "targetNormalizedSha256": "b85f66e2d0fc1ce7d47ad4328e61a007821c1f19f9d1b291e9d4533271e079fa",
-    "archiveTargetPath": "requirements/intakes/history/20261130-receipt-lineage-repair/Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md",
-    "receiptPath": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/predecessors/sandbox-gestuetzte-secure-development-haertung.json",
-    "archiveReceiptPath": "specs/intake-authoring-receipts/history/sandbox-gestuetzte-secure-development-haertung.20261130-receipt-lineage-repair.json",
-    "receiptNormalizedSha256": "0c0581ca22f6fc4432c6cdc3d6d3ba7a92c4d4c2eef1bfd68d599990f0628e90"
+    "receiptPath": "specs/intake-authoring-receipts/history/sandbox-gestuetzte-secure-development-haertung-648010e0-0048-446f-a66d-efac60971ce6.json",
+    "receiptNormalizedSha256": "121e89dd02f87704a4a772c4f3683f330c511025e8401f5121f1338f5310b49b",
+    "targetNormalizedSha256": "2a57bcfe0e835db14499fabf2b594622020575de4d746d5aa2ad7629c2383863",
+    "archiveTargetPath": "specs/intake-authoring-archive/04b7b43a-af45-4d3d-9d6e-95dd4d285a9f/648010e0-0048-446f-a66d-efac60971ce6/target.md",
+    "archiveReceiptPath": "specs/intake-authoring-archive/04b7b43a-af45-4d3d-9d6e-95dd4d285a9f/648010e0-0048-446f-a66d-efac60971ce6/receipt.json"
   },
   "legacyAdoption": {
     "evidenceType": "N/A",
@@ -189,7 +210,7 @@
     "priorGitBlob": "N/A"
   },
   "updateAuthorized": true,
-  "updateAuthorityEvidence": "Thorsten explicitly approved PLEASE IMPLEMENT THIS PLAN: renew all 13 receipt lineages and six assessed source bindings, preserve every intake identity, target byte, historical acceptance, series order/status, 13 targets/4 roots/9 dependencies; validate transactionally, supersede the review, perform separate Series review and Feature 007 Analyze. Local governance only: no product implementation, package/build/test/restore, commit, push or PR. Exclude sheet.mcalc.json.",
+  "updateAuthorityEvidence": "Thorsten asked to correct the reviewed intakes locally on 2026-12-05. No execution, baseline approval, deployment, commit, or remote delivery.",
   "series": {
     "seriesId": "5b4523b4-d946-4091-9cbc-11825af94332",
     "manifestPath": "requirements/intakes/series/tinycalc-delivery/manifest.json",

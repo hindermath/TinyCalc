@@ -108,7 +108,7 @@ proc checkpoint {name} {
     close $file
 }
 set failed [catch {
-    awaitOutput grid {"MicroCalc .NET 10" "A1  Text  AutoCalc: ON" "File" "01 "} 0
+    awaitOutput grid {"MicroCalc .NET 11" "A1  Text  AutoCalc: ON" "File" "01 "} 0
     checkpoint grid
     if {$scenario eq "accessibility"} {
         send -- "\033\[C"

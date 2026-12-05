@@ -172,7 +172,7 @@ public sealed class TuiTerminalContractTests
             Assert.Equal(width, ui.App.Driver!.Cols);
             Assert.Equal(height, ui.App.Driver.Rows);
             var grid = Capture("grid");
-            Assert.Contains("MicroCalc .NET 10", grid);
+            Assert.Contains("MicroCalc .NET 11", grid);
             Assert.Contains("01 ", grid);
             Assert.Contains("A1  Text  AutoCalc: ON", grid);
             ui.Send(new Key('7'));
@@ -246,7 +246,7 @@ public sealed class TuiTerminalContractTests
             return screen;
         }
         var grid = Read("grid");
-        Assert.Contains("MicroCalc .NET 10", grid.Text);
+        Assert.Contains("MicroCalc .NET 11", grid.Text);
         Assert.Contains("A1  Text  AutoCalc: ON", grid.Text);
         Assert.Contains("File", grid.Text);
         Assert.Contains("01 ", grid.Text);

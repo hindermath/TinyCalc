@@ -75,7 +75,7 @@ internal sealed class TuiSession : IDisposable
     {
         var window = new Window
         {
-            Title = "MicroCalc .NET 10",
+            Title = "MicroCalc .NET 11",
             X = 0,
             Y = 0,
             Width = Dim.Fill(),

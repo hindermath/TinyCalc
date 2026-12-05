@@ -1,5 +1,17 @@
 # Quelleninventar der GSDB-Intensivprüfung / GSDB Intensive Review Source Inventory
 
+## TinyCalc-Toolchain / TinyCalc toolchain: 2026-12-06
+
+DE: Nachprüfung nur für die zwei bytegleichen Constitution-Dateien nach der
+Umstellung von TinyCalc auf .NET 11 und C# 15. Die kanonische JSON-Matrix bindet
+die neuen Prüfsummen. [Unveränderter Vorgänger](history/evidence-matrix-before-net11-toolchain-20261206.json).
+Kontrollbewertungen, Findings und Freigaben bleiben unverändert.
+
+EN: Rechecked only the two byte-identical constitution files after TinyCalc's
+migration to .NET 11 and C# 15. The canonical JSON matrix records the new
+hashes. The linked predecessor is unchanged. Control dispositions, findings
+and approvals are unchanged.
+
 > DE: Historische Lesesicht; aktuelle technische Versions- und Hashbindungen: [Rollout-Nachweis](../../maintenance/gsdb-security-rollout-bindings-2026-11-13.md). Fachliche Dispositionen bleiben bestehen.
 > EN: Historical reader view; current technical version and hash bindings: [rollout evidence](../../maintenance/gsdb-security-rollout-bindings-2026-11-13.md). Domain decisions remain.
 

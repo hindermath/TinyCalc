@@ -1,4 +1,4 @@
-# GEMINI.md - MicroCalc .NET 10
+# GEMINI.md - MicroCalc .NET 11
 
 ## Verbindlicher Einstieg / Required starting point
 

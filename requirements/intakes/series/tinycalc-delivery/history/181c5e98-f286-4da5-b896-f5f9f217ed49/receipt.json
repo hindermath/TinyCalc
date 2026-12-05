@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "documentType": "IntakeSeriesReceipt",
+  "receiptId": "349352aa-6720-4020-9bb4-e0b047f64ff3",
+  "seriesId": "5b4523b4-d946-4091-9cbc-11825af94332",
+  "generator": {
+    "preset": "intake-sequencing-governance",
+    "version": "0.2.9"
+  },
+  "createdAt": "2026-12-05T13:51:38Z",
+  "operation": {
+    "operationId": "721f5196-9554-4036-916e-57f32d26da93",
+    "type": "Update",
+    "authorityEvidence": "Explicit instruction from Thorsten on 2026-12-05 to update existing intakes locally and reuse matching build evidence. No review, release, remote delivery, or baseline approval."
+  },
+  "status": "Ready",
+  "manifest": {
+    "path": "requirements/intakes/series/tinycalc-delivery/manifest.json",
+    "normalizedSha256": "08c85875a3faef27b441b33ff2dc6b3a7c355b9b8efce9625058cf38725f880f"
+  },
+  "supersedes": {
+    "receiptPath": "requirements/intakes/series/tinycalc-delivery/history/721f5196-9554-4036-916e-57f32d26da93/receipt.json",
+    "receiptNormalizedSha256": "2c4eeb74a8e7831a939837ace78c61344f98147e06d40462580e44a3495f1473",
+    "manifestArchivePath": "requirements/intakes/series/tinycalc-delivery/history/721f5196-9554-4036-916e-57f32d26da93/manifest.json",
+    "manifestArchiveSha256": "b8a6f7d21305766d8917dcfa567e01cbbe5195503d9b08f171de921a6a2305db"
+  },
+  "tombstone": {
+    "path": "N/A",
+    "normalizedSha256": "N/A"
+  },
+  "nextAction": "$speckit-intake-review requirements/intakes/series/tinycalc-delivery/manifest.json"
+}
