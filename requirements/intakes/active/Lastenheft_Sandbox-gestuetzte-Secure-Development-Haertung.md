@@ -65,18 +65,33 @@ Dieses Lastenheft beschreibt einen spaeteren Spec-Kit-Lauf, der prueft, wie dies
 
 | Feld / Field | Wert / Value |
 |---|---|
-| Runtime / Language | .NET 10 / C# spreadsheet and Terminal.Gui TUI port; Pascal reference artefacts for behaviour parity |
+| Runtime / Language | .NET 11 (`net11.0`, SDK `11.0.100`) / C# 15 als Umsetzungsbasis; Terminal.Gui-Tabellenprogramm, Pascal-Referenzen zur Verhaltensprüfung |
 | Build & Test Baseline | dotnet restore/build/test MicroCalc.sln; xUnit suites; non-interactive TUI smoke mode |
 | Docs / A11Y Baseline | DocFX changes require text-oriented A11Y smoke review; documentation and didactic comments stay DE-first/EN-second at CEFR B2 |
 | Statistics Baseline | Manual conservative 80; Thorsten-Solo 125 for this Pascal-derived C#/.NET port |
 | Agent Surfaces | AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md, Spec-Kit surfaces |
+
+## Build-Nachweise wiederverwenden / Reuse build evidence
+
+Der [native macOS-ARM64-Build in PR #147](https://github.com/hindermath/TinyCalc/pull/147)
+und der ABS-DD-Release-Build vom 5. Dezember 2026 sind getrennte Nachweise.
+In ABS-DD bestand `MicroCalc.sln` für Commit `100e59c2c895c3b45a58f1c7e1542492b0c09ffe`
+unter Linux/ARM64 mit SDK `11.0.100`, Image-ID `9faa59f0483e`
+(Exitcode 0, 0 Build-Warnungen; Protokoll-SHA-256 `d3f3fc872b14f1a3cf77d80bc9fce359ab5b683d06f3f9fbcb03b440d7e659b5`).
+Der Build belegt den damaligen Quellstand mit Zielplattform `net10.0`, nicht die Umstellung auf `net11.0` und C# 15. Die ältere Consumer-Prüfung belegt nur die Wartungsintegration.
+Einen gebundenen Build nicht wiederholen. Tests, Smoke-Checks und
+Projektfreigabe bleiben getrennt nachzuweisen.
+
+*Reuse the native build and the separately recorded ABS-DD build only for
+their matching revision, platform and purpose. The ABS-DD record covers the previous `net10.0` revision, not the change to `net11.0` and C# 15. Tests, smoke checks and
+project approval need separate evidence.*
 
 ## Eingaben / Inputs
 
 - Zentrale Richtlinie `docs/secure-development/Richtlinie_Sichere-Entwicklung.md`.
 - `docs/secure-development/checklisten/CL_12_Agentische-KI-Sandbox.md`.
 - `docs/secure-development/mitgeltende-dokumente/Leitlinie_Sichere-Entwicklungs-Sandbox.md`.
-- Vorhandenes `Lastenheft_Secure-Development-Hardening.md` dieses Repositories.
+- [Vorhandener Intake zur Secure-Development-Härtung](Lastenheft_Secure-Development-Hardening.md) (kanonischer Pfad: `requirements/intakes/active/Lastenheft_Secure-Development-Hardening.md`). Er liefert fachlichen Kontext, aber keine bindende Serienabhängigkeit.
 - Die acht Governance-Presets: `security-governance`, `architecture-governance`, `isaqb-architecture-governance`, `a11y-governance`, `cross-platform-governance`, `agent-parity-governance`, `autonomous-run-governance`, `parallel-autonomous-run-governance`.
 - Sandbox-Kontext `container-images/absdd-image-sandbox`.
 
@@ -84,7 +99,7 @@ Dieses Lastenheft beschreibt einen spaeteren Spec-Kit-Lauf, der prueft, wie dies
 
 - Pruefen, welche Projektpfade in die Sandbox gemountet werden duerfen.
 - Pruefen, welche Schreibgrenzen fuer KI-Agenten gelten muessen.
-- Pruefen, ob Build, Test, Dokumentation und relevante Smoke-Checks in der Sandbox sinnvoll laufen koennen.
+- Den passenden Bindungsnachweis für den Produkt-Build übernehmen; Test, Dokumentation und relevante Smoke-Checks getrennt prüfen.
 - Pruefen, welche Secrets, Tokens, Nutzerprofile, Caches oder lokalen Tooldaten ausserhalb des Repositories bleiben muessen.
 - Pruefen, welche SBOM-, Dependency-, Scan- und Review-Nachweise fuer spaetere Haertung erforderlich sind.
 - Pruefen, welche `docs/security/`-Nachweise im spaeteren Lauf neu erstellt oder aktualisiert werden muessen.
@@ -110,7 +125,7 @@ Dieses Lastenheft beschreibt einen spaeteren Spec-Kit-Lauf, der prueft, wie dies
 ## Akzeptanzkriterien / Acceptance Criteria
 
 - `spec.md`, `plan.md` und `tasks.md` eines spaeteren Spec-Kit-Laufs nennen die Sandbox-Anwendbarkeit und Evidenzpfade.
-- `Lastenheft_Secure-Development-Hardening.md` bleibt als fachlicher Vorlaeufer erhalten.
+- Der vorhandene Intake zur Secure-Development-Härtung bleibt fachlicher Kontext. Der Sandbox-Intake bleibt eine eigenständige Wurzel der Serie.
 - Keine projektspezifischen Secrets oder privaten Host-Pfade werden in versionierte Dateien uebernommen.
 - Der Lauf entscheidet nachvollziehbar, ob und wie `absdd-image-sandbox` fuer dieses Projekt genutzt werden kann.
 - Falls ein Pruefpunkt nicht greift, steht `N/A` mit kurzer Begruendung im jeweiligen Artefakt.
@@ -126,9 +141,9 @@ Beruecksichtige:
 - Richtlinie Sichere Entwicklung.
 - CL_12 Agentische KI in Sandbox-Umgebungen.
 - Leitlinie_Sichere-Entwicklungs-Sandbox.md.
-- Lastenheft_Secure-Development-Hardening.md dieses Repositories.
+- requirements/intakes/active/Lastenheft_Secure-Development-Hardening.md als fachlichen Kontext; keine bindende Serienabhängigkeit.
 - Alle acht Governance-Presets mit auditfaehigen Applicable/N/A/Open-Entscheidungen.
-- Projektkontext: .NET 10 / C# spreadsheet and Terminal.Gui TUI port; Pascal reference artefacts for behaviour parity.
+- Projektkontext: .NET 11 (`net11.0`, SDK `11.0.100`) / C# 15 als Umsetzungsbasis; Terminal.Gui-Tabellenprogramm, Pascal-Referenzen zur Verhaltensprüfung.
 - Build/Test-Baseline: dotnet restore/build/test MicroCalc.sln; xUnit suites; non-interactive TUI smoke mode.
 - Dokumentations- und A11Y-Basis: DocFX changes require text-oriented A11Y smoke review; documentation and didactic comments stay DE-first/EN-second at CEFR B2.
 - Keine Secrets, privaten Host-Pfade oder lokalen Nutzerprofile in versionierte Dateien uebernehmen.
@@ -141,7 +156,7 @@ Härtung. Die deutschen Regeln und die Serienreihenfolge bleiben verbindlich.
 ### English: goal, context, inputs and boundaries
 
 Prepare a later run to assess secure, traceable, training-friendly work in/with
-absdd-image-sandbox; this intake executes no hardening. TinyCalc uses .NET 10/C#,
+absdd-image-sandbox; this intake executes no hardening. The TinyCalc implementation baseline targets .NET 11 (`net11.0`, SDK `11.0.100`) and C# 15, with
 Terminal.Gui and Pascal parity sources. Baseline: restore/build/test MicroCalc.sln,
 xUnit and non-interactive TUI smoke. DocFX changes require text-oriented A11Y
 smoke; docs/didactic comments stay DE-first/EN-second B2. Statistics baselines
@@ -149,7 +164,7 @@ are manual 80 and Thorsten-solo 125 lines/workday. Agent surfaces: AGENTS, CLAUD
 GEMINI, Copilot instructions and Spec Kit.
 Inputs: secure-development guideline; checklist CL_12_Agentische-KI-Sandbox.md;
 Leitlinie_Sichere-Entwicklungs-Sandbox.md under its mitgeltende-dokumente/;
-existing Secure-Development-Hardening intake; eight security/architecture/iSAQB/
+[existing Secure-Development-Hardening intake](Lastenheft_Secure-Development-Hardening.md) as context, not a binding series dependency; eight security/architecture/iSAQB/
 A11Y/cross-platform/agent-parity/autonomous/parallel-autonomous presets;
 and container-images/absdd-image-sandbox context.
 Scope: assess allowed mounts, agent write limits, feasible sandbox build/test/

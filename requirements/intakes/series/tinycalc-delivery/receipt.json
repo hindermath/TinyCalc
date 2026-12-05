@@ -1,28 +1,28 @@
 {
   "schemaVersion": "1.0",
   "documentType": "IntakeSeriesReceipt",
-  "receiptId": "4a14246f-7c68-4701-b01d-1d978a71632a",
+  "receiptId": "e3359c1a-a10e-4ce6-bf7c-b2be76247f1a",
   "seriesId": "5b4523b4-d946-4091-9cbc-11825af94332",
   "generator": {
     "preset": "intake-sequencing-governance",
     "version": "0.2.9"
   },
-  "createdAt": "2026-10-21T10:45:45Z",
+  "createdAt": "2026-12-05T21:45:10Z",
   "operation": {
-    "authorityEvidence": "Thorsten approved PLEASE IMPLEMENT THIS PLAN: targeted GSDB 3.4.4 / Assurance 0.1.5 governance and intake refresh, administrative Feature 006 provenance only, minimal Feature 007 alignment and separate independent Series review. Preserve historical acceptance, target identities, scope, order, states, roots and dependencies. Local documentation only: no implementation, build, test, restore, upgrade, commit, push, PR, merge or bypass. Exclude sheet.mcalc.json.",
-    "operationId": "44f5901d-e5d9-42b8-b975-4693195d034f",
-    "type": "Update"
+    "operationId": "181c5e98-f286-4da5-b896-f5f9f217ed49",
+    "type": "Update",
+    "authorityEvidence": "Thorsten asked to correct the reviewed intakes locally on 2026-12-05. No execution, baseline approval, deployment, commit, or remote delivery."
   },
   "status": "Ready",
   "manifest": {
     "path": "requirements/intakes/series/tinycalc-delivery/manifest.json",
-    "normalizedSha256": "b8a6f7d21305766d8917dcfa567e01cbbe5195503d9b08f171de921a6a2305db"
+    "normalizedSha256": "2207912827708d15f518f10aabbeec698b8b7e09ae8660e267577090c20ddf76"
   },
   "supersedes": {
-    "receiptPath": "requirements/intakes/series-archive/tinycalc-delivery/20261021-gsdb344-alignment/receipt.json",
-    "receiptNormalizedSha256": "35810b13fea67b03dec5d96e4318435fdac9189c11953dc87211e682dc8111bb",
-    "manifestArchivePath": "requirements/intakes/series-archive/tinycalc-delivery/20261021-gsdb344-alignment/manifest.json",
-    "manifestArchiveSha256": "16d3e9b489c1e0690a03cce58085ff70f2a1416500aecd6d3f5f3e63f2d750d3"
+    "receiptPath": "requirements/intakes/series/tinycalc-delivery/history/181c5e98-f286-4da5-b896-f5f9f217ed49/receipt.json",
+    "receiptNormalizedSha256": "21384fce628381149d46382e1c5cf17f7dc4ad53f41594b2c9da281dd55eaba9",
+    "manifestArchivePath": "requirements/intakes/series/tinycalc-delivery/history/181c5e98-f286-4da5-b896-f5f9f217ed49/manifest.json",
+    "manifestArchiveSha256": "08c85875a3faef27b441b33ff2dc6b3a7c355b9b8efce9625058cf38725f880f"
   },
   "tombstone": {
     "path": "N/A",
