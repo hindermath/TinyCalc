@@ -183,7 +183,7 @@ Feature-006-Entscheidungen zu kontextuellen Tasten, historischen Hilfsangeboten,
 
 ### Verfassungsanforderungen / Constitution Requirements
 
-- **CR-001:** Die TinyCalc-Zeile des Level-2-Registers in `constitution.md` ist bindend: .NET 10/C#, bestehende Core-/TUI-Trennung, xUnit/Smoke, DocFX-A11Y und Statistikreferenzen 80/125 Zeilen pro Arbeitstag. Keine Runtimeänderung durch Specify.
+- **CR-001:** Die TinyCalc-Zeile des Level-2-Registers in `constitution.md` ist bindend: .NET 11 und C# 15 (Ist-Stand 06.12.2026), bestehende Core-/TUI-Trennung, xUnit/Smoke, DocFX-A11Y und Statistikreferenzen 80/125 Zeilen pro Arbeitstag. Keine Runtimeänderung durch Specify.
   *The TinyCalc Level-2 registry row binds runtime, existing separation, verification, documentation and statistics baselines; Specify changes no runtime.*
 - **CR-002:** Text, Tastatur, Fokus und anwendbare WCAG-2.2-AA-Kriterien bleiben Pflicht; Diagramme oder Farbe tragen nie allein Bedeutung.
   *Text, keyboard, focus and applicable WCAG 2.2 AA criteria are mandatory; diagrams or colour never carry essential meaning alone.*
@@ -415,7 +415,7 @@ Deutsch: Die genehmigte Receipt-Reparatur erneuert Herkunft, keinen fachlichen
 A11Y-Umfang. Frühere datierte Receipt-/Review-/Paketangaben bleiben historische
 Prüfstände; vor Umsetzung die aktuellen Dateien und Freigaben neu binden.
 SDK ist das Werkzeug zum Bauen, Runtime die Laufzeit: global.json verlangt
-derzeit SDK 11.0.100, die Projekte zielen weiterhin auf net10.0. Dies ist eine
+erforderte am 30.11.2026 SDK 11.0.100, die Projekte zielten auf net10.0. Das war eine
 beobachtete Repository-Vorgabe, kein Upgrade oder dauerhafter Feature-Pin.
 Umgebungs-, Quellen- oder Freigabewidersprüche stoppen den späteren Preflight.
 
@@ -430,12 +430,25 @@ English: Authorized receipt repair renews provenance without adding functional
 accessibility scope. Retain dated receipt/review/package statements as historical
 snapshots; bind current files and approvals before implementation. SDK means
 the build tool and runtime means the execution environment. global.json
-currently requires SDK 11.0.100 while projects still target net10.0. This
-observes repository policy rather than upgrading or permanently pinning a
-feature. Environment/source/approval contradictions stop later preflight.
+required SDK 11.0.100 on 30 November 2026 while projects targeted net10.0.
+That historical observation did not upgrade or permanently pin the feature. Environment/source/approval contradictions stop later preflight.
 
 - GA-007-04: Only after separately authorized human risk acceptance, Assurance
   evidence must additionally contain scope, rationale and a valid unexpired UTC
   reviewDue. ReadyWithAcceptedRisks requires every open or unfulfilled required
   assessment to be explicitly covered through assessmentIds. Bind the current
   installed contract and validator; the agent accepts no risk.
+
+## Repository-Basis am 06.12.2026 / Repository baseline on 6 December 2026
+
+Deutsch: Die TinyCalc-Registry und die Projektdateien weisen das Zielframework
+`net11.0` aus. `Directory.Build.props` setzt C# auf 15. `global.json` definiert
+das Build-SDK `11.0.100`. Das sind getrennte, datierte Angaben für T003. Vor
+der Umsetzung werden sie zusammen mit dem freigegebenen Terminal.Gui-Pin,
+den vier Lockdateien und den bestehenden Plattform- und A11Y-Gates geprüft.
+
+English: The TinyCalc registry and project files declare target framework
+`net11.0`. `Directory.Build.props` sets C# to 15. `global.json` declares build
+SDK `11.0.100`. These are separate, dated observations for T003. Before
+implementation, recheck them with the approved Terminal.Gui pin, four lock
+files and the existing platform and accessibility gates.

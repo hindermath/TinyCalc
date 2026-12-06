@@ -1,0 +1,36 @@
+{
+  "operationId": "0d0835f2-e89b-43bd-8f06-549d55b99d49",
+  "seriesOperationId": "b40d5f64-8dff-440a-8a10-235e5d502f9b",
+  "authorityEvidence": "Thorsten approved the IR151 repair plan: align PL/0 runtime references, renew lineage, perform independent review and align Feature 007 documents. Local governance work only; no implementation or delivery authority.",
+  "baseCommit": "c5e2274647248d8f337109fab4a1cdf2304531a6",
+  "baselineStatus": "M docs/project-statistics.md\n?? requirements/intakes/series/tinycalc-delivery/intake-review-report.md\n?? requirements/intakes/series/tinycalc-delivery/intake-review-request.json\n?? requirements/intakes/series/tinycalc-delivery/intake-review-result.json",
+  "priorReviewId": "349b8f02-de11-4b47-8307-d8c55943249b",
+  "priorReviewArchive": "requirements/intakes/series-archive/tinycalc-delivery/20261206-ir151-superseded",
+  "intakeId": "7474c2ca-2efe-4d05-a359-9af278333007",
+  "seriesId": "5b4523b4-d946-4091-9cbc-11825af94332",
+  "intakeReceiptId": "e9009698-492a-4e69-9f98-706db789c526",
+  "seriesReceiptId": "9b312ee1-a2a1-4fe6-a92c-fc4d2d4957fa",
+  "predecessorSnapshot": "specs/intake-authoring-operations/0d0835f2-e89b-43bd-8f06-549d55b99d49/predecessors/pl0-zellfunktionen-v1.json",
+  "receiptArchive": "specs/intake-authoring-receipts/history/pl0-zellfunktionen-v1.20261206-runtime-ir151.json",
+  "targetArchive": "requirements/intakes/history/20261206-pl0-runtime-ir151/Lastenheft_PL0-Zellfunktionen_V1.md",
+  "seriesArchive": "requirements/intakes/series/tinycalc-delivery/history/b40d5f64-8dff-440a-8a10-235e5d502f9b",
+  "baselineRawSha256": {
+    "requirements/intakes/active/Lastenheft_PL0-Zellfunktionen_V1.md": "72c67c9c4b20ee9e1e9ad89e76b0bd51284eda4f9772c05fa6c0ca92a162f7b0",
+    "specs/intake-authoring-receipts/pl0-zellfunktionen-v1.json": "38338bc032858469a386643bb176e0b9036bb2e984c663a5200ae38cc91d23ea",
+    "requirements/intakes/series/tinycalc-delivery/manifest.json": "2207912827708d15f518f10aabbeec698b8b7e09ae8660e267577090c20ddf76",
+    "requirements/intakes/series/tinycalc-delivery/receipt.json": "82e2cd39ffd43efda24cefa8bbae57e9c54f832dd2f73c13d2128bc2172d89e0",
+    "requirements/intakes/series/tinycalc-delivery/order.md": "9193a5f8c14376e41f39c11b269a05a8bdb7e2e4dbc4daf661bd285c33804a43",
+    "Lastenheft_Abarbeitungsreihenfolge.md": "e37f394c64fa007a18f8f44404d707ea97942f22bb1ceb796a65df891aa92375",
+    "requirements/intakes/series/tinycalc-delivery/intake-review-request.json": "18acfc81327d2b7730a1b162de01fa278636af0109ccea208f465538e0861667",
+    "requirements/intakes/series/tinycalc-delivery/intake-review-result.json": "acd6ba41d0c23e6db27ca99c50618ef11f89dea21822afe61c5e7ee80a08475c",
+    "requirements/intakes/series/tinycalc-delivery/intake-review-report.md": "23d889eac96a21125f222064b3c9dff09d0aba93f50511c30d855fad0e5137aa",
+    "docs/project-statistics.md": "0583f8beba0d9b993e9ca19757a3f416502fd623ff5f443d3211104ea77e8d2f"
+  },
+  "updatedNormalizedSha256": {
+    "requirements/intakes/active/Lastenheft_PL0-Zellfunktionen_V1.md": "3601d10a52b5890d2ea8683746813b530113b239c8adf975f4c3b398202870f8",
+    "specs/intake-authoring-receipts/pl0-zellfunktionen-v1.json": "cc0391f7474dc34073f58b2a3d191488748b0f8edb3da7e978d9806705ebc4a8",
+    "requirements/intakes/series/tinycalc-delivery/manifest.json": "176ac6d84f9bfd7862dfd98443c35e9f6b755cc381ebf5e93a60223a4d0fa2a3",
+    "requirements/intakes/series/tinycalc-delivery/receipt.json": "0dbc9c19d1dd2ec096eb9c2babe7b318eee1a8db465134fe2f36a562751bbe0d"
+  },
+  "reviewNextAction": "$speckit-intake-review requirements/intakes/series/tinycalc-delivery/manifest.json"
+}

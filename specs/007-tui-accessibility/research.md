@@ -46,9 +46,9 @@ Zeilenlesen als gleichwertige Abnahmealternative ist durch Antwort A ausgeschlos
 
 ## RQ-005: Dependency und Nachweise / Dependencies and Evidence
 
-Der deklarierte Pin ist derzeit Terminal.Gui 2.4.17, Projekte `net10.0`; dies ist Inspektion, keine neue Freigabe oder Kompatibilitätsprüfung. Später vier Locks, genehmigten Pin/Graph und Preflight prüfen, Locked Restore ausführen. Drift erzwingt volle Kompatibilität/PTY/A11Y; kein automatisches Upgrade. Öffentliche Paketverfügbarkeit ist für diesen A11Y-Lauf kein Ersatz dieser Prüfung.
+Im ursprünglichen Forschungsstand waren Terminal.Gui 2.4.17 und `net10.0` deklariert; das war eine Inspektion, keine neue Freigabe oder Kompatibilitätsprüfung. Später vier Locks, genehmigten Pin/Graph und Preflight prüfen, Locked Restore ausführen. Drift erzwingt volle Kompatibilität/PTY/A11Y; kein automatisches Upgrade. Öffentliche Paketverfügbarkeit ist für diesen A11Y-Lauf kein Ersatz dieser Prüfung.
 
-*Current declarations show Terminal.Gui 2.4.17 and net10.0, not renewed approval/compatibility proof. Future execution verifies all locks and approved graph and performs locked restore. Drift requires full evidence without automatic upgrade.*
+*The original research recorded Terminal.Gui 2.4.17 and net10.0, not renewed approval/compatibility proof. Future execution verifies all locks and approved graph and performs locked restore. Drift requires full evidence without automatic upgrade.*
 
 ## Restpunkte und Owner / Remaining Work and Owner
 
@@ -63,3 +63,17 @@ Der inzwischen versionierte DocFX-Pin 2.81.0 und [Reparaturnachweis](../../docs/
 Keine unbeantwortete fachliche Entscheidung. Technische Ausführung offen: native Fokusansage, direkte Eingabe, lifecycle-fester Validator, Kontrastmessung und vollständige Plattform-/Dokumentationsmatrix. Owner Thorsten; Folgeaktion separat autorisierte Umsetzung nach Plan-/Taskprüfung; Wiedervorlage vor erster Produktänderung und finalem Kandidaten. Keine dieser offenen Ausführungen wird durch Planung als Pass geschlossen.
 
 *No unanswered product choice remains. Native speech, direct input, lifecycle-aware validation, contrast and complete platform/docs proof await authorised execution. Thorsten owns follow-up before implementation and final candidate; planning closes none of these as passes.*
+
+## Repository-Basis am 06.12.2026 / Repository baseline on 6 December 2026
+
+Deutsch: Die TinyCalc-Registry und die Projektdateien weisen das Zielframework
+`net11.0` aus. `Directory.Build.props` setzt C# auf 15. `global.json` definiert
+das Build-SDK `11.0.100`. Das sind getrennte, datierte Angaben für T003. Vor
+der Umsetzung werden sie zusammen mit dem freigegebenen Terminal.Gui-Pin,
+den vier Lockdateien und den bestehenden Plattform- und A11Y-Gates geprüft.
+
+English: The TinyCalc registry and project files declare target framework
+`net11.0`. `Directory.Build.props` sets C# to 15. `global.json` declares build
+SDK `11.0.100`. These are separate, dated observations for T003. Before
+implementation, recheck them with the approved Terminal.Gui pin, four lock
+files and the existing platform and accessibility gates.
