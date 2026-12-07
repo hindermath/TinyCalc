@@ -11,9 +11,9 @@
 - [x] PL-001 Vollständige zehn Anforderungen, acht Abnahmen und 17 Familien erhalten.
   Durchführungshinweis: Die Plan-Traceability gegen alle zehn R-IDs, acht AK und 17 Familien der Spec prüfen. Bestanden, wenn jede Pflicht einen geplanten Prüfpfad besitzt und keine Familie, Alias- oder Grenzpflicht durch eine Auswahl ersetzt wird.
   *Verification instructions: Compare plan traceability with all specification requirements, criteria and families; require planned verification for every obligation without narrowing paths.*
-- [x] PL-002 CQ-001/002 unverändert übernommen.
-  Durchführungshinweis: CQ-001/CQ-002 in Spec, Plan, Research, Quickstart und Contracts vergleichen. Bestanden bei identischer Referenzumgebung und unmittelbarer Aktionsansage ohne Leseschritte; technische Machbarkeit bleibt unbewiesen.
-  *Verification instructions: Compare both decisions across all design artefacts. Require identical reference and speech obligations without implying proven feasibility.*
+- [x] PL-002 Revidiertes CQ-001 und bestehendes CQ-002 einheitlich übernommen.
+  Durchführungshinweis: CQ-001/CQ-002 in Spec, Plan, Research, Quickstart und Contracts vergleichen. Bestanden bei gleicher Hostwahlregel, vollständigem Nachweis je Hostwechsel und unmittelbarer Aktionsansage ohne Leseschritte. Technische Machbarkeit wird im nativen Lauf geprüft.
+  *Verification instructions: Compare both decisions across all design artefacts. Require a consistent host choice, a complete affected rerun after host changes and unchanged speech obligations. Verify feasibility in the native run.*
 - [x] PL-003 Reale Architekturpfade benannt.
   Durchführungshinweis: Benannte Klassen/Dateien im Repository öffnen und Rollen prüfen: TuiSession für produktive Interaktion, Program für Start/Smoke, Core unabhängig. Bestanden ohne erfundene APIs, zweite Test-Fachlogik oder unnötiges Zusatzprojekt.
   *Verification instructions: Inspect named implementation files and their actual roles. Require existing interaction/lifecycle/domain separation without invented APIs, duplicate test logic or unnecessary projects.*

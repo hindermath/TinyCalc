@@ -662,6 +662,10 @@ runtime evidence.*
 
 | 2026-12-06 | IR151 beheben und Feature 007 abgleichen / Resolve IR151 and align Feature 007 | PL/0-Laufzeittext auf freigegebene Repository-Basis gebunden. Intake- und Seriennachweise erneuert, Historie bytegleich archiviert. Unabhängiger Serienreview Ready; IR151 geschlossen. Bash und PowerShell bestätigen 13 Ziele, vier Wurzeln, neun Abhängigkeiten und aktuelle Review-Bindungen. Feature 007 trennt SDK, Zielframework und C#-Stand. 60 Aufgaben offen; kein Produktcode, keine Ausführung, kein Commit. NIST SSDF und CWE Top 25 für Nachweisintegrität. Keine Arbeitszeit gemessen. / Renewed intake and series evidence, independently reviewed 13 targets and aligned Feature 007. All tasks remain open. No product code or execution. Generated statistics preserved. |
 
+| 2026-12-07 | Feature 007: CQ-001 revidieren / Revise CQ-001 for Feature 007 | Native VoiceOver-Abnahme je Lauf auf einem geeigneten Mac A, B oder C. Historische Mac-A-Befunde erhalten und Nachweise pro Host und Lauf binden. Dokumentenabgleich DE/EN, erneute Analyse und Alignment. 60 Aufgaben offen, 0 Produkt-/Testcodezeilen, keine Zeitmessung. NIST SSDF/CWE Top 25 für Nachweisintegrität. Generierter Statistikblock unverändert. / Revise the reference-host choice, bind evidence per host and run, and verify documentation. Retain historical evidence and all open tasks. No product or test code changed. |
+
+| 2026-12-07 | CQ-001-Review-Hinweise abgleichen / Address CQ-001 review comments | Fünf Hinweise in PR #155 in den Planungsunterlagen korrigiert und im Prüfbericht zugeordnet. Gerätezuordnung für Mac B durch den Owner und Pflichtnachweise je Lauf präzisiert. 60 Aufgaben offen, 0 Produkt-/Testcodezeilen, keine Zeitmessung. Statistikblock separat. / Address five review comments in planning documents. Clarify the owner-confirmed Mac B assignment and per-run evidence. All 60 tasks remain open. No product or test code changed. Refresh generated statistics separately. |
+
 ## Statistikprofil-1-Archiv / Statistics Profile 1 Archive
 Basis dieses Schlussblocks sind die aktuell dokumentierten Snapshot- und
 Phasenwerte aus den Abschnitten `## Gesamtstand des Repositories` und
@@ -1184,25 +1188,25 @@ Profil 2 verwendet Git-getrackte Textdateien und sichtbare Git-Aktivitaet. Die W
 
 | Kennzahl / Metric | Wert / Value |
 |---|---:|
-| Textbasis / Text base | 465294 lines |
-| Textdateien / Text files | 2367 |
-| Beobachtbarer Zeitraum / Observable period | 2025-12-14..2026-12-06 |
-| Aktivtage / Active days | 115 |
-| Relevante Commits / Relevant commits | 387 |
-| Zeilen je Aktivtag / Lines per active day | 4046.0 |
+| Textbasis / Text base | 465413 lines |
+| Textdateien / Text files | 2369 |
+| Beobachtbarer Zeitraum / Observable period | 2025-12-14..2026-12-07 |
+| Aktivtage / Active days | 116 |
+| Relevante Commits / Relevant commits | 389 |
+| Zeilen je Aktivtag / Lines per active day | 4012.2 |
 | Peak-Tag im Fenster / Peak day in window | 2026-10-24 / 58461 |
 | Peak-Woche im Fenster / Peak week in window | 2026-10-18 / 106574 |
 | Laengste Serie / Longest streak | 8 days |
-| Speedup vs. 80 lines/day | 50.6x |
-| Speedup vs. 125 lines/day | 32.4x |
-| Methodik / Methodology | v2; source `d73471ccdb16` |
+| Speedup vs. 80 lines/day | 50.2x |
+| Speedup vs. 125 lines/day | 32.1x |
+| Methodik / Methodology | v2; source `94f683adbac3` |
 
 ### Artefaktmix / Artifact Mix
 
 ```text
 Produktiv / Production          [#...................]   0.7% | 3275
 Tests                           [#...................]   3.7% | 17107
-Dokumentation / Documentation   [###############.....]  76.8% | 357297
+Dokumentation / Documentation   [###############.....]  76.8% | 357416
 Skripte / Scripts               [##..................]   8.0% | 37112
 Konfiguration / Configuration   [##..................]  10.1% | 46822
 Daten und Medien / Data and media [....................]   0.0% | 0
@@ -1229,7 +1233,7 @@ Sa/Sa  0 0 0 0 0 0 0 4 0 0 4 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0
 ```text
 Wochen / Weeks 27..52 | 2026-06-14..2026-12-12
 So/Su  4 0 0 0 1 4 4 1 4 4 0 4 4 4 4 0 4 4 4 2 0 4 0 0 0 4
-Mo/Mo  0 0 3 1 4 4 0 0 0 2 0 0 0 0 0 3 3 3 0 0 0 2 0 2 4 -
+Mo/Mo  0 0 3 1 4 4 0 0 0 2 0 0 0 0 0 3 3 3 0 0 0 2 0 2 4 2
 Di/Tu  0 0 2 0 3 4 4 0 0 0 0 4 3 4 0 0 4 0 4 0 4 0 0 0 0 -
 Mi/We  4 0 2 0 0 2 4 0 0 0 0 0 0 0 0 0 3 0 4 0 4 0 0 0 0 -
 Do/Th  1 0 0 0 1 4 0 0 4 0 0 3 0 0 0 0 3 0 0 2 4 4 0 0 0 -
@@ -1352,8 +1356,8 @@ Die festen Slots halten den Phasenvergleich auch bei fehlenden oder spaeter erga
 
 ```text
 Scale: 0..100x
-80 lines/day       [##########..........] 50.6x
-125 lines/day      [######..............] 32.4x
+80 lines/day       [##########..........] 50.2x
+125 lines/day      [######..............] 32.1x
 ```
 
 Die Faktoren vergleichen sichtbare Lieferdichte mit den dokumentierten manuellen Referenzen. Sie messen keine Arbeitszeit.
@@ -1366,7 +1370,7 @@ Die Faktoren vergleichen sichtbare Lieferdichte mit den dokumentierten manuellen
 Scale: 0..5000 lines/day
 Experienced manual [#...................] 80
 Thorsten solo      [#...................] 125
-Visible repository [################....] 4046.0
+Visible repository [################....] 4012.2
 ```
 
 Die gemeinsame Skala vergleicht Referenzen und sichtbare Lieferdichte. Sie schreibt die Git-Aktivitaet keiner Person oder KI pauschal zu.
@@ -1375,9 +1379,9 @@ Die gemeinsame Skala vergleicht Referenzen und sichtbare Lieferdichte. Sie schre
 
 ### Textalternative / Text Alternative
 
-DE: Das Fenster beginnt am 2025-12-14 und endet am 2026-12-06. Es enthaelt 115 aktive und 243 inaktive vergangene Tage. Peak-Tag: 2026-10-24 / 58461. Peak-Woche: 2026-10-18 / 106574. Laengste Serie: 8 Tage (2026-07-19..2026-07-26).
+DE: Das Fenster beginnt am 2025-12-14 und endet am 2026-12-07. Es enthaelt 116 aktive und 243 inaktive vergangene Tage. Peak-Tag: 2026-10-24 / 58461. Peak-Woche: 2026-10-18 / 106574. Laengste Serie: 8 Tage (2026-07-19..2026-07-26).
 
-*EN: The window starts on 2025-12-14 and ends on 2026-12-06. It contains 115 active and 243 inactive elapsed days. Peak day: 2026-10-24 / 58461. Peak week: 2026-10-18 / 106574. Longest streak: 8 days (2026-07-19..2026-07-26).*
+*EN: The window starts on 2025-12-14 and ends on 2026-12-07. It contains 116 active and 243 inactive elapsed days. Peak day: 2026-10-24 / 58461. Peak week: 2026-10-18 / 106574. Longest streak: 8 days (2026-07-19..2026-07-26).*
 
 | Monat / Month | Geaenderte Textzeilen / Changed text lines |
 |---|---:|
@@ -1392,6 +1396,6 @@ DE: Das Fenster beginnt am 2025-12-14 und endet am 2026-12-06. Es enthaelt 115 a
 | 2026-09 | 70997 |
 | 2026-10 | 167479 |
 | 2026-11 | 104868 |
-| 2026-12 | 20069 |
+| 2026-12 | 20278 |
 
 <!-- project-statistics-v2:end -->
