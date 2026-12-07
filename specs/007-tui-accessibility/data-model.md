@@ -12,7 +12,7 @@ Sheet, Cell, CellAddress, Formeln, Dateiformat und ein Blatt pro Datei bleiben u
 |---|---|
 | Bedienkontext / Interaction context | Aktive Vertrags-ID/Einzelweg, Dialogtitel, Feldlabel, Wert, tatsächliches Fokusziel, aktuelle Aktion, Rückkehrfokus / path, title, label, value, focus, action and return focus |
 | Rückmeldung / Feedback | Auslösende Aktion und Erfolg/Abbruch/Fehler; verständlicher sichtbarer Text ohne private Details / action, outcome and safe visible text |
-| Prüfkonfiguration / Test configuration | Plattform, Host/Shell/OS/Reader mit Versionen/Einstellungen, Größen, Commit/Binary/Pin/Locks und synthetisches Setup / actual complete environment and bindings |
+| Prüfkonfiguration / Test configuration | Plattform, tatsächliche Gerätekennung und Modell, Terminalhost/Shell/OS/Reader mit Versionen/Einstellungen, Größen, Commit/Binary/Pin/Locks und synthetisches Setup / actual device label and model, full environment and bindings |
 | Einzelprüfnachweis / Path proof | Stabile A11Y-ID plus Funktionsweg/Plattform/Prüfart, Schritte, Erwartung, Beobachtung, Status, Prüfer/Zeit und Artefakthashes / independently attributable execution |
 | Anwendbarkeitszeile / Applicability record | WCAG-/Security-Kriterium, Artefakttyp, Applicable/N/A/Open, Begründung, Prüfweg, Owner, Trigger / justified scope and follow-up |
 | Quellen-/Impactentscheidung / Source and impact decision | Unabhängige Baseline, Quellen-/Vertrags-/Pin-Digests, Impactklasse und Pflichtgates / immutable execution context |

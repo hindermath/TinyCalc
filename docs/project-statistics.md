@@ -662,6 +662,8 @@ runtime evidence.*
 
 | 2026-12-06 | IR151 beheben und Feature 007 abgleichen / Resolve IR151 and align Feature 007 | PL/0-Laufzeittext auf freigegebene Repository-Basis gebunden. Intake- und Seriennachweise erneuert, Historie bytegleich archiviert. Unabhängiger Serienreview Ready; IR151 geschlossen. Bash und PowerShell bestätigen 13 Ziele, vier Wurzeln, neun Abhängigkeiten und aktuelle Review-Bindungen. Feature 007 trennt SDK, Zielframework und C#-Stand. 60 Aufgaben offen; kein Produktcode, keine Ausführung, kein Commit. NIST SSDF und CWE Top 25 für Nachweisintegrität. Keine Arbeitszeit gemessen. / Renewed intake and series evidence, independently reviewed 13 targets and aligned Feature 007. All tasks remain open. No product code or execution. Generated statistics preserved. |
 
+| 2026-12-07 | Feature 007: CQ-001 revidieren / Revise CQ-001 for Feature 007 | Native VoiceOver-Abnahme je Lauf auf einem geeigneten Mac A, B oder C. Historische Mac-A-Befunde erhalten und Nachweise pro Host und Lauf binden. Dokumentenabgleich DE/EN, erneute Analyse und Alignment. 60 Aufgaben offen, 0 Produkt-/Testcodezeilen, keine Zeitmessung. NIST SSDF/CWE Top 25 für Nachweisintegrität. Generierter Statistikblock unverändert. / Revise the reference-host choice, bind evidence per host and run, and verify documentation. Retain historical evidence and all open tasks. No product or test code changed. |
+
 ## Statistikprofil-1-Archiv / Statistics Profile 1 Archive
 Basis dieses Schlussblocks sind die aktuell dokumentierten Snapshot- und
 Phasenwerte aus den Abschnitten `## Gesamtstand des Repositories` und
