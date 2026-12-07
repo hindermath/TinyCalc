@@ -1,28 +1,28 @@
 {
   "schemaVersion": "1.0",
   "documentType": "IntakeSeriesReceipt",
-  "receiptId": "e3359c1a-a10e-4ce6-bf7c-b2be76247f1a",
+  "receiptId": "9b312ee1-a2a1-4fe6-a92c-fc4d2d4957fa",
   "seriesId": "5b4523b4-d946-4091-9cbc-11825af94332",
   "generator": {
     "preset": "intake-sequencing-governance",
     "version": "0.2.9"
   },
-  "createdAt": "2026-12-05T21:45:10Z",
+  "createdAt": "2026-12-06T21:35:46Z",
   "operation": {
-    "operationId": "181c5e98-f286-4da5-b896-f5f9f217ed49",
+    "operationId": "b40d5f64-8dff-440a-8a10-235e5d502f9b",
     "type": "Update",
-    "authorityEvidence": "Thorsten asked to correct the reviewed intakes locally on 2026-12-05. No execution, baseline approval, deployment, commit, or remote delivery."
+    "authorityEvidence": "Thorsten approved the IR151 repair plan: align PL/0 runtime references, renew lineage, perform independent review and align Feature 007 documents. Local governance work only; no implementation or delivery authority."
   },
   "status": "Ready",
   "manifest": {
     "path": "requirements/intakes/series/tinycalc-delivery/manifest.json",
-    "normalizedSha256": "2207912827708d15f518f10aabbeec698b8b7e09ae8660e267577090c20ddf76"
+    "normalizedSha256": "176ac6d84f9bfd7862dfd98443c35e9f6b755cc381ebf5e93a60223a4d0fa2a3"
   },
   "supersedes": {
-    "receiptPath": "requirements/intakes/series/tinycalc-delivery/history/181c5e98-f286-4da5-b896-f5f9f217ed49/receipt.json",
-    "receiptNormalizedSha256": "21384fce628381149d46382e1c5cf17f7dc4ad53f41594b2c9da281dd55eaba9",
-    "manifestArchivePath": "requirements/intakes/series/tinycalc-delivery/history/181c5e98-f286-4da5-b896-f5f9f217ed49/manifest.json",
-    "manifestArchiveSha256": "08c85875a3faef27b441b33ff2dc6b3a7c355b9b8efce9625058cf38725f880f"
+    "receiptPath": "requirements/intakes/series/tinycalc-delivery/history/b40d5f64-8dff-440a-8a10-235e5d502f9b/receipt.json",
+    "receiptNormalizedSha256": "82e2cd39ffd43efda24cefa8bbae57e9c54f832dd2f73c13d2128bc2172d89e0",
+    "manifestArchivePath": "requirements/intakes/series/tinycalc-delivery/history/b40d5f64-8dff-440a-8a10-235e5d502f9b/manifest.json",
+    "manifestArchiveSha256": "2207912827708d15f518f10aabbeec698b8b7e09ae8660e267577090c20ddf76"
   },
   "tombstone": {
     "path": "N/A",

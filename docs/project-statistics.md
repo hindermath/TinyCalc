@@ -658,6 +658,10 @@ runtime evidence.*
 
 | 2026-11-30 | TinyCmdr-Konzept liefern / Deliver TinyCmdr concept | Folgefreigabe: Konzept, Ledger und PR-Text committen/pushen; anschließend kanonische Profil-2-Statistik am sauberen Quellencommit vorschauen, rendern, validieren und separat committen/pushen. PR #150 aktualisieren, kein Merge. Dokumentationsimpact UpdateRequired: Issue #108 → Konzept → A11Y-Befunde #107, Thorsten verantwortlich. Produkt-/Testcode 0/0, keine Lastenheft-, API-, Paket- oder Versionsänderung auf dem codex-Wartungsbranch. SSDF/CWE zur Integrität; Produkt-TDD/Coverage N/A mit Wiedervorlage bei Codeänderung. HTML-Smoke textorientiert mit Snapshot, axe und lynx; manuelle Grenzen offen halten. Keine aktive Zeitmessung oder neue Speedup-Aussage, private Tabelle ausgeschlossen. / Authorized source and separate generated-statistics delivery into the existing PR, no merge or implementation. Preserve historical ledger entries, methodology and evidence boundaries; verify exact staged sets and remote synchronization. |
 
+| 2026-12-06 | Unabhängiger Serienreview / Independent series review | Stand c5e2274, 13 Ziele, vier Wurzeln, neun Abhängigkeiten. Bash und PowerShell bestätigen die Nachweisbindung. Votum NeedsRemediation mit einem mittleren PL/0-Laufzeitbefund, keine Risikoannahme. 0 Produkt-/Testcodezeilen. T001 und alle 60 Aufgaben offen. Keine Arbeitszeit gemessen. Generierter Statistikblock unverändert. / Review at c5e2274. Both shells validate the evidence. One medium PL/0 runtime finding, with no accepted risk. No product or test code changed. T001 and all 60 tasks remain open. No time measured. Generated statistics unchanged. |
+
+| 2026-12-06 | IR151 beheben und Feature 007 abgleichen / Resolve IR151 and align Feature 007 | PL/0-Laufzeittext auf freigegebene Repository-Basis gebunden. Intake- und Seriennachweise erneuert, Historie bytegleich archiviert. Unabhängiger Serienreview Ready; IR151 geschlossen. Bash und PowerShell bestätigen 13 Ziele, vier Wurzeln, neun Abhängigkeiten und aktuelle Review-Bindungen. Feature 007 trennt SDK, Zielframework und C#-Stand. 60 Aufgaben offen; kein Produktcode, keine Ausführung, kein Commit. NIST SSDF und CWE Top 25 für Nachweisintegrität. Keine Arbeitszeit gemessen. / Renewed intake and series evidence, independently reviewed 13 targets and aligned Feature 007. All tasks remain open. No product code or execution. Generated statistics preserved. |
+
 ## Statistikprofil-1-Archiv / Statistics Profile 1 Archive
 Basis dieses Schlussblocks sind die aktuell dokumentierten Snapshot- und
 Phasenwerte aus den Abschnitten `## Gesamtstand des Repositories` und
@@ -1180,27 +1184,27 @@ Profil 2 verwendet Git-getrackte Textdateien und sichtbare Git-Aktivitaet. Die W
 
 | Kennzahl / Metric | Wert / Value |
 |---|---:|
-| Textbasis / Text base | 463217 lines |
-| Textdateien / Text files | 2354 |
+| Textbasis / Text base | 465294 lines |
+| Textdateien / Text files | 2367 |
 | Beobachtbarer Zeitraum / Observable period | 2025-12-14..2026-12-06 |
 | Aktivtage / Active days | 115 |
-| Relevante Commits / Relevant commits | 386 |
-| Zeilen je Aktivtag / Lines per active day | 4028.0 |
+| Relevante Commits / Relevant commits | 387 |
+| Zeilen je Aktivtag / Lines per active day | 4046.0 |
 | Peak-Tag im Fenster / Peak day in window | 2026-10-24 / 58461 |
 | Peak-Woche im Fenster / Peak week in window | 2026-10-18 / 106574 |
 | Laengste Serie / Longest streak | 8 days |
-| Speedup vs. 80 lines/day | 50.3x |
-| Speedup vs. 125 lines/day | 32.2x |
-| Methodik / Methodology | v2; source `919db550f50b` |
+| Speedup vs. 80 lines/day | 50.6x |
+| Speedup vs. 125 lines/day | 32.4x |
+| Methodik / Methodology | v2; source `d73471ccdb16` |
 
 ### Artefaktmix / Artifact Mix
 
 ```text
 Produktiv / Production          [#...................]   0.7% | 3275
-Tests                           [#...................]   3.7% | 17094
-Dokumentation / Documentation   [###############.....]  76.9% | 356403
+Tests                           [#...................]   3.7% | 17107
+Dokumentation / Documentation   [###############.....]  76.8% | 357297
 Skripte / Scripts               [##..................]   8.0% | 37112
-Konfiguration / Configuration   [##..................]   9.9% | 45652
+Konfiguration / Configuration   [##..................]  10.1% | 46822
 Daten und Medien / Data and media [....................]   0.0% | 0
 Sonstiger Text / Other text     [#...................]   0.8% | 3681
 ```
@@ -1348,8 +1352,8 @@ Die festen Slots halten den Phasenvergleich auch bei fehlenden oder spaeter erga
 
 ```text
 Scale: 0..100x
-80 lines/day       [##########..........] 50.3x
-125 lines/day      [######..............] 32.2x
+80 lines/day       [##########..........] 50.6x
+125 lines/day      [######..............] 32.4x
 ```
 
 Die Faktoren vergleichen sichtbare Lieferdichte mit den dokumentierten manuellen Referenzen. Sie messen keine Arbeitszeit.
@@ -1362,7 +1366,7 @@ Die Faktoren vergleichen sichtbare Lieferdichte mit den dokumentierten manuellen
 Scale: 0..5000 lines/day
 Experienced manual [#...................] 80
 Thorsten solo      [#...................] 125
-Visible repository [################....] 4028.0
+Visible repository [################....] 4046.0
 ```
 
 Die gemeinsame Skala vergleicht Referenzen und sichtbare Lieferdichte. Sie schreibt die Git-Aktivitaet keiner Person oder KI pauschal zu.
@@ -1388,6 +1392,6 @@ DE: Das Fenster beginnt am 2025-12-14 und endet am 2026-12-06. Es enthaelt 115 a
 | 2026-09 | 70997 |
 | 2026-10 | 167479 |
 | 2026-11 | 104868 |
-| 2026-12 | 17894 |
+| 2026-12 | 20069 |
 
 <!-- project-statistics-v2:end -->

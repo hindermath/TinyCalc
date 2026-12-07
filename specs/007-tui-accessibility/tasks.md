@@ -32,8 +32,8 @@ Vor jedem späteren `dotnet build` und `dotnet test` Buildzähler erhöhen; `Ver
 ## Phase 1: Autorität und Vorprüfung / Authority and Preflight
 
 - [ ] T001 Späteren Umsetzungsauftrag und Ownerprüfung der Spec/Plan/Tasks in `specs/007-tui-accessibility/evidence/authority.md` festhalten; Lieferaktionen ausdrücklich getrennt lassen. / Record implementation authority and owner artefact review; keep delivery separately authorised.
-- [ ] T002 Receipts, Serienstatus, Vorgänger und Review-Frische über `scripts/validate-requirements-intake-alignment.ps1` und `.sh` erneut prüfen; Quellenhashes in `specs/007-tui-accessibility/evidence/source-preflight.md` binden. Drift stoppt Arbeit, kein Governance-Workaround. / Revalidate both entrypoints and bind hashes; stop on drift without modifying governance to bypass it.
-- [ ] T003 Acht-Preset-Basismatrix mit `scripts/install-spec-kit-governance-presets.ps1 -CheckOnly` prüfen; zusätzlich das tatsächlich gebundene 14er-Profil `project-statistics-fourteen-governance-presets` mit `specify preset list` und je `specify preset info <id>` für die sechs Ergänzungen (Intake Authoring/Review/Sequencing, Secure Development Assurance, Model Routing, Project Statistics) gegen die in `CLAUDE.md` und den Integrationsnachweisen unter `docs/maintenance/` genannten Versionen/Prioritäten abgleichen, weil der Installer kein Profil prüft. Begründete Ausnahmen, .NET/C#-MSL und TinyCalc-Registry aus `constitution.md` samt Spiegel prüfen; aktuellen freigegebenen Terminal.Gui-Pin, vier `packages.lock.json` und Migration `AlreadySatisfied` in `specs/007-tui-accessibility/evidence/dependency-preflight.md` belegen. Profilabweichung oder fehlender/floating/unfreigegebener Pin blockiert; keine Preset-Neuinstallation ohne eigenen Auftrag. / Verify the eight-preset base matrix and, because the installer checks no profile, the six additional presets of the bound fourteen-preset profile by version and priority; also verify exceptions, registry, memory-safe runtime and approved dependency sources. Profile drift or invalid pins block work; no reinstall without separate authority. GA-007-01: GSDB 3.4.4 / Assurance 0.1.5, 50-Kontrollen-Abgleich und aktuellen Serienreview binden; alte Frischebehauptungen nicht übernehmen. / Bind checked sources, the control map and current Series review without reusing stale freshness.
+- [ ] T002 Receipts, Serienstatus, Vorgänger und Review-Frische über `scripts/validate-requirements-intake-alignment.ps1` und `.sh` erneut prüfen; den aktuellen [Serienreview](../../requirements/intakes/series/tinycalc-delivery/intake-review-result.json) (Stand 06.12.2026: `3a928801-a858-4a37-a084-f0e8d1037d3a`, künftige Frische erneut prüfen) und die Quellenhashes in `specs/007-tui-accessibility/evidence/source-preflight.md` binden. Drift stoppt Arbeit, kein Governance-Workaround. / Revalidate both entrypoints and bind the current series review and source hashes; stop on drift without modifying governance to bypass it.
+- [ ] T003 Build-SDK (`global.json`), Zielframework (Projektdateien) und C#-Sprachversion (`Directory.Build.props`) getrennt prüfen und mit Register und Spiegel abgleichen. / Verify build SDK, target framework and C# language version separately against the registry and its mirror. Acht-Preset-Basismatrix mit `scripts/install-spec-kit-governance-presets.ps1 -CheckOnly` prüfen; zusätzlich das tatsächlich gebundene 14er-Profil `project-statistics-fourteen-governance-presets` mit `specify preset list` und je `specify preset info <id>` für die sechs Ergänzungen (Intake Authoring/Review/Sequencing, Secure Development Assurance, Model Routing, Project Statistics) gegen die in `CLAUDE.md` und den Integrationsnachweisen unter `docs/maintenance/` genannten Versionen/Prioritäten abgleichen, weil der Installer kein Profil prüft. Begründete Ausnahmen, .NET/C#-MSL und TinyCalc-Registry aus `constitution.md` samt Spiegel prüfen; aktuellen freigegebenen Terminal.Gui-Pin, vier `packages.lock.json` und Migration `AlreadySatisfied` in `specs/007-tui-accessibility/evidence/dependency-preflight.md` belegen. Profilabweichung oder fehlender/floating/unfreigegebener Pin blockiert; keine Preset-Neuinstallation ohne eigenen Auftrag. / Verify the eight-preset base matrix and, because the installer checks no profile, the six additional presets of the bound fourteen-preset profile by version and priority; also verify exceptions, registry, memory-safe runtime and approved dependency sources. Profile drift or invalid pins block work; no reinstall without separate authority. GA-007-01: GSDB 3.4.4 / Assurance 0.1.5, 50-Kontrollen-Abgleich und aktuellen Serienreview binden; alte Frischebehauptungen nicht übernehmen. / Bind checked sources, the control map and current Series review without reusing stale freshness.
 - [ ] T004 Dependency-Währung mit `dotnet list MicroCalc.sln package --outdated --no-restore` und vorhandener Freigabe/Auditquelle in `docs/security/dependency-audit.md` bewerten; Updatebedarf nur als Open-Folgeentscheidung dokumentieren, keine Paket-/Lockänderung ohne neue Freigabe. Locked Restore erst nach T001–T003 in `specs/007-tui-accessibility/evidence/dependency-preflight.md` protokollieren. / Review outdated packages without restoring/upgrading; record needed updates as separately authorised follow-up and perform the approved locked restore.
 - [ ] T005 Featurebezogenen Evidence-Ordner gemäß Verfassungskonvention `docs/security/secure-development/<datum>-<scope>/` als `docs/security/secure-development/<JJJJ-MM-TT>-007-tui-accessibility/` anlegen; `<JJJJ-MM-TT>` ist das Datum dieser Aufgabe in Europe/Berlin und wird danach für T047 unverändert verwendet, den bestehenden undatierten 006-Ordner nicht umbenennen. Darin `applicability.md` als Anwendbarkeits-/Datenschutzindex erstellen: SSDF/CWE, C#-Profil, STRIDE/CAPEC, SAMM/OSS-Referenzen; ASVS-Level N/A, Produkt-AI-SBOM N/A und Zero Trust N/A aus lokalen Grenzen begründen, spätere SBOM/SLSA/bedingte VEX binden. Bestehende `docs/security/regulatory-applicability.md` für DS-GVO/KI-VO/CRA/NIS2/DORA referenzieren, Produkt/Tools/Organisation trennen, unbekannte Rollen/Fristen erhalten. Synthetische Daten, minimierte Transkripte, Empfänger/Regionen, Aufbewahrung/Löschung und keine Telemetrie festhalten; C3A/C5 N/A ohne Cloudänderung, Trigger Neubewertung. Keine neue Rechtsentscheidung oder externe Rollenfreigabe erfinden. / Create the dated feature evidence folder required by the constitution (task date, reused by T047; leave the undated 006 folder unchanged) and record applicability and privacy safeguards, reference existing dated legal dispositions and retain justified exclusions and owned gaps. GA-007-02: Anwendbarkeit, Umsetzung und Gate-Ergebnis getrennt; offene/unvollständige Punkte nextAction/owner/dueAt, N/A Grund/Trigger. / Separate status axes and require owned follow-ups and justified exclusions.
 
@@ -177,8 +177,8 @@ English: T003/T005/T047/T048 clarify GA-007-01–03 within existing tasks. IDs, 
 
 Deutsch: Keine neue Aufgabe und kein gesetztes Erledigt-Häkchen.
 T003 muss global.json/Build-SDK und Projekt-Ziellaufzeit getrennt binden:
-beobachtet SDK 11.0.100 und net10.0, kein automatisches Upgrade. Aktuell
-deklarierter Terminal.Gui-Pin 2.6.0 ersetzt keinen freigegebenen Pin-/Lock-/
+am 30.11.2026 beobachtet: SDK 11.0.100 und net10.0. Der damals
+deklarierte Terminal.Gui-Pin 2.6.0 ersetzt keinen freigegebenen Pin-/Lock-/
 Kompatibilitätsnachweis; frühere 2.4.17-Angaben bleiben historisch.
 GA-007-04 ergänzt T005/T047/T048: nur bei gesondert befugter menschlicher
 Risikoannahme scope/rationale, gültiges nicht abgelaufenes UTC-reviewDue und
@@ -188,11 +188,25 @@ weder Risikoannahme noch Freigabe erfinden. Aktuellen Assurance-Vertrag und
 Validator binden. Verfassungs-/Profil-/Freigabewidersprüche stoppen T003.
 
 English: Add no task or completed checkbox. T003 separately binds global.json
-build SDK and target runtime: observed SDK 11.0.100/net10.0, with no upgrade.
-Declared Terminal.Gui 2.6.0 is no substitute for approved pin/lock/compatibility
+build SDK and target runtime: on 30 November 2026, SDK 11.0.100 and net10.0.
+The then declared Terminal.Gui 2.6.0 is no substitute for approved pin/lock/compatibility
 proof; old 2.4.17 references remain historical. GA-007-04 supplements
 T005/T047/T048 only after separately authorized human risk acceptance:
 verify scope/rationale, valid unexpired UTC reviewDue and full assessmentIds
 coverage of open/unfulfilled obligations. Missing fields prevent
 ReadyWithAcceptedRisks; invent no acceptance or release. Bind the current
 contract/validator. Constitution/profile/approval conflicts stop T003.
+
+## Repository-Basis am 06.12.2026 / Repository baseline on 6 December 2026
+
+Deutsch: Die TinyCalc-Registry und die Projektdateien weisen das Zielframework
+`net11.0` aus. `Directory.Build.props` setzt C# auf 15. `global.json` definiert
+das Build-SDK `11.0.100`. Das sind getrennte, datierte Angaben für T003. Vor
+der Umsetzung werden sie zusammen mit dem freigegebenen Terminal.Gui-Pin,
+den vier Lockdateien und den bestehenden Plattform- und A11Y-Gates geprüft.
+
+English: The TinyCalc registry and project files declare target framework
+`net11.0`. `Directory.Build.props` sets C# to 15. `global.json` declares build
+SDK `11.0.100`. These are separate, dated observations for T003. Before
+implementation, recheck them with the approved Terminal.Gui pin, four lock
+files and the existing platform and accessibility gates.
