@@ -1,5 +1,25 @@
 # Changelog
 
+## [0.5.1](https://github.com/hindermath/TinyCalc/compare/v0.5.0...v0.5.1) (2026-12-07)
+
+
+### Documentation / Dokumentation
+
+* add TinyCmdr to the tiny tools family concept ([dbfdb76](https://github.com/hindermath/TinyCalc/commit/dbfdb761395c37b95488aad7b9a83d6f82d2a336))
+* address CQ-001 VoiceOver review feedback ([94f683a](https://github.com/hindermath/TinyCalc/commit/94f683adbac3330e6668e309e31c499aa08f9938))
+* allow eligible Macs for Feature 007 VoiceOver acceptance ([f18105e](https://github.com/hindermath/TinyCalc/commit/f18105e4750560f99bdec499b16701e58c3a14e1))
+* refresh generated statistics after CQ-001 review fixes ([23d854d](https://github.com/hindermath/TinyCalc/commit/23d854dc6b901ef147537405a88d291a702d8002))
+* refresh generated statistics after CQ-001 revision ([d326132](https://github.com/hindermath/TinyCalc/commit/d326132a22df347225fb748943fee51c0e988f5e))
+* refresh statistics after IR151 repair ([f469282](https://github.com/hindermath/TinyCalc/commit/f46928295cf35888f01780879fa1e98d3865ee9b))
+* refresh statistics after receipt lineage repair ([743ff45](https://github.com/hindermath/TinyCalc/commit/743ff45563e97928880ddfbb7fc1ac8e4319cda6))
+* refresh statistics after TinyCmdr concept update ([ee9979a](https://github.com/hindermath/TinyCalc/commit/ee9979a83b1971cebdc395ca1bc47faeb5b2f07f))
+* refresh statistics for dependency update ([ddf70d2](https://github.com/hindermath/TinyCalc/commit/ddf70d2d6cff53ebc90564930ec4432617d86597))
+* repair intake receipt lineage and align feature 007 ([a27e675](https://github.com/hindermath/TinyCalc/commit/a27e675c15f59f574b7185e73babd1d2763333b4))
+* repair intake receipts and extend the Tiny family concept ([100e59c](https://github.com/hindermath/TinyCalc/commit/100e59c2c895c3b45a58f1c7e1542492b0c09ffe))
+* resolve PL/0 runtime review finding IR151 ([7f2616e](https://github.com/hindermath/TinyCalc/commit/7f2616ec5e7a2bbddac6d2538084adc0b785a258))
+* resolve PL/0 runtime review finding IR151 ([d73471c](https://github.com/hindermath/TinyCalc/commit/d73471ccdb16d365889e35ac19532e664442ee72))
+* revise the Feature 007 VoiceOver reference host ([01ec34b](https://github.com/hindermath/TinyCalc/commit/01ec34b20d43230ac0429accf253f460b5cae34f))
+
 ## [0.5.0](https://github.com/hindermath/TinyCalc/compare/v0.4.0...v0.5.0) (2026-11-20)
 
 
