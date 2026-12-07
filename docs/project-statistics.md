@@ -664,6 +664,8 @@ runtime evidence.*
 
 | 2026-12-07 | Feature 007: CQ-001 revidieren / Revise CQ-001 for Feature 007 | Native VoiceOver-Abnahme je Lauf auf einem geeigneten Mac A, B oder C. Historische Mac-A-Befunde erhalten und Nachweise pro Host und Lauf binden. Dokumentenabgleich DE/EN, erneute Analyse und Alignment. 60 Aufgaben offen, 0 Produkt-/Testcodezeilen, keine Zeitmessung. NIST SSDF/CWE Top 25 für Nachweisintegrität. Generierter Statistikblock unverändert. / Revise the reference-host choice, bind evidence per host and run, and verify documentation. Retain historical evidence and all open tasks. No product or test code changed. |
 
+| 2026-12-07 | CQ-001-Review-Hinweise abgleichen / Address CQ-001 review comments | Fünf Hinweise in PR #155 in den Planungsunterlagen korrigiert und im Prüfbericht zugeordnet. Gerätezuordnung für Mac B durch den Owner und Pflichtnachweise je Lauf präzisiert. 60 Aufgaben offen, 0 Produkt-/Testcodezeilen, keine Zeitmessung. Statistikblock separat. / Address five review comments in planning documents. Clarify the owner-confirmed Mac B assignment and per-run evidence. All 60 tasks remain open. No product or test code changed. Refresh generated statistics separately. |
+
 ## Statistikprofil-1-Archiv / Statistics Profile 1 Archive
 Basis dieses Schlussblocks sind die aktuell dokumentierten Snapshot- und
 Phasenwerte aus den Abschnitten `## Gesamtstand des Repositories` und
