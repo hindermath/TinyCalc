@@ -662,6 +662,8 @@ runtime evidence.*
 
 | 2026-12-06 | IR151 beheben und Feature 007 abgleichen / Resolve IR151 and align Feature 007 | PL/0-Laufzeittext auf freigegebene Repository-Basis gebunden. Intake- und Seriennachweise erneuert, Historie bytegleich archiviert. Unabhängiger Serienreview Ready; IR151 geschlossen. Bash und PowerShell bestätigen 13 Ziele, vier Wurzeln, neun Abhängigkeiten und aktuelle Review-Bindungen. Feature 007 trennt SDK, Zielframework und C#-Stand. 60 Aufgaben offen; kein Produktcode, keine Ausführung, kein Commit. NIST SSDF und CWE Top 25 für Nachweisintegrität. Keine Arbeitszeit gemessen. / Renewed intake and series evidence, independently reviewed 13 targets and aligned Feature 007. All tasks remain open. No product code or execution. Generated statistics preserved. |
 
+| 2026-12-07 | Statistikdrift nach PR #152 beheben / Refresh statistics after PR #152 | Nach dem Tageswechsel meldete Main-CI auf 7f2616e den veralteten Profil-2-Stichtag. Kanonischen Block am sauberen Quellencommit aktualisieren und über Bash, PowerShell und Homogenität prüfen. Separater PR. Produkt-/Testcode 0/0, keine Arbeitszeit gemessen. / Refresh the calendar-sensitive statistics block from the clean source commit and verify it through both entry points and read-only homogeneity. Separate PR and no product scope. |
+
 ## Statistikprofil-1-Archiv / Statistics Profile 1 Archive
 Basis dieses Schlussblocks sind die aktuell dokumentierten Snapshot- und
 Phasenwerte aus den Abschnitten `## Gesamtstand des Repositories` und
