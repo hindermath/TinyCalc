@@ -1188,25 +1188,25 @@ Profil 2 verwendet Git-getrackte Textdateien und sichtbare Git-Aktivitaet. Die W
 
 | Kennzahl / Metric | Wert / Value |
 |---|---:|
-| Textbasis / Text base | 465373 lines |
+| Textbasis / Text base | 465413 lines |
 | Textdateien / Text files | 2369 |
 | Beobachtbarer Zeitraum / Observable period | 2025-12-14..2026-12-07 |
 | Aktivtage / Active days | 116 |
-| Relevante Commits / Relevant commits | 388 |
-| Zeilen je Aktivtag / Lines per active day | 4011.8 |
+| Relevante Commits / Relevant commits | 389 |
+| Zeilen je Aktivtag / Lines per active day | 4012.2 |
 | Peak-Tag im Fenster / Peak day in window | 2026-10-24 / 58461 |
 | Peak-Woche im Fenster / Peak week in window | 2026-10-18 / 106574 |
 | Laengste Serie / Longest streak | 8 days |
-| Speedup vs. 80 lines/day | 50.1x |
+| Speedup vs. 80 lines/day | 50.2x |
 | Speedup vs. 125 lines/day | 32.1x |
-| Methodik / Methodology | v2; source `f18105e47505` |
+| Methodik / Methodology | v2; source `94f683adbac3` |
 
 ### Artefaktmix / Artifact Mix
 
 ```text
 Produktiv / Production          [#...................]   0.7% | 3275
 Tests                           [#...................]   3.7% | 17107
-Dokumentation / Documentation   [###############.....]  76.8% | 357376
+Dokumentation / Documentation   [###############.....]  76.8% | 357416
 Skripte / Scripts               [##..................]   8.0% | 37112
 Konfiguration / Configuration   [##..................]  10.1% | 46822
 Daten und Medien / Data and media [....................]   0.0% | 0
@@ -1356,7 +1356,7 @@ Die festen Slots halten den Phasenvergleich auch bei fehlenden oder spaeter erga
 
 ```text
 Scale: 0..100x
-80 lines/day       [##########..........] 50.1x
+80 lines/day       [##########..........] 50.2x
 125 lines/day      [######..............] 32.1x
 ```
 
@@ -1370,7 +1370,7 @@ Die Faktoren vergleichen sichtbare Lieferdichte mit den dokumentierten manuellen
 Scale: 0..5000 lines/day
 Experienced manual [#...................] 80
 Thorsten solo      [#...................] 125
-Visible repository [################....] 4011.8
+Visible repository [################....] 4012.2
 ```
 
 Die gemeinsame Skala vergleicht Referenzen und sichtbare Lieferdichte. Sie schreibt die Git-Aktivitaet keiner Person oder KI pauschal zu.
@@ -1396,6 +1396,6 @@ DE: Das Fenster beginnt am 2025-12-14 und endet am 2026-12-07. Es enthaelt 116 a
 | 2026-09 | 70997 |
 | 2026-10 | 167479 |
 | 2026-11 | 104868 |
-| 2026-12 | 20204 |
+| 2026-12 | 20278 |
 
 <!-- project-statistics-v2:end -->
