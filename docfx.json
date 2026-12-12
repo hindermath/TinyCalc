@@ -15,6 +15,7 @@
   ],
   "build": {
     "content": [
+      {"files": ["requirements/roadmap.md", "requirements/workstation.md", "requirements/consolidation.md", "requirements/intakes/active/*.md", "requirements/intakes/archive/*.md", "Lastenheft_Abarbeitungsreihenfolge.md", "Pflichtenheft.md"]},
       {
         "files": [
           "api/**.yml",
@@ -36,12 +37,12 @@
       {
         "files": [
           "specs/006-tui-functional-contract/**/*.md",
-          "requirements/intakes/active/Lastenheft_A11Y_TUI.md",
-          "requirements/intakes/archive/Lastenheft_TUI-Funktionsabnahme-und-Regressionsvertrag.md"
+          "requirements/README.md"
         ]
       }
     ],
     "resource": [
+      {"files": ["requirements/intakes/series/*/manifest.json", "requirements/traceability/requirements-coverage.json"]},
       {
         "files": [
           "docs/**/images/**",

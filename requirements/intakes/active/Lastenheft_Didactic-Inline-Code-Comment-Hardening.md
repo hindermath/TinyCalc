@@ -1,7 +1,49 @@
 <!-- intake-authoring:begin -->
-# Lastenheft: Didactic Inline Code Comment Hardening fuer TinyCalc
+# TC1-03 · Rechenwege erklären / Explain formula evaluation
 
-**Dokument-Status:** Spec-Kit-Eingabedatei, bereit fuer `/speckit-specify`\
+[Begriffe und Lieferbedingungen / Terms and delivery conditions](../../roadmap.md) · Formeln und Tabellen / Formulas and sheets
+
+Für Auszubildende ab Jahr 1 genügt eine einfache Rechnung. Der erste Schritt ist die Prüfung der Vorgänger. Die vorhandene Terminalanwendung ist Ausgangspunkt.
+Voraussetzung für die Umsetzung / Required before implementation: [Rename_MicroCalc_TinyCalc](../active/Lastenheft_Rename_MicroCalc_TinyCalc.md).
+
+*First-year learners need only basic arithmetic. Check predecessors first. Start from the existing terminal application.*
+
+## Auftrag und Grenzen / Scope and limits
+
+**TC1-03-FR** · Beschreibe Abhängigkeiten, Reihenfolge und Abbruch der Formelauswertung in XML und kurzen Warum-Kommentaren.
+
+*Explain dependencies, order and termination in XML and short rationale comments.*
+
+Ausgenommen sind weitere Arbeiten am Thema „Neue Funktionen“. / *Excluded here: New functions.*
+
+## Übung und Abnahme / Exercise and acceptance
+
+**TC1-03-AC** · Verfolge eine zyklische Referenz in Code und Lernhilfe. Die Erklärung nennt den Abbruchgrund und ändert kein Zellverhalten.
+
+*Trace a cycle in code and learner help. Explain termination without changing cells.*
+
+```mermaid
+flowchart LR
+  P["TC1-02"] --> S["Rechenwege erklären / Explain formula evaluation"]
+  S --> T["TC1-03-AC · Vergleich / Check"]
+```
+
+Nach den oben genannten Voraussetzungen folgt „Rechenwege erklären“. Vergleiche anschließend Soll und Ist in TC1-03-AC und halte Abweichungen offen.
+
+*Once the listed prerequisites hold, complete “Explain formula evaluation”. Compare expected and actual results in TC1-03-AC and keep differences open.*
+
+## Nachweis / Evidence
+
+**Mac-first · 2026-12-13** — Verbindlich ist macOS auf Apple Silicon mit .NET 11 und C# 15. Rider ist primär, VS Code optional. Windows, WSL2/Ubuntu und Linux sind optionale Kompatibilitätsprüfungen. Fehlende oder fehlgeschlagene Läufe dokumentieren. Sicherheits-, Integritäts- und Lieferkettenprüfungen bleiben unabhängig vom Runner Pflicht.
+
+*Require macOS on Apple Silicon with .NET 11 and C# 15. Prefer Rider. VS Code is optional. Windows, WSL2/Ubuntu and Linux compatibility checks are optional. Report missing or failed runs. Security, integrity and supply-chain checks remain mandatory on any runner.*
+
+Liefere den betroffenen Entwurf, Testfälle und eine zweisprachige Erklärung mit Revision, Eingabe, Soll, Ist und Grenze des Nachweises. Prüfe fehlerhafte Eingaben und Abbruch ohne Datenverlust. Keine privaten Daten in Beispielen oder Protokollen. Nutze den [Prüfrahmen](../../consolidation.md) einschließlich Sicherheits- und Barrierefreiheitsregeln. Das Manifest entscheidet über den Status.
+
+*Deliver the affected design, tests and a bilingual explanation with revision, input, expected and actual results and evidence limits. Check invalid input and cancellation without data loss. Keep private data out of examples and logs. Apply the linked security and accessibility checks. The manifest determines status.*
+
+## Fortgeltende Details / Retained details
+
 **Erstellt:** 2026-06-05\
 **Betrifft:** `src/`, relevante TUI-/Engine-Test-Helfer in `tests/`, sowie Evidence-/Guide-Oberflaechen, wenn sie durch den Lauf beruehrt werden.
 
@@ -129,53 +171,22 @@ English:
 - Agent guidance retains the rule for future new or changed non-trivial logic.
 - XML comment or API changes trigger the normal DocFX and accessibility evidence path.
 
-## 7. Kopierbarer `/speckit-specify`-Prompt
-
-```text
-Ersetzter Alt-Prompt: speckit-specify Nutze requirements/intakes/active/Lastenheft_Didactic-Inline-Code-Comment-Hardening.md als verbindliche Eingabedatei. Erstelle die Feature-Spezifikation fuer einen didaktischen Inline-Code-Kommentar-Hardening-Lauf in TinyCalc.
-
-Ziel: Zentrale TinyCalc-Engine-, Formula-, Recalc-, Textoverflow-, TUI- und Test-Helfer-Flows muessen fuer Auszubildende und Maintainer besser nachvollziehbar werden. XML-Kommentare bleiben die primaere API-/DocFX-Erklaerung; dieser Lauf ergaenzt nur Code-nahe didaktische Kommentare bei nicht-trivialer Logik.
-
-Wichtig:
-- Vorkenntnisse und die Begriffe Formula, Cell, Recalc, Textoverflow, Range, XML-Kommentar, DocFX, TUI und Proof-Pfad fuer Lernende vor ihrer normativen Verwendung erklaeren.
-- Normative Scope-, Review- und Akzeptanzregeln gleichwertig auf Deutsch und Englisch festhalten.
-- Keine Runtime-Verhaltensaenderung, keine neue Tabellenkalkulationsfunktion, keine breite TUI-Migration und kein globales "jede Methode kommentieren".
-- Kommentarintensitaet moderat halten: 1 bis 3 Zeilen vor nicht-trivialen Blocks; mehrzeilig nur bei komplexen Flows, historischen Abweichungen, Sicherheits-/A11Y-Randbedingungen oder Test-Proof-Pfaden.
-- Kommentare muessen Warum, Trade-off, Randbedingung, historische Abweichung oder Proof-Grenze erklaeren, nicht triviales Was.
-- Review-Modell aufnehmen: `CommentAdequate`, `CommentNeeded`, `NoCommentNeeded`, `UpdateExistingComment`, `FollowUpHardening`.
-- Mindestens pruefen: Formula-, Cell-, Recalc-, Textoverflow-, Range-, TUI-Interaktions- und Engine-/TUI-Test-Helfer-Flows.
-- Wenn XML-Kommentare oder API-Signaturen beruehrt werden, gilt der normale DocFX-/A11Y-Nachweispfad; reine `//`- oder `/* */`-Kommentarhaertung loest keinen DocFX-Zwang aus.
-```
-
----
-
-## Spec-Kit-Intake-Reife / Spec Kit Intake Readiness
-
-Dieses Lastenheft enthaelt bereits einen kopierbaren `/speckit-specify`-Prompt. Vor dem Start muss der aktuelle Repository-Stand trotzdem geprueft werden. Bereits erledigte oder branch-suffig archivierte Punkte werden nicht erneut umgesetzt; offene Punkte werden als `Applicable`, `AlreadySatisfied`, `N/A`, `Open` oder `FollowUp` klassifiziert.
-
-*This requirements document already contains a copyable `/speckit-specify` prompt. Before starting, still check the current repository state. Completed or branch-suffixed archived items are not implemented again; open items are classified as `Applicable`, `AlreadySatisfied`, `N/A`, `Open`, or `FollowUp`.*
 <!-- intake-authoring:prompts -->
-## Kopierbare Spec-Kit-Prompts / Copy-Ready Spec Kit Prompts
+## Getrennte Folgeaufträge / Separate follow-up requests
 
-Die folgenden Alternativen starten keinen Lauf automatisch. Der autonome
-Prompt ist auf `LocalImplementation` begrenzt und erteilt keine Remote-,
-PR-, Merge-, Bypass-, Secret- oder Provider-Berechtigung.
+Spec Kit führt von der Anforderung zur Spezifikation. Wähle erst nach Prüfung der Reihenfolge und eigenem Auftrag eine Alternative. Specify beschreibt das Feature. Autonomous bearbeitet genau dieses Feature lokal.
 
-*The alternatives below do not start a run automatically. The autonomous
-prompt is limited to `LocalImplementation` and grants no remote,
-pull-request, merge, bypass, secret, or provider authority.*
+*Spec Kit turns a requirement into a specification. Check order and obtain a separate request before choosing. Specify describes the feature. Autonomous handles that single feature locally.*
 
 ### Specify
-
 <!-- spec-kit-command-id: speckit.specify -->
 ```text
-$speckit-specify Use requirements/intakes/active/Lastenheft_Didactic-Inline-Code-Comment-Hardening.md as the binding intake. Preserve its scope, non-goals, ordering, governance, evidence, and acceptance criteria. Create or update only the matching feature specification. Do not implement, commit, push, create a pull request, merge, or start another feature.
+$speckit-specify Verwende requirements/intakes/active/Lastenheft_Didactic-Inline-Code-Comment-Hardening.md und alle zugehörigen Voraussetzungen. Nur Spezifikation. Keine Implementierung, Commits oder Remote-Aktionen.
 ```
 
 ### Autonomous
-
 <!-- spec-kit-command-id: speckit.autonomous -->
 ```text
-$speckit-autonomous Execute one complete autonomous Spec Kit run using requirements/intakes/active/Lastenheft_Didactic-Inline-Code-Comment-Hardening.md as the binding intake. Delivery mode: LocalImplementation. Preserve all scope, ordering, security, accessibility, evidence, and acceptance boundaries. Do not push, create or merge a pull request, use bypass authority, expose secrets, or start a follow-up feature.
+$speckit-autonomous Bearbeite genau requirements/intakes/active/Lastenheft_Didactic-Inline-Code-Comment-Hardening.md im Modus LocalImplementation unter Beachtung aller Abhängigkeiten und Abnahmeregeln. Keine Veröffentlichung, Remote-Aktion, Umgehung, Geheimnisse oder Folgefeatures.
 ```
 <!-- intake-authoring:end -->

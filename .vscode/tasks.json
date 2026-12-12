@@ -1,0 +1,33 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "TinyCalc build",
+      "type": "process",
+      "command": "dotnet",
+      "args": [
+        "build",
+        "MicroCalc.sln"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "TinyCalc test",
+      "type": "process",
+      "command": "dotnet",
+      "args": [
+        "test",
+        "MicroCalc.sln"
+      ],
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
+      "problemMatcher": "$msCompile"
+    }
+  ]
+}

@@ -1,5 +1,48 @@
 <!-- intake-authoring:begin -->
-# Lastenheft: Sandbox-gestuetzte Secure-Development-Haertung
+# TC6-23 · Isolierte Prüfungen wiederholen / Repeat isolated checks
+
+[Begriffe und Lieferbedingungen / Terms and delivery conditions](../../roadmap.md) · Formeln und Tabellen / Formulas and sheets
+
+Für Auszubildende ab Jahr 1 genügt eine einfache Rechnung. Der erste Schritt ist die Prüfung der Vorgänger. Zellen speichern double-Werte. Sprachadapter schützen die Tabelle vor fremdem Programmzustand.
+Voraussetzung für die Umsetzung / Required before implementation: [RPN_Cell_Functions](../active/Lastenheft_RPN_Cell_Functions.md).
+
+*First-year learners need only basic arithmetic. Check predecessors first. Cells hold double values. Language adapters isolate the sheet from program state.*
+
+## Auftrag und Grenzen / Scope and limits
+
+**TC6-23-FR** · Prüfe die Grenzen beider Adapter mit kontrollierten Testdaten. Trenne historische Containerbelege von nativen macOS-Ergebnissen.
+
+*Test both adapter boundaries with controlled fixtures. Separate historical container evidence from native macOS results.*
+
+Ausgenommen sind weitere Arbeiten am Thema „Produktfreigabe“. / *Excluded here: Product approval.*
+
+## Übung und Abnahme / Exercise and acceptance
+
+**TC6-23-AC** · Abbruch einer Endlosschleife erhält das Blatt. Protokolliere Revision, Grenzen und Diagnose ohne private Zellinhalte.
+
+*Cancelling a loop preserves the sheet. Record revision, limits and diagnostics without private cell data.*
+
+```mermaid
+flowchart LR
+  P["B8"] --> S["Isolierte Prüfungen wiederholen / Repeat isolated checks"]
+  S --> T["TC6-23-AC · Vergleich / Check"]
+```
+
+Nach den oben genannten Voraussetzungen folgt „Isolierte Prüfungen wiederholen“. Vergleiche anschließend Soll und Ist in TC6-23-AC und halte Abweichungen offen.
+
+*Once the listed prerequisites hold, complete “Repeat isolated checks”. Compare expected and actual results in TC6-23-AC and keep differences open.*
+
+## Nachweis / Evidence
+
+**Mac-first · 2026-12-13** — Verbindlich ist macOS auf Apple Silicon mit .NET 11 und C# 15. Rider ist primär, VS Code optional. Windows, WSL2/Ubuntu und Linux sind optionale Kompatibilitätsprüfungen. Fehlende oder fehlgeschlagene Läufe dokumentieren. Sicherheits-, Integritäts- und Lieferkettenprüfungen bleiben unabhängig vom Runner Pflicht.
+
+*Require macOS on Apple Silicon with .NET 11 and C# 15. Prefer Rider. VS Code is optional. Windows, WSL2/Ubuntu and Linux compatibility checks are optional. Report missing or failed runs. Security, integrity and supply-chain checks remain mandatory on any runner.*
+
+Liefere den betroffenen Entwurf, Testfälle und eine zweisprachige Erklärung mit Revision, Eingabe, Soll, Ist und Grenze des Nachweises. Prüfe fehlerhafte Eingaben und Abbruch ohne Datenverlust. Keine privaten Daten in Beispielen oder Protokollen. Nutze den [Prüfrahmen](../../consolidation.md) einschließlich Sicherheits- und Barrierefreiheitsregeln. Das Manifest entscheidet über den Status.
+
+*Deliver the affected design, tests and a bilingual explanation with revision, input, expected and actual results and evidence limits. Check invalid input and cancellation without data loss. Keep private data out of examples and logs. Apply the linked security and accessibility checks. The manifest determines status.*
+
+## Fortgeltende Details / Retained details
 
 ## Lesehilfe und Workflow / Reading Guide and Workflow
 
@@ -92,7 +135,7 @@ project approval need separate evidence.*
 - `docs/secure-development/checklisten/CL_12_Agentische-KI-Sandbox.md`.
 - `docs/secure-development/mitgeltende-dokumente/Leitlinie_Sichere-Entwicklungs-Sandbox.md`.
 - [Vorhandener Intake zur Secure-Development-Härtung](Lastenheft_Secure-Development-Hardening.md) (kanonischer Pfad: `requirements/intakes/active/Lastenheft_Secure-Development-Hardening.md`). Er liefert fachlichen Kontext, aber keine bindende Serienabhängigkeit.
-- Die acht Governance-Presets: `security-governance`, `architecture-governance`, `isaqb-architecture-governance`, `a11y-governance`, `cross-platform-governance`, `agent-parity-governance`, `autonomous-run-governance`, `parallel-autonomous-run-governance`.
+- Die 14 lokalen Presets gemäß .specify/presets/.registry.
 - Sandbox-Kontext `container-images/absdd-image-sandbox`.
 
 ## Scope
@@ -125,29 +168,11 @@ project approval need separate evidence.*
 ## Akzeptanzkriterien / Acceptance Criteria
 
 - `spec.md`, `plan.md` und `tasks.md` eines spaeteren Spec-Kit-Laufs nennen die Sandbox-Anwendbarkeit und Evidenzpfade.
-- Der vorhandene Intake zur Secure-Development-Härtung bleibt fachlicher Kontext. Der Sandbox-Intake bleibt eine eigenständige Wurzel der Serie.
+- Der vorhandene Intake zur Secure-Development-Härtung bleibt fachlicher Kontext. TC6 folgt verbindlich auf B8.
 - Keine projektspezifischen Secrets oder privaten Host-Pfade werden in versionierte Dateien uebernommen.
 - Der Lauf entscheidet nachvollziehbar, ob und wie `absdd-image-sandbox` fuer dieses Projekt genutzt werden kann.
 - Falls ein Pruefpunkt nicht greift, steht `N/A` mit kurzer Begruendung im jeweiligen Artefakt.
 
-## Optimaler Spec-Kit Specify Prompt
-
-```text
-Ersetzter Alt-Prompt: speckit-specify Nutze requirements/intakes/active/Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md als verbindliche Eingabedatei. Erstelle die Feature-Spezifikation fuer einen Sandbox-gestuetzten Secure-Development-Haertungslauf im Repository TinyCalc.
-
-Ziel: Pruefe, wie TinyCalc sicher, nachvollziehbar und ausbildungsgeeignet in oder mit der absdd-image-sandbox bearbeitet werden kann. Starte keine Implementierung und fuehre keine technische Haertung aus.
-
-Beruecksichtige:
-- Richtlinie Sichere Entwicklung.
-- CL_12 Agentische KI in Sandbox-Umgebungen.
-- Leitlinie_Sichere-Entwicklungs-Sandbox.md.
-- requirements/intakes/active/Lastenheft_Secure-Development-Hardening.md als fachlichen Kontext; keine bindende Serienabhängigkeit.
-- Alle acht Governance-Presets mit auditfaehigen Applicable/N/A/Open-Entscheidungen.
-- Projektkontext: .NET 11 (`net11.0`, SDK `11.0.100`) / C# 15 als Umsetzungsbasis; Terminal.Gui-Tabellenprogramm, Pascal-Referenzen zur Verhaltensprüfung.
-- Build/Test-Baseline: dotnet restore/build/test MicroCalc.sln; xUnit suites; non-interactive TUI smoke mode.
-- Dokumentations- und A11Y-Basis: DocFX changes require text-oriented A11Y smoke review; documentation and didactic comments stay DE-first/EN-second at CEFR B2.
-- Keine Secrets, privaten Host-Pfade oder lokalen Nutzerprofile in versionierte Dateien uebernehmen.
-```
 ## Vollständiger englischer Vertragsblock / Complete English Contract
 
 Deutsch: Die Ergänzung übersetzt den vorhandenen Vertrag ohne technische
@@ -164,8 +189,7 @@ are manual 80 and Thorsten-solo 125 lines/workday. Agent surfaces: AGENTS, CLAUD
 GEMINI, Copilot instructions and Spec Kit.
 Inputs: secure-development guideline; checklist CL_12_Agentische-KI-Sandbox.md;
 Leitlinie_Sichere-Entwicklungs-Sandbox.md under its mitgeltende-dokumente/;
-[existing Secure-Development-Hardening intake](Lastenheft_Secure-Development-Hardening.md) as context, not a binding series dependency; eight security/architecture/iSAQB/
-A11Y/cross-platform/agent-parity/autonomous/parallel-autonomous presets;
+[existing Secure-Development-Hardening intake](Lastenheft_Secure-Development-Hardening.md) as context, not a binding series dependency; the 14 presets in .specify/presets/.registry;
 and container-images/absdd-image-sandbox context.
 Scope: assess allowed mounts, agent write limits, feasible sandbox build/test/
 docs/smoke, secrets/tokens/profiles/caches/tool data that stay outside the repo,
@@ -189,8 +213,7 @@ Acceptance: future spec/plan/tasks name sandbox applicability/evidence; existing
 Secure Development remains contextual predecessor; no project secrets/private
 host paths enter versioned files; the run explains whether/how the sandbox is
 usable; every non-applicable item has a short N/A rationale in its artifact.
-The manifest retains Sandbox as an independent root; contextual sequencing
-does not introduce a new hard dependency.
+TC6 requires completion of B8.
 The superseded old prompt is historical. Canonical Specify prepares only this
 specification, considering all stated inputs/baselines and audit-ready
 applicability decisions, without implementation/hardening. Separately requested
@@ -209,27 +232,21 @@ English: GSDB 3.4.4 and Secure Development Assurance 0.1.5 are the checked sourc
 English: Applicability, implementation and gate outcome are separate. Applicability is Applicable, N/A or Open (undecided); implementation is Fulfilled, Partly Fulfilled, Not Fulfilled or Not Assessed. Gate outcomes are Ready, ReadyWithAcceptedRisks, NeedsRemediation or Blocked; Ready is invalid with open or unfulfilled mandatory items. N/A needs a reason and re-evaluation trigger; open or incomplete items need nextAction, owner and dueAt. AlreadySatisfied/FollowUp are planning labels only. Keep dated historical results and do not reuse withdrawn positive claims as current fulfilment. Risk acceptance remains a human decision.
 
 <!-- intake-authoring:prompts -->
-## Kopierbare Spec-Kit-Prompts / Copy-Ready Spec Kit Prompts
+## Getrennte Folgeaufträge / Separate follow-up requests
 
-Die folgenden Alternativen starten keinen Lauf automatisch. Der autonome
-Prompt ist auf `LocalImplementation` begrenzt und erteilt keine Remote-,
-PR-, Merge-, Bypass-, Secret- oder Provider-Berechtigung.
+Spec Kit führt von der Anforderung zur Spezifikation. Wähle erst nach Prüfung der Reihenfolge und eigenem Auftrag eine Alternative. Specify beschreibt das Feature. Autonomous bearbeitet genau dieses Feature lokal.
 
-*The alternatives below do not start a run automatically. The autonomous
-prompt is limited to `LocalImplementation` and grants no remote,
-pull-request, merge, bypass, secret, or provider authority.*
+*Spec Kit turns a requirement into a specification. Check order and obtain a separate request before choosing. Specify describes the feature. Autonomous handles that single feature locally.*
 
 ### Specify
-
 <!-- spec-kit-command-id: speckit.specify -->
 ```text
-$speckit-specify Use requirements/intakes/active/Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md as the binding intake. Preserve its scope, non-goals, ordering, governance, evidence, and acceptance criteria. Create or update only the matching feature specification. Do not implement, commit, push, create a pull request, merge, or start another feature.
+$speckit-specify Verwende requirements/intakes/active/Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md und alle zugehörigen Voraussetzungen. Nur Spezifikation. Keine Implementierung, Commits oder Remote-Aktionen.
 ```
 
 ### Autonomous
-
 <!-- spec-kit-command-id: speckit.autonomous -->
 ```text
-$speckit-autonomous Execute one complete autonomous Spec Kit run using requirements/intakes/active/Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md as the binding intake. Delivery mode: LocalImplementation. Preserve all scope, ordering, security, accessibility, evidence, and acceptance boundaries. Do not push, create or merge a pull request, use bypass authority, expose secrets, or start a follow-up feature.
+$speckit-autonomous Bearbeite genau requirements/intakes/active/Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md im Modus LocalImplementation unter Beachtung aller Abhängigkeiten und Abnahmeregeln. Keine Veröffentlichung, Remote-Aktion, Umgehung, Geheimnisse oder Folgefeatures.
 ```
 <!-- intake-authoring:end -->

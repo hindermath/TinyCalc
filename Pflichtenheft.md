@@ -21,7 +21,7 @@ intakes, historical evidence, and executable intake series.*
   `requirements/intakes/series/tinycalc-delivery/manifest.json`
 - Traceability: `requirements/traceability/`
 - Audit:
-  `specs/requirements-reconciliation-20260726/requirements-coverage.json`
+  `requirements/traceability/requirements-coverage.json`
 
 ## Nächster Intake / Next Intake
 
@@ -35,3 +35,7 @@ Merge-Berechtigung.
 *After completed Feature 006, TUI accessibility is the preferred next intake. The canonical series manifest remains
 authoritative. This declaration starts no Spec Kit run and grants no
 implementation, remote, or merge authority.*
+
+## Planung / Planning
+
+[Roadmap und Übergaben / Roadmap and handoffs](requirements/roadmap.md) · [Prüfbericht / Review](requirements/consolidation.md) · [Arbeitsplatz / Setup](requirements/workstation.md)

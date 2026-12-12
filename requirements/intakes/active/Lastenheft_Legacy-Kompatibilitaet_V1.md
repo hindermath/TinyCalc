@@ -1,5 +1,48 @@
 <!-- intake-authoring:begin -->
-# Lastenheft: Legacy-Kompatibilität Version 1
+# TC3-13 · Alte Blätter schützen / Protect legacy sheets
+
+[Begriffe und Lieferbedingungen / Terms and delivery conditions](../../roadmap.md) · Formeln und Tabellen / Formulas and sheets
+
+Für Auszubildende ab Jahr 1 genügt eine einfache Rechnung. Der erste Schritt ist die Prüfung der Vorgänger. Zellen speichern double-Werte. Sprachadapter schützen die Tabelle vor fremdem Programmzustand.
+Voraussetzung für die Umsetzung / Required before implementation: [PL0_Debugger](../active/Lastenheft_PL0_Debugger.md).
+
+*First-year learners need only basic arithmetic. Check predecessors first. Cells hold double values. Language adapters isolate the sheet from program state.*
+
+## Auftrag und Grenzen / Scope and limits
+
+**TC3-13-FR** · Nach Abnahme von A0–A7 in temporären Zustand importieren. Erhalte Katalog und AutoCalc bei Fehlern.
+
+*After A0–A7 acceptance import into temporary state. Preserve catalog and AutoCalc on failure.*
+
+Ausgenommen sind weitere Arbeiten am Thema „Einbettung von VM-Zustand“. / *Excluded here: Embedding VM state.*
+
+## Übung und Abnahme / Exercise and acceptance
+
+**TC3-13-AC** · Vergleiche ein belegtes Original mit dem Import und wiederhole mit abgeschnittener Datei. Bei Fehler bleiben Auswahl, Zellen und Katalog gleich.
+
+*Compare an authentic fixture with the import and repeat with truncated data. Errors preserve selection, cells and catalog.*
+
+```mermaid
+flowchart LR
+  P["A7"] --> S["Alte Blätter schützen / Protect legacy sheets"]
+  S --> T["TC3-13-AC · Vergleich / Check"]
+```
+
+Nach den oben genannten Voraussetzungen folgt „Alte Blätter schützen“. Vergleiche anschließend Soll und Ist in TC3-13-AC und halte Abweichungen offen.
+
+*Once the listed prerequisites hold, complete “Protect legacy sheets”. Compare expected and actual results in TC3-13-AC and keep differences open.*
+
+## Nachweis / Evidence
+
+**Mac-first · 2026-12-13** — Verbindlich ist macOS auf Apple Silicon mit .NET 11 und C# 15. Rider ist primär, VS Code optional. Windows, WSL2/Ubuntu und Linux sind optionale Kompatibilitätsprüfungen. Fehlende oder fehlgeschlagene Läufe dokumentieren. Sicherheits-, Integritäts- und Lieferkettenprüfungen bleiben unabhängig vom Runner Pflicht.
+
+*Require macOS on Apple Silicon with .NET 11 and C# 15. Prefer Rider. VS Code is optional. Windows, WSL2/Ubuntu and Linux compatibility checks are optional. Report missing or failed runs. Security, integrity and supply-chain checks remain mandatory on any runner.*
+
+Liefere den betroffenen Entwurf, Testfälle und eine zweisprachige Erklärung mit Revision, Eingabe, Soll, Ist und Grenze des Nachweises. Prüfe fehlerhafte Eingaben und Abbruch ohne Datenverlust. Keine privaten Daten in Beispielen oder Protokollen. Nutze den [Prüfrahmen](../../consolidation.md) einschließlich Sicherheits- und Barrierefreiheitsregeln. Das Manifest entscheidet über den Status.
+
+*Deliver the affected design, tests and a bilingual explanation with revision, input, expected and actual results and evidence limits. Check invalid input and cancellation without data loss. Keep private data out of examples and logs. Apply the linked security and accessibility checks. The manifest determines status.*
+
+## Fortgeltende Details / Retained details
 
 ## Lesehilfe und Workflow / Reading Guide and Workflow
 
@@ -264,7 +307,7 @@ mandatory.*
   echte compiler-authentische Fixture.
 - Dokumentiert Formatannahmen, Erkennungsgrenzen und bewusst nicht
   rekonstruierbare Informationen.
-- Führt vollständige Funktions-, Linux-/Windows-, macOS-PTY-, VoiceOver-,
+- Führt vollständige Funktions-, macOS-PTY-, VoiceOver-,
   DocFX/axe/lynx- und Security-Gates aus.
 
 *Evidence includes provenance-bound fixtures, malformed cases, documented
@@ -389,7 +432,7 @@ Hard order: full PL/0 -> Legacy -> sheet operations. Need one authentic fixture
 per dialect plus corrupt/truncated/oversized/conflicting negatives. Original
 standard/8087 generation/read-back in reproducible DOS proves authenticity;
 preserved user files are not required predecessors. Document assumptions,
-detection/nonrecoverable limits; run full function/Linux/Windows/macOS PTY/
+detection/nonrecoverable limits; run full function/macOS PTY/
 VoiceOver/DocFX/axe/lynx/security. Artifacts: bounded reader/atomic converter,
 repo generator/two fixtures/manifests/negatives, provenance/license/toolchain/
 hash/read-back without proprietary archives, LEGACY-* tests/Core/file/TUI/PTY/
@@ -410,21 +453,22 @@ Specify only prepares the matching spec. Separately requested Autonomous stops
 without PL/0 or fixture provenance/license/generator/both authentic fixtures;
 LocalImplementation grants no remote/bypass/secrets/follow-up permission.
 
-
 <!-- intake-authoring:prompts -->
-## Ausführbare Spec-Kit-Prompts / Copy-Ready Spec Kit Prompts
+## Getrennte Folgeaufträge / Separate follow-up requests
+
+Spec Kit führt von der Anforderung zur Spezifikation. Wähle erst nach Prüfung der Reihenfolge und eigenem Auftrag eine Alternative. Specify beschreibt das Feature. Autonomous bearbeitet genau dieses Feature lokal.
+
+*Spec Kit turns a requirement into a specification. Check order and obtain a separate request before choosing. Specify describes the feature. Autonomous handles that single feature locally.*
 
 ### Specify
-
 <!-- spec-kit-command-id: speckit.specify -->
 ```text
-$speckit-specify Nutze requirements/intakes/active/Lastenheft_Legacy-Kompatibilitaet_V1.md als verbindliches Intake. Erstelle oder aktualisiere ausschließlich die passende Feature-Spezifikation. Bewahre die Reihenfolge nach PL/0, die vollständige Legacy-Quellenmatrix, den sicheren Import der nachgewiesenen Standard- und 8087-MCS-Dialekte, compiler-authentische Fixtures, BCD als belegtes Nicht-Ziel, JSON als einziges Schreibformat sowie Security-, A11Y-, Dokumentations- und Evidenzgrenzen. Implementiere nichts; committe und pushe nicht; erstelle oder merge keinen Pull Request und starte kein Folgefeature.
+$speckit-specify Verwende requirements/intakes/active/Lastenheft_Legacy-Kompatibilitaet_V1.md und alle zugehörigen Voraussetzungen. Nur Spezifikation. Keine Implementierung, Commits oder Remote-Aktionen.
 ```
 
 ### Autonomous
-
 <!-- spec-kit-command-id: speckit.autonomous -->
 ```text
-$speckit-autonomous Führe genau einen vollständigen autonomen Spec-Kit-Lauf mit requirements/intakes/active/Lastenheft_Legacy-Kompatibilitaet_V1.md als verbindlichem Intake aus. Delivery Mode: LocalImplementation. Stoppe vor Änderungen, solange PL/0 nicht vollständig abgeschlossen ist oder Provenienz, Lizenzprüfung, Generator und compiler-authentische Standard- und 8087-Fixtures fehlen. Bewahre die Legacy-Quellenmatrix, BCD als belegtes Nicht-Ziel, atomaren Import, JSON-Kanon sowie A11Y-, Security-, Plattform-, Dokumentations- und Evidenzgrenzen. Nicht pushen, keinen Pull Request erstellen oder mergen, keinen Bypass nutzen, keine Secrets offenlegen und kein Folgefeature starten.
+$speckit-autonomous Bearbeite genau requirements/intakes/active/Lastenheft_Legacy-Kompatibilitaet_V1.md im Modus LocalImplementation unter Beachtung aller Abhängigkeiten und Abnahmeregeln. Keine Veröffentlichung, Remote-Aktion, Umgehung, Geheimnisse oder Folgefeatures.
 ```
 <!-- intake-authoring:end -->

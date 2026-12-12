@@ -1,3 +1,7 @@
+<!-- Sync Impact 2026-12-13: 1.18.0 -> 1.19.0 (minor).
+Added local acceptance and package rules. No principles removed.
+Updated spec, plan, tasks and intake profile templates and five agent surfaces.
+No deferred placeholders. / Lokale Abnahme ergänzt, Vorlagen und Agenten synchronisiert. -->
 <!-- Mermaid/report Sync Impact 2026-09-13: 1.17.2 -> 1.18.0 (minor: new mandatory governance).
 Added: Mermaid and feature completion reports. Removed: none. Updated: agent guidance, intake profile,
 spec/plan/tasks templates and completion-report-template.md. No deferred placeholders. /
@@ -32,7 +36,7 @@ Follow-up TODOs:
 - None
 -->
 
-# Constitution v1.18.0
+# Constitution v1.19.0
 
 # home-baseline Constitution
 
@@ -723,7 +727,7 @@ project context.
 | `container-images/absdd-image-sandbox` | Python helper scripts plus Bash/PowerShell automation for a Docker/Podman Compose agent-sandbox image | `podman compose config --no-interpolate`; `podman compose build --pull`; `podman compose up -d`; `uvx pre-commit run --all-files`; SBOM scripts under `scripts/` | README, compliance plan, `docs/security/`, audit-log guidance, SBOM notes, and CLI output remain text-first and WCAG 2.2 AA-oriented where applicable | Manual conservative `80`; no C#/.NET default | `AGENTS.md`, `COMPLIANCE-PLAN_RL-SE-001.md`, `.gitlab/` review surfaces, container/security docs, and local hook surfaces |
 | `RiderProjects/InventarWorkerService` | .NET 10 / C# 14 multi-project inventory solution: worker/API, harvester, Terminal UI, shared libraries, SQLite/MongoDB/PostgreSQL | `dotnet restore/build/test` on `InventarWorkerService.sln`; MSTest unit/integration tests; Playwright setup when required | DocFX output and learner-facing docs require text-oriented A11Y review; generated `api/` and `_site/` remain build artefacts | Manual conservative `80`; repo-specific Thorsten-Solo `100` lines/workday unless all agent files change it | `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.github/copilot-instructions.md`, Spec-Kit surfaces |
 | `RiderProjects/TinyCalc` | .NET 11 / C# 15 spreadsheet and Terminal.Gui TUI port; Pascal reference artefacts for behaviour parity | `dotnet restore/build/test MicroCalc.sln`; xUnit suites; non-interactive TUI smoke mode | DocFX changes require text-oriented A11Y smoke review; documentation and didactic comments stay DE-first/EN-second at CEFR B2 | Manual conservative `80`; Thorsten-Solo `125` lines/workday for this Pascal-derived C#/.NET port | `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.github/copilot-instructions.md`, Spec-Kit surfaces |
-| `RiderProjects/TinyPl0` | .NET 10 / C# 14 compiler, VM, CLI, and Terminal.Gui IDE for PL/0 | `dotnet restore/build/test`; coverage collection; `scripts/update-golden-code.sh` for intentional compiler-output changes | Learner-facing compiler docs, examples, generated API docs, and IDE flows follow DE-first/EN-second and WCAG 2.2 AA-oriented review | Manual conservative `80`; C#/.NET Thorsten-Solo `125` unless all agent files justify a deviation | `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.github/copilot-instructions.md`, `.codex` prompt/rule surfaces, Spec-Kit surfaces; `.codex` credentials/logs/history/SQLite state are forbidden |
+| `RiderProjects/TinyPl0` | .NET 11 / C# 15 compiler, VM, CLI, and Terminal.Gui IDE for PL/0 | `dotnet restore/build/test`; coverage collection; `scripts/update-golden-code.sh` for intentional compiler-output changes | Learner-facing compiler docs, examples, generated API docs, and IDE flows follow DE-first/EN-second and WCAG 2.2 AA-oriented review | Manual conservative `80`; C#/.NET Thorsten-Solo `125` unless all agent files justify a deviation | `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.github/copilot-instructions.md`, `.codex` prompt/rule surfaces, Spec-Kit surfaces; `.codex` credentials/logs/history/SQLite state are forbidden |
 | `RiderProjects/TuiVision` | .NET 10 / C# terminal UI framework and Turbo Vision port: framework libraries, managed console driver, compatibility, controls, serialization, examples | `dotnet restore/build/test`; MSTest suites; Coverlet coverage gates for core assemblies; `dotnet format` where configured | DocFX regeneration requires Playwright + axe and lynx-oriented A11Y smoke review for generated documentation | Manual conservative `80`; C#/.NET Thorsten-Solo `125` unless all agent files justify a deviation | `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.github/copilot-instructions.md`, `.github/agents/copilot-instructions.md`, Spec-Kit surfaces |
 | `SecureCaseTrackerProjects/SecureCaseTracker-CSharp` | C#/.NET SecureCaseTracker language implementation target; currently Spec-Kit/security documentation scaffold | Until runtime scaffold exists: Spec-Kit/GSDB docs review; then `dotnet restore/build/test` on the project solution | `docs/security/`, Spec-Kit artefacts, and user-facing docs remain DE-first/EN-second and WCAG 2.2 AA-oriented where applicable | Manual conservative `80`; C#/.NET Thorsten-Solo `125` unless the repo documents a justified deviation | `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.github/copilot-instructions.md`, `.opencode/command/`, Spec-Kit surfaces |
 | `SecureCaseTrackerProjects/SecureCaseTracker-Go` | Go SecureCaseTracker language implementation target; currently Spec-Kit/security documentation scaffold | Until runtime scaffold exists: Spec-Kit/GSDB docs review; then `go test ./...` and `go vet ./...` | `docs/security/`, Spec-Kit artefacts, and user-facing docs remain DE-first/EN-second and WCAG 2.2 AA-oriented where applicable | Manual conservative `80`; project-specific Go Thorsten-Solo baseline MUST be documented before acceleration claims | `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.github/copilot-instructions.md`, `.opencode/command/`, Spec-Kit surfaces |
@@ -811,7 +815,7 @@ Any expansion of the surgical subdirectory exception (Principle I) MUST include
 a security justification confirming no credentials are present in the newly
 allowed path.
 
-**Spec Kit preset governance**: The standard governance preset set for this
+**Spec Kit preset governance** (historische Workspace-Basis / historical workspace baseline, local inventory below): The standard governance preset set for this
 workspace family consists of:
 
 | Preset | Version | Priority | Scope |
@@ -901,7 +905,7 @@ Community/catalog coordination is tracked in `github/spec-kit#2362`.
 `.github/copilot-instructions.md` for per-agent operational guidance. This
 constitution is the authoritative policy layer above all agent-specific files.
 
-**Version**: 1.18.0 | **Ratified**: 2026-03-31 | **Last Amended**: 2026-09-13
+**Version**: 1.19.0 | **Ratified**: 2026-03-31 | **Last Amended**: 2026-12-13
 
 <!-- EN: constitution.md placeholder
 [DE-Zusammenfassung: constitution.md beschreibt die Prinzipien und Standards für alle home-baseline Workspaces.]
@@ -1024,3 +1028,32 @@ need a separate request. Installation grants no product execution authority.
 
 Evidence: [pilot integration](docs/maintenance/coordinated-governance-oct03.md).
 Policy: `docs/maintenance/governance-review-and-rollout.md` in the Level-0 source.
+
+## Projektregeln für die Roadmap / Project roadmap rules
+
+**Mac-first · 2026-12-13** — Verbindlich ist macOS auf Apple Silicon mit .NET 11 und C# 15. Rider ist primär, VS Code optional. Windows, WSL2/Ubuntu und Linux sind optionale Kompatibilitätsprüfungen. Fehlende oder fehlgeschlagene Läufe dokumentieren. Sicherheits-, Integritäts- und Lieferkettenprüfungen bleiben unabhängig vom Runner Pflicht.
+
+*Require macOS on Apple Silicon with .NET 11 and C# 15. Prefer Rider. VS Code is optional. Windows, WSL2/Ubuntu and Linux compatibility checks are optional. Report missing or failed runs. Security, integrity and supply-chain checks remain mandatory on any runner.*
+
+Sprachadapter verwenden ausschließlich veröffentlichte, geprüfte NuGet-Versionen. TC2, TC4 und TC5 brauchen zusätzlich M1, M2 und M3. Bewahre vorhandene Vertrags-IDs und isolierte Aufrufzustände. Die Serie in requirements/intakes/series/ ist maßgeblich. requirements/roadmap.md erklärt die Übergaben. Die lokalen 14 Presets stehen in .specify/presets/.registry. Historische Installationsstände sind keine Upgrade-Anweisung.
+
+*Adapters use verified published NuGet pins only. TC2, TC4 and TC5 also require M1, M2 and M3. Preserve existing contract IDs and isolate calls. The series manifest governs order. See requirements/roadmap.md for handoffs. The local 14-preset inventory is in .specify/presets/.registry. Historical snapshots do not request upgrades.*
+
+### Lokale Belegung / Local inventory
+
+| Preset | Version | Priorität / Priority |
+|---|---|---:|
+| security-governance | 0.7.5 | 10 |
+| secure-development-assurance-governance | 0.1.10 | 15 |
+| architecture-governance | 0.6.6 | 20 |
+| isaqb-architecture-governance | 0.2.6 | 30 |
+| a11y-governance | 0.4.7 | 40 |
+| cross-platform-governance | 0.2.6 | 50 |
+| agent-parity-governance | 0.4.6 | 60 |
+| model-routing-governance | 0.2.9 | 61 |
+| intake-authoring-governance | 0.3.14 | 64 |
+| intake-review-governance | 0.2.9 | 65 |
+| intake-sequencing-governance | 0.2.14 | 66 |
+| autonomous-run-governance | 0.4.12 | 70 |
+| parallel-autonomous-run-governance | 0.2.13 | 80 |
+| project-statistics-governance | 0.1.4 | 90 |

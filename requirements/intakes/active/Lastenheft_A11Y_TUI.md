@@ -1,5 +1,48 @@
 <!-- intake-authoring:begin -->
-# Lastenheft: Barrierefreiheit der TinyCalc TUI (A11Y)
+# TC1-01 · Arbeitsblätter ohne Maus bedienen / Use sheets without a mouse
+
+[Begriffe und Lieferbedingungen / Terms and delivery conditions](../../roadmap.md) · Formeln und Tabellen / Formulas and sheets
+
+Für Auszubildende ab Jahr 1 genügt eine einfache Rechnung. Der erste Schritt ist die Prüfung der Vorgänger. Die vorhandene Terminalanwendung ist Ausgangspunkt.
+Voraussetzung für die Umsetzung / Required before implementation: [TUI-Funktionsabnahme-und-Regressionsvertrag](../archive/Lastenheft_TUI-Funktionsabnahme-und-Regressionsvertrag.md).
+
+*First-year learners need only basic arithmetic. Check predecessors first. Start from the existing terminal application.*
+
+## Auftrag und Grenzen / Scope and limits
+
+**TC1-01-FR** · Prüfe Zelladresse, Wert, Fokus und Dialogrückkehr mit macOS-Terminal und VoiceOver. Behalte den Produktvertrag für alle neuen Dialoge bei.
+
+*Verify address, value, focus and dialog return on macOS with VoiceOver. Apply the product contract to future dialogs.*
+
+Ausgenommen sind weitere Arbeiten am Thema „Frameworkwechsel“. / *Excluded here: Framework migration.*
+
+## Übung und Abnahme / Exercise and acceptance
+
+**TC1-01-AC** · Bearbeite A1 und verlasse einen Dialog mit Escape. Adresse und Inhalt werden vorgelesen, der Fokus kehrt zurück.
+
+*Edit A1 and dismiss a dialog with Escape. Hear address and value and return focus.*
+
+```mermaid
+flowchart LR
+  P["Bestand / Baseline"] --> S["Arbeitsblätter ohne Maus bedienen / Use sheets without a mouse"]
+  S --> T["TC1-01-AC · Vergleich / Check"]
+```
+
+Nach den oben genannten Voraussetzungen folgt „Arbeitsblätter ohne Maus bedienen“. Vergleiche anschließend Soll und Ist in TC1-01-AC und halte Abweichungen offen.
+
+*Once the listed prerequisites hold, complete “Use sheets without a mouse”. Compare expected and actual results in TC1-01-AC and keep differences open.*
+
+## Nachweis / Evidence
+
+**Mac-first · 2026-12-13** — Verbindlich ist macOS auf Apple Silicon mit .NET 11 und C# 15. Rider ist primär, VS Code optional. Windows, WSL2/Ubuntu und Linux sind optionale Kompatibilitätsprüfungen. Fehlende oder fehlgeschlagene Läufe dokumentieren. Sicherheits-, Integritäts- und Lieferkettenprüfungen bleiben unabhängig vom Runner Pflicht.
+
+*Require macOS on Apple Silicon with .NET 11 and C# 15. Prefer Rider. VS Code is optional. Windows, WSL2/Ubuntu and Linux compatibility checks are optional. Report missing or failed runs. Security, integrity and supply-chain checks remain mandatory on any runner.*
+
+Liefere den betroffenen Entwurf, Testfälle und eine zweisprachige Erklärung mit Revision, Eingabe, Soll, Ist und Grenze des Nachweises. Prüfe fehlerhafte Eingaben und Abbruch ohne Datenverlust. Keine privaten Daten in Beispielen oder Protokollen. Nutze den [Prüfrahmen](../../consolidation.md) einschließlich Sicherheits- und Barrierefreiheitsregeln. Das Manifest entscheidet über den Status.
+
+*Deliver the affected design, tests and a bilingual explanation with revision, input, expected and actual results and evidence limits. Check invalid input and cancellation without data loss. Keep private data out of examples and logs. Apply the linked security and accessibility checks. The manifest determines status.*
+
+## Fortgeltende Details / Retained details
 
 ## Lesehilfe und Workflow / Reading Guide and Workflow
 
@@ -136,7 +179,7 @@ and documentation evidence appropriate to its impact.*
 - Hilfe mit Buttons, `P`/`N`, `Esc`, Seitenstatus und vollständiger
   Shortcut-Referenz.
 - Fokusreihenfolge, sichtbarer Fokus, Kontrast, Textfeedback und Terminalgrößen.
-- Linux-/Windows-Automation, macOS-PTY und impact-gebundene VoiceOver-Sitzung.
+- macOS-PTY und impact-gebundene VoiceOver-Sitzung.
 - DocFX/axe/lynx bei geänderten Dokumentations- oder API-Seiten.
 
 *Scope covers every current TUI interaction, dialog, help path, focus and text
@@ -219,7 +262,7 @@ preflight, contrast, focus, PTY, VoiceOver, DocFX, and additive contract IDs.*
 - Risiken sind unvollständige Shortcut-Texte, Fokusverlust, rein farbliche
   Zustände, abgeschnittene Statusmeldungen, falsche Dialogabbruchpfade,
   Terminaltreiber-Unterschiede und nicht reproduzierbare VoiceOver-Nachweise.
-- Evidenz umfasst Unit-/TUI-/PTY-Tests, Linux-/Windows-CI,
+- Evidenz umfasst Unit-/TUI-/PTY-Tests, macOS-Build,
   commitgebundene macOS-PTY-/VoiceOver-Protokolle und DocFX/axe/lynx.
 - Unsicherer Impact wird fail-safe als `FunctionalImpact + A11yImpact`
   klassifiziert.
@@ -256,7 +299,7 @@ statistics.*
   Upgrade durch.
 - **AK-A11Y-CALC-05:** Kontrast-, Fokus- und Nicht-Farb-Prüfungen bestehen für
   Raster, Auswahl, Menü, Dialoge, Status und Nachrichten.
-- **AK-A11Y-CALC-06:** Linux-/Windows-Automation, macOS-PTY und die geforderte
+- **AK-A11Y-CALC-06:** macOS-PTY und die geforderte
   VoiceOver-Sitzung bestehen für denselben Commit.
 - **AK-A11Y-CALC-07:** Geänderte DocFX-Seiten besitzen keine serious/critical
   axe-Verstöße und sind mit lynx vollständig verständlich.
@@ -299,7 +342,7 @@ one commit; later features add A11Y IDs and repeat required gates.
 Scope: main window/menu/grid/active cell/status/messages, every navigation alias,
 editor/palette, Load/Save/Print/Format/Clear including cancel, help buttons/P/N/
 Esc/page status/shortcuts, focus order/visibility/contrast/text/sizes,
-Linux/Windows automation, macOS PTY/impact-bound VoiceOver, affected DocFX/API.
+macOS PTY/impact-bound VoiceOver, affected DocFX/API.
 Non-goals: repeated migration/upgrades, formula/sheet redesign unless A11Y review
 confirms a functional defect, pointer-primary use, unavailable native automation
 semantics or the later rename.
@@ -327,7 +370,7 @@ Hard order: complete functional contract -> A11Y -> rename. Risks: incomplete
 shortcuts, focus loss, color-only states, clipped messages, wrong cancellation,
 driver differences/non-reproducible VoiceOver. Unclear impact is FunctionalImpact
 + A11yImpact. Evidence/artifacts: accessible shortcut/focus/status/dialog/help,
-A11Y-* tests and automated/manual matrix, unit/TUI/PTY/Linux/Windows proof,
+A11Y-* tests and automated/manual matrix, unit/TUI/PTY/macOS proof,
 reproducible commit-bound macOS PTY/VoiceOver logs, affected bilingual help/DocFX/
 axe/lynx, A11Y/security documentation and statistics.
 
@@ -338,7 +381,7 @@ axe/lynx, A11Y/security documentation and statistics.
 - AK-A11Y-CALC-03: Help/status explains every key/command without contradiction.
 - AK-A11Y-CALC-04: Neutral preflight proves migration/current pin; drift invokes full matrix; no path upgrades.
 - AK-A11Y-CALC-05: Grid/selection/menu/dialog/status/message contrast/focus/non-color checks pass.
-- AK-A11Y-CALC-06: Linux/Windows, macOS PTY and required VoiceOver pass on one commit.
+- AK-A11Y-CALC-06: macOS PTY and required VoiceOver pass on one commit.
 - AK-A11Y-CALC-07: Changed DocFX has no serious/critical axe violation and is fully understandable with lynx.
 - AK-A11Y-CALC-08: All old/new A11Y IDs pass; build/unit/smoke alone cannot close acceptance.
 
@@ -349,21 +392,22 @@ separately requested Autonomous stops without functional acceptance/current pin
 and stays LocalImplementation. No commit/push/PR/merge/bypass/follow-up authority
 is conferred on that future feature by this maintenance delivery.
 
-
 <!-- intake-authoring:prompts -->
-## Ausführbare Spec-Kit-Prompts / Copy-Ready Spec Kit Prompts
+## Getrennte Folgeaufträge / Separate follow-up requests
+
+Spec Kit führt von der Anforderung zur Spezifikation. Wähle erst nach Prüfung der Reihenfolge und eigenem Auftrag eine Alternative. Specify beschreibt das Feature. Autonomous bearbeitet genau dieses Feature lokal.
+
+*Spec Kit turns a requirement into a specification. Check order and obtain a separate request before choosing. Specify describes the feature. Autonomous handles that single feature locally.*
 
 ### Specify
-
 <!-- spec-kit-command-id: speckit.specify -->
 ```text
-$speckit-specify Nutze requirements/intakes/active/Lastenheft_A11Y_TUI.md als verbindliches Intake. Erstelle oder aktualisiere ausschließlich die passende Feature-Spezifikation. Behandle die Terminal.Gui-Migration als AlreadySatisfied, löse den aktuellen Repository-Pin versionsneutral auf und bewahre die Reihenfolge Funktionsabnahme -> A11Y -> Rename, den vollständigen Produktvertrag, WCAG 2.2 AA, PTY-/VoiceOver-, DocFX/axe/lynx-, Security-, Plattform-, Dokumentations- und Evidenzgrenzen. Implementiere nichts; committe und pushe nicht; erstelle oder merge keinen Pull Request und starte kein Folgefeature.
+$speckit-specify Verwende requirements/intakes/active/Lastenheft_A11Y_TUI.md und alle zugehörigen Voraussetzungen. Nur Spezifikation. Keine Implementierung, Commits oder Remote-Aktionen.
 ```
 
 ### Autonomous
-
 <!-- spec-kit-command-id: speckit.autonomous -->
 ```text
-$speckit-autonomous Führe genau einen vollständigen autonomen Spec-Kit-Lauf mit requirements/intakes/active/Lastenheft_A11Y_TUI.md als verbindlichem Intake aus. Delivery Mode: LocalImplementation. Stoppe vor Änderungen, solange die vollständige Funktionsabnahme nicht abgeschlossen ist oder der Repository-Pin ungeklärt ist. Behandle die Migration als AlreadySatisfied und bewahre Produktvertrag, WCAG 2.2 AA, Impact-Matrix, PTY-/VoiceOver-, DocFX/axe/lynx-, Security-, Plattform-, Dokumentations- und Evidenzgrenzen. Nicht pushen, keinen Pull Request erstellen oder mergen, keinen Bypass nutzen, keine Secrets offenlegen und kein Folgefeature starten.
+$speckit-autonomous Bearbeite genau requirements/intakes/active/Lastenheft_A11Y_TUI.md im Modus LocalImplementation unter Beachtung aller Abhängigkeiten und Abnahmeregeln. Keine Veröffentlichung, Remote-Aktion, Umgehung, Geheimnisse oder Folgefeatures.
 ```
 <!-- intake-authoring:end -->
