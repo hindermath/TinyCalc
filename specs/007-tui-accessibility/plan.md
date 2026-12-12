@@ -1,7 +1,7 @@
 # Technische Planung: barrierefreie TUI / Technical Plan: Accessible TUI
 
 **Branch:** `007-tui-accessibility` | **Datum / Date:** 2026-10-12
-**Basis / Basis:** [geklärte Spezifikation](spec.md), CQ-001/CQ-002 jeweils Antwort A.
+**Basis / Basis:** [geklärte Spezifikation](spec.md), CQ-001 revidiert am 07.12.2026, CQ-002 wie am 12.10.2026 geklärt. / CQ-001 revised on 7 December 2026, CQ-002 as resolved on 12 October 2026.
 **Status:** Planungsentwurf zur Owner-Prüfung; keine Umsetzung oder Lieferung freigegeben.
 
 **Nachtrag / Addendum 2026-10-18:** `tasks.md` wurde separat beauftragt erstellt; zwei `/speckit.analyze`-Läufe führten zu beauftragten Korrekturen dieses Plans (Evidence-Pfad nach Verfassungskonvention, B01-Reihenfolge). Die Stopp-Klausel am Ende bleibt die historische Grenze des Planlaufs, kein Verbot dieser späteren Aufträge. / Tasks were generated separately; two analysis runs led to authorised plan corrections. The final stop clause remains the historical limit of the planning run.
@@ -24,19 +24,19 @@ Die Umsetzung beginnt erst nach separatem Auftrag mit Quellen-/Dependency-Prefli
 
 | Bereich / Area | Verbindlicher Kontext / Binding context |
 |---|---|
-| Sprache / Language | C# mit .NET-10-Ziellaufzeit (`net10.0`); Build-SDK aus `global.json`, bei Nachprüfung 30.11.2026 SDK 11.0.100; Compiler-/Sprachstand später prüfen, C# bleibt MSL / net10.0 runtime with repository-selected build SDK, verified later |
-| Abhängigkeiten / Dependencies | Aktuell deklarierter Terminal.Gui-Pin `2.4.17`; späteren freigegebenen Pin samt vier Locks prüfen, keine normative Dauerbindung / inspect the later approved pin and four locks without permanent pinning here |
+| Sprache / Language | Ist-Stand 06.12.2026: Build-SDK `11.0.100` aus `global.json`, Zielframework `net11.0` aus den Projektdateien und C# 15 aus `Directory.Build.props`. T003 prüft die freigegebene Basis erneut. / Observed on 6 December 2026: build SDK `11.0.100` from `global.json`, target framework `net11.0` from the project files and C# 15 from `Directory.Build.props`. T003 rechecks the approved baseline. |
+| Abhängigkeiten / Dependencies | Historischer Planungsstand: Terminal.Gui `2.4.17`; späteren freigegebenen Pin samt vier Locks prüfen, keine normative Dauerbindung / inspect the later approved pin and four locks without permanent pinning here |
 | Produkt / Product | Lokale TUI; `Program`, interne `TuiSession`, `GridColorScheme`, `TerminalStateLease`, `HelpDocument`; getrennte Core-Engine / local TUI with separate Core |
 | Speicherung / Storage | Bestehende einzelne JSON-Tabelle, Textdruck und Hilferessource; kein neues Produktformat / existing JSON sheet, text print and help resource |
 | Tests / Tests | xUnit, produktive Views über `LegacyProgramUiAdapter`, tatsächliche PTY-Prozesse, getrennte native VoiceOver-Sitzung / product views, real PTY and separate native reader session |
-| Plattformen / Platforms | macOS, Linux, Windows; native VoiceOver-Referenz Mac A + Terminal.app / native reference from CQ-001 |
+| Plattformen / Platforms | macOS, Linux, Windows; je nativer Abnahme ein geeigneter Mac A, B oder C mit Terminal.app/VoiceOver / one suitable Mac A, B or C with Terminal.app and VoiceOver per native acceptance run |
 | Größen / Sizes | 80x24 und 120x40 Pflicht; 120x28 zusätzlich für #107 / baseline sizes plus reproduction |
 | Leistung / Performance | Bestehende Ressourcen-/Timeoutgrenzen erhalten; kein neues SLA und keine erfundene Millisekundenschwelle für Sprache / retain resource limits, no new SLA or speech timer |
 | Qualität / Quality | Alle aktiven Wege erhalten; null unbeabsichtigte Datei-/Tabellenänderungen; unmittelbare eindeutige Aktionsansage ohne zusätzliche Leseschritte / preserve every path and data invariant, immediate clear action naming |
 
-Der bindende Registereintrag ist `RiderProjects/TinyCalc` in [constitution.md](../../constitution.md), Level-2 Project Environment Registry, mit Spiegel [.specify/memory/constitution.md](../../.specify/memory/constitution.md): .NET 10/C#, xUnit/Smoke, DocFX mit Text-A11Y und Referenzen 80/125 Zeilen je Arbeitstag. Runtime, Version, Verfassung und Agentenguidance bleiben in diesem Planlauf unverändert.
+Der bindende Registereintrag ist `RiderProjects/TinyCalc` in [constitution.md](../../constitution.md), Level-2 Project Environment Registry, mit Spiegel [.specify/memory/constitution.md](../../.specify/memory/constitution.md): .NET 11 und C# 15 (Ist-Stand 06.12.2026), xUnit/Smoke, DocFX mit Text-A11Y und Referenzen 80/125 Zeilen je Arbeitstag. Runtime, Version, Verfassung und Agentenguidance bleiben in diesem Planlauf unverändert.
 
-*Use the TinyCalc Level-2 registry row and its mirror: .NET 10/C#, xUnit/smoke, text-accessible DocFX and 80/125-line reference baselines. This planning run changes no runtime, assembly version, constitution or agent guidance.*
+*Use the TinyCalc Level-2 registry row and its mirror: .NET 11 and C# 15 (observed on 6 December 2026), xUnit/smoke, text-accessible DocFX and 80/125-line reference baselines. This planning run changes no runtime, assembly version, constitution or agent guidance.*
 
 ## Verfassungsprüfung / Constitution Check
 
@@ -120,13 +120,13 @@ Besonderer technischer Befund: `scripts/test-tinycalc-contract.ps1` löst das Fu
 ## Phase 1: Design und Ausführungsreihenfolge / Design and Execution Order
 
 1. **Vorprüfung und Testbindung:** Quellen-/Review-Frische, freigegebene Pakete, vier Lockdateien, genehmigte Funktionsbaseline und Impact `A11yImpact` binden. Vor jeder neuen Produktkorrektur additive IDs in Einzelwege/Plattformen expandieren, unabhängig zugeordnete Orakel und kompilierbare rote Regressionen vorbereiten. Native Erwartungen zusätzlich vor der Sitzung festhalten; eine fehlende Sitzung ist kein fachliches Rot. Validatorpfad-Befund test-first beheben, soweit durch späteren Auftrag gedeckt. Bei Drift verbindlicher Intake-Quellen stoppen und gesondertes Update/Review anfordern.
-2. **Native Machbarkeit:** Mac A/Terminal.app/VoiceOver exakt protokollieren. B02 an realem Dialog mit Tab/Shift-Tab und direktem Vergleich der aktuellen Aktion prüfen; Kontrolllauf VoiceOver aus. Spätere minimale lokale Korrekturen separat rot/grün belegen. Wenn der vorhandene Stack die Ansage nicht nachweislich ermöglicht: Fail/Open, Ownerentscheidung statt Bridge-/Frameworkwechsel oder Lesefolge als Ersatz.
+2. **Native Machbarkeit:** Nach CQ-001 den geeigneten Referenz-Mac und die tatsächliche Umgebung je Lauf protokollieren. Bei Hostwechsel den betroffenen Pflichtumfang auf dem Ersatzgerät vollständig wiederholen. Gate C benötigt dort einen einzelnen bestandenen Lauf. Frühere Befunde behalten ihre Host-, Commit- und Binary-Bindung. B02 an realem Dialog mit Tab/Shift-Tab und direktem Vergleich der aktuellen Aktion prüfen; Kontrolllauf VoiceOver aus. Spätere minimale lokale Korrekturen separat rot/grün belegen. Wenn der vorhandene Stack die Ansage nicht nachweislich ermöglicht: Fail/Open, Ownerentscheidung statt Bridge-/Frameworkwechsel oder Lesefolge als Ersatz.
 3. **Direkte Eingabe und Dialoge:** B01 ohne eingeschobenes End reproduzieren, neue Regression vor Korrektur; bestehende Alias-/Einfügen-/Überschreibverträge bleiben erhalten. Weil B01 mit VoiceOver aus berichtet wurde, hängt dieser Tastatur-/Funktionsteil nur von Schritt 1 ab und wird durch ein offenes oder fehlgeschlagenes natives Gate aus Schritt 2 nicht blockiert; der VO-an-Teil folgt nach Schritt 2. Alle Dialogausgänge, Default-Aktion und Rückkehrfokus nach Schritt 2 prüfen.
 4. **Text, Hilfe, Kontrast:** Vollständige Befehle/Shortcuts kontextbezogen erklären, Feedback Erfolg/Abbruch/Fehler, aktive Adresse/Typ/AutoCalc und Auswahl ohne Farbabhängigkeit. Geprüfte Reader-Hinweise getrennt von Grenzen dokumentieren. Alle betroffenen Farben und Fokusindikatoren messen, nicht aus CI-Farbnamen ableiten.
-5. **Nachweisintegrität konsolidieren:** Die bereits vor Produktkorrekturen gebundenen additiven IDs und alle alten aktiven Einzelwege vollständig mit tatsächlichen Resultaten abgleichen; keine IDs oder Orakel erst nachträglich an grüne Ergebnisse anpassen. Echte Assertion-/Prozessresultate und menschliche Nachweise getrennt. Fehlende/stale/inkonsistente/geschwächte Nachweise blockieren Abschluss.
+5. **Nachweisintegrität konsolidieren:** Die bereits vor Produktkorrekturen gebundenen additiven IDs und alle alten aktiven Einzelwege vollständig mit tatsächlichen Resultaten abgleichen; keine IDs oder Orakel erst nachträglich an grüne Ergebnisse anpassen. Echte Assertion-/Prozessresultate und menschliche Nachweise getrennt. T038–T040 prüfen, dass ein einzelner bestandener VoiceOver-Lauf am Kandidaten alle gebundenen Pflichtwege und Pflichtgrößen abdeckt. Fehlende/stale/inkonsistente/geschwächte Nachweise blockieren Abschluss.
 6. **Vollregression und Dokumentation:** Gesamter aktiver Vertrag auf Linux/Windows, macOS-PTY, native VoiceOver-Sitzung und betroffene DocFX-Seiten am gemeinsamen Kandidaten. Security-/Architekturreview und Owner-Abnahme separat. Lieferung/Archivierung/Serienfortschreibung erst nach gesonderter Autorisierung; kein Start Rename.
 
-*The authorised sequence is preflight with individual ID/oracle and red-regression binding, early native feasibility, direct input/dialog correction (the reader-off B01 input path depends only on preflight, not on the native gate), text/help/contrast, consolidation of actual proof, then complete regression/documentation. Bind expectations before testing; absent native execution is not an observed red failure. Never fit IDs/oracles retrospectively to green results. Stop for source drift or an unsupported native requirement. Delivery, lifecycle changes and rename require separate authority.*
+*The authorised sequence is preflight with individual ID/oracle and red-regression binding, early native feasibility on the selected CQ-001 reference Mac with per-run evidence (clear Gate C after one complete, successful run of the affected mandatory scope on the replacement host, while retaining prior run bindings), direct input/dialog correction (the reader-off B01 input path depends only on preflight, not on the native gate), text/help/contrast, consolidation of actual proof with the single-run check in T038–T040, then complete regression/documentation. Bind expectations before testing; absent native execution is not an observed red failure. Never fit IDs/oracles retrospectively to green results. Stop for source drift or an unsupported native requirement. Delivery, lifecycle changes and rename require separate authority.*
 
 ## Traceability und Teststrategie / Traceability and Test Strategy
 
@@ -203,8 +203,8 @@ Deutsch: GA-007-04 wird T005/T047/T048 zugeordnet: nur bei späterer ausdrückli
 befugter menschlicher Risikoannahme scope/rationale, gültiges noch nicht
 abgelaufenes UTC-reviewDue und vollständige assessmentIds-Zuordnung prüfen.
 Keine Risikoannahme oder neue Produktfunktion in diesem Dokumentenlauf.
-T003 bindet das Build-SDK aus global.json getrennt von net10.0 und den aktuell
-freigegebenen Pin/Locks. Die Tabelle nennt bei Dependencies den historischen
+Stand 30.11.2026: T003 trennte das Build-SDK aus global.json von der damals
+beobachteten Ziellaufzeit net10.0 und den freigegebenen Pins/Locks. Die Tabelle nennt bei Dependencies den historischen
 Planungsstand 2.4.17; am 30.11.2026 deklariert das Projekt 2.6.0. Daraus weder
 Freigabe noch AlreadySatisfied ableiten: Drift verlangt die bestehende
 Vollmatrix und frischen nativen Nachweis. Keine Paket-/Runtimeänderung jetzt.
@@ -214,9 +214,23 @@ prüfen; widersprüchliche Bindungen bleiben ein Preflight-Stopp.
 English: Map GA-007-04 to T005/T047/T048: only after separately authorized human
 risk acceptance, verify scope/rationale, valid unexpired UTC reviewDue and full
 assessmentIds coverage. This document run accepts no risk or product scope.
-T003 binds the global.json build SDK separately from net10.0 and approved
-pin/locks. The dependency table retains historical 2.4.17 planning context;
+On 30 November 2026, T003 separated the global.json build SDK from the then
+observed net10.0 target and the approved pins and locks. The dependency table retains historical 2.4.17 planning context;
 the project declares 2.6.0 on recheck. Infer neither approval nor AlreadySatisfied;
 drift requires the existing full matrix and fresh native proof. Change no package
 or runtime now. Check constitutional principles and current executable profile
 together; contradictory bindings remain a preflight stop.
+
+## Repository-Basis am 06.12.2026 / Repository baseline on 6 December 2026
+
+Deutsch: Die TinyCalc-Registry und die Projektdateien weisen das Zielframework
+`net11.0` aus. `Directory.Build.props` setzt C# auf 15. `global.json` definiert
+das Build-SDK `11.0.100`. Das sind getrennte, datierte Angaben für T003. Vor
+der Umsetzung werden sie zusammen mit dem freigegebenen Terminal.Gui-Pin,
+den vier Lockdateien und den bestehenden Plattform- und A11Y-Gates geprüft.
+
+English: The TinyCalc registry and project files declare target framework
+`net11.0`. `Directory.Build.props` sets C# to 15. `global.json` declares build
+SDK `11.0.100`. These are separate, dated observations for T003. Before
+implementation, recheck them with the approved Terminal.Gui pin, four lock
+files and the existing platform and accessibility gates.

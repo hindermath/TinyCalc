@@ -11,9 +11,9 @@
 - [x] PL-001 Vollständige zehn Anforderungen, acht Abnahmen und 17 Familien erhalten.
   Durchführungshinweis: Die Plan-Traceability gegen alle zehn R-IDs, acht AK und 17 Familien der Spec prüfen. Bestanden, wenn jede Pflicht einen geplanten Prüfpfad besitzt und keine Familie, Alias- oder Grenzpflicht durch eine Auswahl ersetzt wird.
   *Verification instructions: Compare plan traceability with all specification requirements, criteria and families; require planned verification for every obligation without narrowing paths.*
-- [x] PL-002 CQ-001/002 unverändert übernommen.
-  Durchführungshinweis: CQ-001/CQ-002 in Spec, Plan, Research, Quickstart und Contracts vergleichen. Bestanden bei identischer Referenzumgebung und unmittelbarer Aktionsansage ohne Leseschritte; technische Machbarkeit bleibt unbewiesen.
-  *Verification instructions: Compare both decisions across all design artefacts. Require identical reference and speech obligations without implying proven feasibility.*
+- [x] PL-002 Revidiertes CQ-001 und bestehendes CQ-002 einheitlich übernommen.
+  Durchführungshinweis: CQ-001/CQ-002 in Spec, Plan, Research, Quickstart und Contracts vergleichen. Bestanden bei gleicher Hostwahlregel, vollständigem Nachweis je Hostwechsel und unmittelbarer Aktionsansage ohne Leseschritte. Technische Machbarkeit wird im nativen Lauf geprüft.
+  *Verification instructions: Compare both decisions across all design artefacts. Require a consistent host choice, a complete affected rerun after host changes and unchanged speech obligations. Verify feasibility in the native run.*
 - [x] PL-003 Reale Architekturpfade benannt.
   Durchführungshinweis: Benannte Klassen/Dateien im Repository öffnen und Rollen prüfen: TuiSession für produktive Interaktion, Program für Start/Smoke, Core unabhängig. Bestanden ohne erfundene APIs, zweite Test-Fachlogik oder unnötiges Zusatzprojekt.
   *Verification instructions: Inspect named implementation files and their actual roles. Require existing interaction/lifecycle/domain separation without invented APIs, duplicate test logic or unnecessary projects.*
@@ -98,7 +98,7 @@ Dokumentennachprüfung am 21.10.2026 durch den unabhängigen Reviewer: GOV007-01
 ## Dokumentennachprüfung 2026-11-30 / Document Recheck 2026-11-30
 
 - [x] GOV007-03 Aktuelle Governance- und Umgebungsbindung ist additiv abgedeckt.
-  Durchführung: global.json/net10.0, aktuellen Assurance-Vertrag und
+  Durchführung am 30.11.2026: damaliges SDK und Zielframework (net10.0), Assurance-Vertrag und
   GA-007-04 mit T003/T005/T047/T048 vergleichen; scope/rationale, gültiges
   nicht abgelaufenes UTC-reviewDue und assessmentIds-Abdeckung kontrollieren.
   Die zehn A11Y-Anforderungen, acht Abnahmen, CQ-001/CQ-002 und 60 offenen
@@ -108,3 +108,17 @@ Dokumentennachprüfung am 21.10.2026 durch den unabhängigen Reviewer: GOV007-01
   GA-007-04 with the four tasks. Check risk fields and full obligation mapping;
   retain all intake criteria, decisions and unchecked tasks. Passed as current
   author-agent document review only, not independent/native acceptance.*
+
+## Repository-Basis am 06.12.2026 / Repository baseline on 6 December 2026
+
+Deutsch: Die TinyCalc-Registry und die Projektdateien weisen das Zielframework
+`net11.0` aus. `Directory.Build.props` setzt C# auf 15. `global.json` definiert
+das Build-SDK `11.0.100`. Das sind getrennte, datierte Angaben für T003. Vor
+der Umsetzung werden sie zusammen mit dem freigegebenen Terminal.Gui-Pin,
+den vier Lockdateien und den bestehenden Plattform- und A11Y-Gates geprüft.
+
+English: The TinyCalc registry and project files declare target framework
+`net11.0`. `Directory.Build.props` sets C# to 15. `global.json` declares build
+SDK `11.0.100`. These are separate, dated observations for T003. Before
+implementation, recheck them with the approved Terminal.Gui pin, four lock
+files and the existing platform and accessibility gates.

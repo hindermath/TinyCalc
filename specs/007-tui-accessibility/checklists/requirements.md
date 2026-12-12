@@ -28,8 +28,8 @@
   Durchführungshinweis: In spec.md nach NEEDS CLARIFICATION, TODO, TBD und offenen fachlichen Alternativen suchen; CQ-001/CQ-002 mit den zwei protokollierten Antworten abgleichen. Bestanden ohne unbeantwortete Produktentscheidung; unbekannte historische Beobachtungen nicht als beantwortet oder reproduziert markieren.
   *Verification instructions: Search for clarification markers and unresolved product alternatives; compare both CQ records with the accepted answers. Unknown historical observations must remain unknown, not resolved or reproduced.*
 - [x] CHK-006 Alle Abnahmedetails eindeutig.
-  Durchführungshinweis: CQ-001/CQ-002 gegen US-002, R-A11Y-CALC-06 und den Plattformvertrag lesen. Bestanden nur bei Mac A/Terminal.app/VoiceOver mit Konfiguration je Lauf und unmittelbarer eindeutiger Aktionsansage ohne Zusatzlesen; daraus keinen Produkt-Pass ableiten.
-  *Verification instructions: Compare the accepted choices with US-002, requirement 06 and the platform contract. Require the per-run reference and immediate action naming without extra reading; this establishes document consistency, not product success.*
+  Durchführungshinweis: CQ-001/CQ-002 gegen US-002, R-A11Y-CALC-06 und den Plattformvertrag lesen. Bestanden bei einem geeigneten Referenz-Mac A, B oder C mit Terminal.app und VoiceOver, getrenntem Nachweis je Lauf, vollständiger Wiederholung des betroffenen Pflichtumfangs bei Hostwechsel und unmittelbarer eindeutiger Aktionsansage ohne Zusatzlesen; daraus keinen Produkt-Pass ableiten.
+  *Verification instructions: Compare the accepted choices with US-002, requirement 06 and the platform contract. Require one eligible reference Mac per run, a complete affected rerun after any host change, separate records and immediate action naming without extra reading; this establishes document consistency, not product success.*
 - [x] CHK-007 Ergebnisse messbar.
   Durchführungshinweis: Jede der acht AK-Zeilen auf Nenner, Ergebnis und Nachweisart prüfen. Vollständige Wege, Null-Upgrade/Null-Teilwirkung, Kontrastschwellen und gemeinsame Commitbindung müssen prüfbar sein; fehlende Mess- oder Ergebnisregeln mit AK-ID als Befund notieren.
   *Verification instructions: Review all eight criteria for denominator, outcome and evidence type. Require complete paths, zero unintended effects/upgrades, contrast thresholds and common commit bindings; identify missing rules by criterion ID.*
@@ -132,7 +132,7 @@ Dokumentennachprüfung am 21.10.2026 durch den unabhängigen Reviewer: GOV007-01
 ## Dokumentennachprüfung 2026-11-30 / Document Recheck 2026-11-30
 
 - [x] GOV007-03 Aktuelle Governance- und Umgebungsbindung ist additiv abgedeckt.
-  Durchführung: global.json/net10.0, aktuellen Assurance-Vertrag und
+  Durchführung am 30.11.2026: damaliges SDK und Zielframework (net10.0), Assurance-Vertrag und
   GA-007-04 mit T003/T005/T047/T048 vergleichen; scope/rationale, gültiges
   nicht abgelaufenes UTC-reviewDue und assessmentIds-Abdeckung kontrollieren.
   Die zehn A11Y-Anforderungen, acht Abnahmen, CQ-001/CQ-002 und 60 offenen
@@ -142,3 +142,17 @@ Dokumentennachprüfung am 21.10.2026 durch den unabhängigen Reviewer: GOV007-01
   GA-007-04 with the four tasks. Check risk fields and full obligation mapping;
   retain all intake criteria, decisions and unchecked tasks. Passed as current
   author-agent document review only, not independent/native acceptance.*
+
+## Repository-Basis am 06.12.2026 / Repository baseline on 6 December 2026
+
+Deutsch: Die TinyCalc-Registry und die Projektdateien weisen das Zielframework
+`net11.0` aus. `Directory.Build.props` setzt C# auf 15. `global.json` definiert
+das Build-SDK `11.0.100`. Das sind getrennte, datierte Angaben für T003. Vor
+der Umsetzung werden sie zusammen mit dem freigegebenen Terminal.Gui-Pin,
+den vier Lockdateien und den bestehenden Plattform- und A11Y-Gates geprüft.
+
+English: The TinyCalc registry and project files declare target framework
+`net11.0`. `Directory.Build.props` sets C# to 15. `global.json` declares build
+SDK `11.0.100`. These are separate, dated observations for T003. Before
+implementation, recheck them with the approved Terminal.Gui pin, four lock
+files and the existing platform and accessibility gates.

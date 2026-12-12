@@ -423,7 +423,10 @@ either stage is incomplete. No local fallback is allowed.*
 
 ## Qualität und Governance / Quality And Governance
 
-- C#/.NET 10 bleibt die speichersichere Hauptlaufzeit. Eingaben an den Grenzen
+- Maßgeblich für C# und .NET ist die bei der Ausführung freigegebene
+  Repository-Basis gemäß TinyCalc-Register in `constitution.md`. Stand
+  06.12.2026: `net11.0` und C# 15, mit Build-SDK `11.0.100` aus `global.json`.
+  Diese Angaben sind eine Momentaufnahme gemäß IAD003. Eingaben an den Grenzen
   JSON, Formel, PL/0-Quelle, P-Code und VM-I/O werden validiert.
 - NIST SSDF und CWE Top 25 gelten immer. STRIDE und relevante CAPEC-Muster
   müssen die Ausführung nicht vertrauenswürdiger Arbeitsblattprogramme prüfen.
@@ -606,8 +609,11 @@ full TUI/PTY/A11Y; unpinned fails closed. Record versions/sources/lockfile hash,
 never upgrade automatically. Review/spec/plan can precede implementation, but
 missing gate stages stop implementation/autonomous before changes; no fallback.
 
-Validate JSON/formula/source/P-Code/VM I/O. Keep memory-safe C#/.NET 10, NIST SSDF/
-CWE Top 25, STRIDE/relevant CAPEC for untrusted worksheet programs. Defense in
+Validate JSON/formula/source/P-Code/VM I/O. Use the repository-approved
+C# and .NET baseline at execution time, as defined by the TinyCalc registry in
+`constitution.md`. On 6 December 2026 this is `net11.0` and C# 15, with build SDK
+`11.0.100` from `global.json`. These versions are a snapshot under IAD003.
+Apply NIST SSDF/CWE Top 25 and STRIDE/relevant CAPEC for untrusted worksheet programs. Defense in
 depth combines strict profile with independent instruction/stack/I/O/cancel
 limits; errors fail closed. ASVS is N/A without web/HTTP/API/auth, Zero Trust
 N/A for local TUI, AI-SBOM N/A for development-tool-only AI. SBOM/SLSA apply to
