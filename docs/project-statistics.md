@@ -1190,9 +1190,9 @@ Profil 2 verwendet Git-getrackte Textdateien und sichtbare Git-Aktivitaet. Die W
 |---|---:|
 | Textbasis / Text base | 465413 lines |
 | Textdateien / Text files | 2369 |
-| Beobachtbarer Zeitraum / Observable period | 2025-12-14..2026-12-07 |
+| Beobachtbarer Zeitraum / Observable period | 2025-12-14..2026-12-12 |
 | Aktivtage / Active days | 116 |
-| Relevante Commits / Relevant commits | 389 |
+| Relevante Commits / Relevant commits | 390 |
 | Zeilen je Aktivtag / Lines per active day | 4012.2 |
 | Peak-Tag im Fenster / Peak day in window | 2026-10-24 / 58461 |
 | Peak-Woche im Fenster / Peak week in window | 2026-10-18 / 106574 |
@@ -1234,11 +1234,11 @@ Sa/Sa  0 0 0 0 0 0 0 4 0 0 4 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0
 Wochen / Weeks 27..52 | 2026-06-14..2026-12-12
 So/Su  4 0 0 0 1 4 4 1 4 4 0 4 4 4 4 0 4 4 4 2 0 4 0 0 0 4
 Mo/Mo  0 0 3 1 4 4 0 0 0 2 0 0 0 0 0 3 3 3 0 0 0 2 0 2 4 2
-Di/Tu  0 0 2 0 3 4 4 0 0 0 0 4 3 4 0 0 4 0 4 0 4 0 0 0 0 -
-Mi/We  4 0 2 0 0 2 4 0 0 0 0 0 0 0 0 0 3 0 4 0 4 0 0 0 0 -
-Do/Th  1 0 0 0 1 4 0 0 4 0 0 3 0 0 0 0 3 0 0 2 4 4 0 0 0 -
-Fr/Fr  3 2 3 4 4 4 1 0 0 0 0 4 3 2 0 0 0 0 0 3 0 4 4 0 0 -
-Sa/Sa  4 0 4 4 0 4 2 0 2 0 3 4 4 0 2 4 4 0 4 0 0 1 0 0 4 -
+Di/Tu  0 0 2 0 3 4 4 0 0 0 0 4 3 4 0 0 4 0 4 0 4 0 0 0 0 0
+Mi/We  4 0 2 0 0 2 4 0 0 0 0 0 0 0 0 0 3 0 4 0 4 0 0 0 0 0
+Do/Th  1 0 0 0 1 4 0 0 4 0 0 3 0 0 0 0 3 0 0 2 4 4 0 0 0 0
+Fr/Fr  3 2 3 4 4 4 1 0 0 0 0 4 3 2 0 0 0 0 0 3 0 4 4 0 0 0
+Sa/Sa  4 0 4 4 0 4 2 0 2 0 3 4 4 0 2 4 4 0 4 0 0 1 0 0 4 0
 ```
 
 DE: 0 = keine Aenderung; 1 = 1..79; 2 = 80..399; 3 = 400..1599; 4 = 1600+ geaenderte Textzeilen; - = noch nicht abgelaufen.
@@ -1379,9 +1379,9 @@ Die gemeinsame Skala vergleicht Referenzen und sichtbare Lieferdichte. Sie schre
 
 ### Textalternative / Text Alternative
 
-DE: Das Fenster beginnt am 2025-12-14 und endet am 2026-12-07. Es enthaelt 116 aktive und 243 inaktive vergangene Tage. Peak-Tag: 2026-10-24 / 58461. Peak-Woche: 2026-10-18 / 106574. Laengste Serie: 8 Tage (2026-07-19..2026-07-26).
+DE: Das Fenster beginnt am 2025-12-14 und endet am 2026-12-12. Es enthaelt 116 aktive und 248 inaktive vergangene Tage. Peak-Tag: 2026-10-24 / 58461. Peak-Woche: 2026-10-18 / 106574. Laengste Serie: 8 Tage (2026-07-19..2026-07-26).
 
-*EN: The window starts on 2025-12-14 and ends on 2026-12-07. It contains 116 active and 243 inactive elapsed days. Peak day: 2026-10-24 / 58461. Peak week: 2026-10-18 / 106574. Longest streak: 8 days (2026-07-19..2026-07-26).*
+*EN: The window starts on 2025-12-14 and ends on 2026-12-12. It contains 116 active and 248 inactive elapsed days. Peak day: 2026-10-24 / 58461. Peak week: 2026-10-18 / 106574. Longest streak: 8 days (2026-07-19..2026-07-26).*
 
 | Monat / Month | Geaenderte Textzeilen / Changed text lines |
 |---|---:|
@@ -1396,6 +1396,6 @@ DE: Das Fenster beginnt am 2025-12-14 und endet am 2026-12-07. Es enthaelt 116 a
 | 2026-09 | 70997 |
 | 2026-10 | 167479 |
 | 2026-11 | 104868 |
-| 2026-12 | 20278 |
+| 2026-12 | 20298 |
 
 <!-- project-statistics-v2:end -->
