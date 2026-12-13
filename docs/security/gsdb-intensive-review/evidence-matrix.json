@@ -1084,7 +1084,7 @@
       "path": "scripts/scan-agent-secrets.ps1",
       "version": "Current",
       "reviewedAt": "2026-09-06",
-      "normalizedSha256": "fb0a30ec752aa05d4bea449b6e940955433c6a4527d2cef24811f37afb93d646",
+      "normalizedSha256": "f58f8450be9a9087f0e65018a19c588e887a195daf1e291e1b73a10bbb2ce4c9",
       "scope": {
         "de": "Zeilenspezifischer aktueller Nachweis aus scripts/scan-agent-secrets.ps1; der Hash beweist Inhalt, nicht automatisch Erfuellung.",
         "en": "Current row-specific evidence from scripts/scan-agent-secrets.ps1; the hash proves content, not automatic fulfilment."
