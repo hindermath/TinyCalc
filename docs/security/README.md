@@ -48,7 +48,7 @@ Screenreadern und auf Braillezeilen verständlich.
 | [S-ADR-Index](adr/README.md) | aktuell | Index der Security Architecture Decision Records |
 | [GSDB-Selbsteinschätzung](gsdb-self-assessment.md) | bestehender Preflight | sichere Entwicklungsrichtlinie und Preset-Voraussetzungen |
 | [Feature-Architektur](../architecture/terminalgui-migration.md) | abgeschlossen | Kontext-, Baustein-, Laufzeit-, Deployment-, Qualitäts- und Risikosichten |
-| [Feature-Evidenz](../../specs/003-terminalgui-migration/evidence/) | lokal fortgeschrieben | Befehle, Hashes, Tests, PTY, Coverage, Pakete und Checkpoints |
+| [Feature-Evidenz](../../specs/003-terminalgui-migration/evidence/evidence-index.md) | lokal fortgeschrieben | Befehle, Hashes, Tests, PTY, Coverage, Pakete und Checkpoints |
 
 ### GSDB-Intensivprüfung Feature 005
 

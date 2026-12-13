@@ -694,7 +694,7 @@
       "path": "docs/secure-development/README.md",
       "version": "Managed",
       "reviewedAt": "2026-10-20",
-      "normalizedSha256": "ea99db9660f224f1cbd20ee8413d608dd8b27faa3462a2623bd3dde064a687bb",
+      "normalizedSha256": "ef30beff06360af1a8f8ea04beb445114de43771a2adf366b6eec46534dfb325",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -1189,7 +1189,7 @@
       "path": "docs/security/README.md",
       "version": "Current",
       "reviewedAt": "2026-10-03",
-      "normalizedSha256": "8bba53e79452efaf63e9a882e6351f86457e4418056b24ff99f559a648afb433",
+      "normalizedSha256": "1fea88d12ea98b2c3ddef3e9a14998733c2ce11356d7564c5a958d65406a22b4",
       "scope": {
         "de": "Zeilenspezifischer aktueller Nachweis aus docs/security/README.md; der Hash beweist Inhalt, nicht automatisch Erfuellung.",
         "en": "Current row-specific evidence from docs/security/README.md; the hash proves content, not automatic fulfilment."
