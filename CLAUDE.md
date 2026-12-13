@@ -280,3 +280,16 @@ authority. See the integration record relative to the repository root.
 No Home Runtime sync or global default change; operational assignment follows
 reviewed delivery.
 <!-- project-statistics-pilot:end -->
+
+## Agentenvorlagen / Agent templates
+
+Versioniere unter `.codex/` ausschließlich die neun freigegebenen Spec-Kit-Prompts.
+Belasse persönliche Einstellungen und Sitzungen im Benutzerprofil außerhalb des Projekts.
+`scripts/config/agent-template-paths.txt` nennt die exakten Projektpfade.
+Prüfe jede neue Vorlage vor Aufnahme. Die Liste befreit keine Datei von der Inhaltsprüfung.
+Prüfe den Git-Index mit `pwsh -NoProfile -File scripts/tests/test-agent-templates.ps1`.
+
+Track only the nine approved Spec Kit prompts under `.codex/`.
+Keep personal settings and sessions in your user profile outside the project.
+Review new templates before adding their exact paths to `scripts/config/agent-template-paths.txt`.
+Every listed file still undergoes content checks. Use the command above to check the Git index.

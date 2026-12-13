@@ -11,10 +11,6 @@ TestResults/
 
 # Local AI agent state and secrets
 .claude/settings.local.json
-.codex/*
-!.codex/prompts/
-!.codex/prompts/**
-.codex/tmp/
 # Created by https://www.toptal.com/developers/gitignore/api/dotnetcore,csharp,visualstudiocode,visualstudio,jetbrains,jetbrains+iml,jetbrains+all
 # Edit at https://www.toptal.com/developers/gitignore?templates=dotnetcore,csharp,visualstudiocode,visualstudio,jetbrains,jetbrains+iml,jetbrains+all
 
@@ -848,19 +844,8 @@ modules.xml
 # Additional files built by Visual Studio
 
 # End of https://www.toptal.com/developers/gitignore/api/dotnetcore,csharp,visualstudiocode,visualstudio,jetbrains,jetbrains+iml,jetbrains+all
-!/.codex/sessions/2026/03/06/rollout-2026-03-06T15-07-24-019cc379-79d6-7c21-885e-132b8a0c295f.jsonl
-!/.codex/sessions/2026/03/06/rollout-2026-03-06T16-28-16-019cc3c3-849e-75f0-827a-7146c6cab7e8.jsonl
-!/.codex/sessions/2026/03/06/rollout-2026-03-06T14-48-48-019cc368-74f6-74a0-8862-4d05874f55bf.jsonl
 
 # Agent auth/state files
-.codex/auth.json
-.codex/history.jsonl
-.codex/log/
-.codex/sessions/
-.codex/shell_snapshots/
-.codex/state_*.sqlite
-.codex/state_*.sqlite-shm
-.codex/state_*.sqlite-wal
 .claude/settings.local.json
 .junie/memory/
 .junie/.onboarding_migrated
@@ -880,3 +865,18 @@ modules.xml
 
 # Operational state for the active local autonomous run
 specs/005-gsdb-intensive-review/autonomous-run-state.json
+
+# Nur freigegebene Vorlagen / Approved templates only
+.codex/*
+!/.codex/
+!/.codex/prompts/
+/.codex/prompts/*
+!/.codex/prompts/speckit.analyze.md
+!/.codex/prompts/speckit.checklist.md
+!/.codex/prompts/speckit.clarify.md
+!/.codex/prompts/speckit.constitution.md
+!/.codex/prompts/speckit.implement.md
+!/.codex/prompts/speckit.plan.md
+!/.codex/prompts/speckit.specify.md
+!/.codex/prompts/speckit.tasks.md
+!/.codex/prompts/speckit.taskstoissues.md

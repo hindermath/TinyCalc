@@ -814,7 +814,7 @@
       "path": ".github/workflows/agent-secret-scan.yml",
       "version": "Unversioned",
       "reviewedAt": "2026-11-13",
-      "normalizedSha256": "904024325eb97f990b5df50110e3a71063d66c47e49421348f161df0ce867690",
+      "normalizedSha256": "e6695239441b370bd6d38cc8c596d3d07b3936e601cf32b68d1a7d54b36706a7",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -1084,7 +1084,7 @@
       "path": "scripts/scan-agent-secrets.ps1",
       "version": "Current",
       "reviewedAt": "2026-09-06",
-      "normalizedSha256": "0e8b8035b2b94b41cef29989fc373561650ece571f5ba42a16e07ef984aac0c9",
+      "normalizedSha256": "f58f8450be9a9087f0e65018a19c588e887a195daf1e291e1b73a10bbb2ce4c9",
       "scope": {
         "de": "Zeilenspezifischer aktueller Nachweis aus scripts/scan-agent-secrets.ps1; der Hash beweist Inhalt, nicht automatisch Erfuellung.",
         "en": "Current row-specific evidence from scripts/scan-agent-secrets.ps1; the hash proves content, not automatic fulfilment."
@@ -1264,7 +1264,7 @@
       "path": "AGENTS.md",
       "version": "Current",
       "reviewedAt": "2026-11-13",
-      "normalizedSha256": "478928576218704efef52eae28f1398fb0371e6f46b18315dfe106a9f90a928b",
+      "normalizedSha256": "6fa34321f1b9579101c10e8ab5cb95b6926aa5ee3b4adab30e639ac4e746d317",
       "scope": {
         "de": "Zeilenspezifischer aktueller Nachweis aus AGENTS.md; der Hash beweist Inhalt, nicht automatisch Erfuellung.",
         "en": "Current row-specific evidence from AGENTS.md; the hash proves content, not automatic fulfilment."
