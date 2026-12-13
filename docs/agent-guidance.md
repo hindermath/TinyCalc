@@ -202,7 +202,7 @@ Einstiege / Entry files: `AGENTS.md`
 
 Einstiege / Entry files: `CLAUDE.md`
 
-MicroCalc is a modern C#/.NET 10 port of the historical Borland MicroCalc Pascal spreadsheet example (`CALC.PAS`, `CALC.INC`, `CALC.HLP`). It uses Terminal.Gui for its TUI and demonstrates agentic AI-driven legacy porting. The original Pascal files at the repo root serve as behavioral reference for formula semantics, help content, and UI parity.
+MicroCalc is a modern C#/.NET 11 port of the historical Borland MicroCalc Pascal spreadsheet example (`CALC.PAS`, `CALC.INC`, `CALC.HLP`). It uses Terminal.Gui for its TUI and demonstrates agentic AI-driven legacy porting. The original Pascal files at the repo root serve as behavioral reference for formula semantics, help content, and UI parity.
 
 ## Solution Structure
 
@@ -408,9 +408,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Einstiege / Entry files: `GEMINI.md`
 
-MicroCalc .NET 10 is a modern C# port of the classic Borland Turbo Pascal MicroCalc spreadsheet application. It serves as a showcase for "agentic" porting, demonstrating how legacy code can be systematically transformed into a modern architecture.
+MicroCalc .NET 11 is a modern C# port of the classic Borland Turbo Pascal MicroCalc spreadsheet application. It serves as a showcase for "agentic" porting, demonstrating how legacy code can be systematically transformed into a modern architecture.
 
-- **Primary Language:** C# (.NET 10)
+- **Primary Language:** C# (.NET 11)
 - **UI Framework:** [Terminal.Gui](https://github.com/gui-cs/Terminal.Gui)
 - **Architecture:** Clean separation between Domain Logic (Core) and Presentation (TUI).
 - **Legacy Context:** Based on the original `CALC.PAS`, `CALC.INC`, and `CALC.HLP` files.
@@ -546,7 +546,7 @@ Einstiege / Entry files: `GEMINI.md`
 - **Sichtbarkeit:** Öffentliches **Template-Repo** — über „Use this template" nutzbar; kein Fork, keine History-Übertragung
 - **Lizenz:** MIT
 - **Branch-Schutz:** PR-Pflicht auf `main`; Admin (Eigentümer) kann direkt pushen (`enforce_admins: false`)
-- **CI-Runner:** Ubuntu 22.04 · macOS 15 · Windows 2022
+- **CI-Runner:** macOS (Abnahme), Ubuntu und Windows (optionale Kompatibilität)
 - **Compliance-Score:** 100 % (25/25 Checks)
 
 ## Bekannte Fallstricke / Known Pitfalls
@@ -808,3 +808,13 @@ Einstiege / Entry files: `.github/copilot-instructions.md`, `.github/agents/copi
 - Nichtanwendbarkeit immer als `N/A` mit kurzer Begründung dokumentieren; keine stillschweigende Auslassung.
 
 *Architecture-relevant changes MUST check iSAQB/arc42 evidence: architecture goals, context view, building-block view, runtime view, deployment view, quality scenarios, ADRs, architecture risks, and technical debt. Default path: `docs/architecture/`; ADRs live in `docs/architecture/adr/`. Use the installed architecture templates where applicable. Record non-applicability as `N/A` with justification rather than omitting it silently.*
+
+## Projektregeln für die Roadmap / Project roadmap rules
+
+**Mac-first · 2026-12-13** — Verbindlich ist macOS auf Apple Silicon mit .NET 11 und C# 15. Rider ist primär, VS Code optional. Windows, WSL2/Ubuntu und Linux sind optionale Kompatibilitätsprüfungen. Fehlende oder fehlgeschlagene Läufe dokumentieren. Sicherheits-, Integritäts- und Lieferkettenprüfungen bleiben unabhängig vom Runner Pflicht.
+
+*Require macOS on Apple Silicon with .NET 11 and C# 15. Prefer Rider. VS Code is optional. Windows, WSL2/Ubuntu and Linux compatibility checks are optional. Report missing or failed runs. Security, integrity and supply-chain checks remain mandatory on any runner.*
+
+Sprachadapter verwenden ausschließlich veröffentlichte, geprüfte NuGet-Versionen. TC2, TC4 und TC5 brauchen zusätzlich M1, M2 und M3. Bewahre vorhandene Vertrags-IDs und isolierte Aufrufzustände. Die Serie in requirements/intakes/series/ ist maßgeblich. requirements/roadmap.md erklärt die Übergaben. Die lokalen 14 Presets stehen in .specify/presets/.registry. Historische Installationsstände sind keine Upgrade-Anweisung.
+
+*Adapters use verified published NuGet pins only. TC2, TC4 and TC5 also require M1, M2 and M3. Preserve existing contract IDs and isolate calls. The series manifest governs order. See requirements/roadmap.md for handoffs. The local 14-preset inventory is in .specify/presets/.registry. Historical snapshots do not request upgrades.*

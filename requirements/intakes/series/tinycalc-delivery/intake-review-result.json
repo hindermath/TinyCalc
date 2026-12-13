@@ -1,109 +1,200 @@
 {
   "schemaVersion": "1.1",
+  "reviewId": "e5ae4025-5035-4ec5-8356-8973342e4534",
   "mode": "Series",
-  "reviewId": "3a928801-a858-4a37-a084-f0e8d1037d3a",
-  "reviewedAt": "2026-12-06T21:37:27Z",
+  "status": "Ready",
   "policy": "tinycalc-delivery-v1",
+  "reviewedAt": "2026-12-12T23:50:54Z",
   "repository": {
     "root": ".",
-    "head": "c5e2274647248d8f337109fab4a1cdf2304531a6"
+    "head": "f1516c9ac2965f91e9cb59d917777a6a242c92b9"
   },
   "requestEvidence": {
     "path": "requirements/intakes/series/tinycalc-delivery/intake-review-request.json",
-    "normalizedSha256": "5ada96207f6b9dc38f2d50e90ec2990d20fb5d96bcc19fb596958c6b0e345f47"
+    "normalizedSha256": "45601015039393ac6250169000ef416362742b77909e435a70cb418e8f01754e"
   },
   "targets": [
     {
       "path": "requirements/intakes/archive/Lastenheft_Constitution_Change.002-constitution-change.md",
       "role": "Primary",
       "normalizedSha256": "04c4e1ba93d626463829a07f33b5591a6417b6aeaf89e805b637ab1bf5c26a0a",
-      "gitBlob": "e5baf4a877153692acdc9aed7035afe3999a4acc"
+      "gitBlob": "N/A"
     },
     {
       "path": "requirements/intakes/archive/Lastenheft_TerminalGui_Migration.003-terminalgui-migration.md",
       "role": "OrderedMember",
       "normalizedSha256": "01db3bd8f2dc375fe1400a91580ce1a906dfc446c12fb8ad011419fe50fee94d",
-      "gitBlob": "d960bf119005a5d3d09860da90be7d5bbfa22d5a"
+      "gitBlob": "N/A"
     },
     {
       "path": "requirements/intakes/archive/Lastenheft_TUI-Funktionsabnahme-und-Regressionsvertrag.md",
       "role": "OrderedMember",
       "normalizedSha256": "c07016800b9e02e56f123ed6af187d0b5fedd22c1689a1b8909fcc6e8f70c6ac",
-      "gitBlob": "4ad418e77fe5bdd39fd05c087ee24aeb73e164ef"
+      "gitBlob": "N/A"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_A11Y_TUI.md",
       "role": "OrderedMember",
-      "normalizedSha256": "7fec8e9dea123fdeb0753119d06c18a8389a24645a541d3b60413166bbcbd6e2",
-      "gitBlob": "f8f2b83c12c20f67fedc9a22a22675b7d86349c1"
+      "normalizedSha256": "71460e8a30d2b32f6aeb4390485fdac18e461dee6a7e44ecaad76ab20073e496",
+      "gitBlob": "N/A"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_Rename_MicroCalc_TinyCalc.md",
       "role": "OrderedMember",
-      "normalizedSha256": "ed761c150526f18c0b1d98d8febac1def260b1890aca6d0a341279dec19985b9",
-      "gitBlob": "bb7999fed59d81aa9b449729321fb03b94868724"
+      "normalizedSha256": "310f2a83c7295433ef2f5ec3b5888090e8ea52b710a272d20bd4e60940d1ce46",
+      "gitBlob": "N/A"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_Didactic-Inline-Code-Comment-Hardening.md",
       "role": "OrderedMember",
-      "normalizedSha256": "460abc8142179cc40e1d0cfe07928260456088205b3200e7ca6c6e10818e46da",
-      "gitBlob": "206acb40849eceac8d79e10f71464a5e533880c4"
+      "normalizedSha256": "f069ea73e5b504be1a1f119b21413eb6740dd667dc0d6e4f5bb64511c3015dcc",
+      "gitBlob": "N/A"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_Secure-Development-Hardening.md",
       "role": "OrderedMember",
-      "normalizedSha256": "8b52ca4953d74cc5e647b82ecbeea2adfcfbff3ebbc00f58196c8ee36143d402",
-      "gitBlob": "247b031b26538df4b626b9ecacc98fe9be5fb178"
+      "normalizedSha256": "f434ee42409bc566ae4cf1f7ee91c7fe8ee50b8c7fd13f114998155655005ef3",
+      "gitBlob": "N/A"
     },
     {
-      "path": "requirements/intakes/active/Lastenheft_PL0-Zellfunktionen_V1.md",
+      "path": "requirements/intakes/active/Lastenheft_Custom_Cell_Function_Architecture.md",
       "role": "OrderedMember",
-      "normalizedSha256": "3601d10a52b5890d2ea8683746813b530113b239c8adf975f4c3b398202870f8",
-      "gitBlob": "9fe0684d5c5f9a83368c6b1878140f903f29cd9e"
+      "normalizedSha256": "54ca8c98c79a0795b1f95de38c09a6b070632751510078c9d93459bdc8642034",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_PL0_NuGet_Integration.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "23b13b1fa99a572108f79b76752850ca93e163999e3c8815bfbce0a394dc1d16",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_PL0_Function_Catalog.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "b99cf8b1f60fe39f5168bf60393573ddf7fda1786146648480eca696c57a4273",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_PL0_Compiler_VM_Host.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "2bbec3e71616c0e7b7de4af93ff3be8f2a591018d0355e268fd575d1cc35e4f9",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_PL0_Formula_Integration.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "6eb26cde4b3ed3d3a20f320344cb027f6780e024b093e8e7c6c4af47a6b4a9ad",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_PL0_Persistence.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "80bd736c03093515030e8cc48d2249d159555da36c1f46b22cabcf10c3f0b3e0",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_Custom_Function_Manager.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "5122ebd5d39c3e2aa7abf930c60920cb402bb0bf3dc7b5159d3496855e49e262",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_PL0_Debugger.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "258d47c4fcf7b93afe6ae4881be4c35566e102f4aac22c6db025bebbaddbbb7c",
+      "gitBlob": "N/A"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_Legacy-Kompatibilitaet_V1.md",
       "role": "OrderedMember",
-      "normalizedSha256": "f24a7ff1c6d1bcde8bca45a57133de5b9f6386c4586a079d1ba743f99479863c",
-      "gitBlob": "f7f47ff2950c14423815e87f658208673718c232"
+      "normalizedSha256": "7530a350cb0bf130f68f1264e8f3fff086e6e8e2c6c45208d20a0a3802bf16ef",
+      "gitBlob": "N/A"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_Formelkopie-und-Tabellenoperationen_V1.md",
       "role": "OrderedMember",
-      "normalizedSha256": "7890c8e1358e002044b352adc94fcbe2a104f38e5fc1504f6919830de03d2fb4",
-      "gitBlob": "0935e0d42877e19cc9b446ca71d34a512d666aff"
+      "normalizedSha256": "0fc937437cd4049c9fb2da37bc8a1f3d0a89d2d20c7fbdf2e9ef8e37edd7c20c",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_NuGet_Integration.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "74664076be39d7283e3b079e590534fbe355a4e5d94ccd34b2a2dfff2f56c096",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Calculator_TUI.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "2f52a1a69696db753c1fe7d8dca81c129d6e378ab09c53bfc4ee00ce74009b29",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Cell_Exchange.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "42566166919795fda89e977064debc98dec503a0e78b22c57ecb6d6de0546bcf",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Program_Execution.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "d78ff9e9cfc0548b25c29eacd76bfd0e809b2353bb57be0b7b15ca1ed68e43c8",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Program_Editor.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "93a5410f3ae51af94cf5c607de3eeb1738f1df1e85dd02ee8b92f56b25955247",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Debugger.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "465fc32aa51063e50ee54ee5afe7068dc467ac510d03816eaaf4c81be1b5b2e4",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Formula_Integration.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "16eabfe3bc9078ec522f24f3b197cdfd469d6aebb33df4eeb41292eaa11131d0",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Cell_Functions.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "c06301689648238a843d016b176ee1cfbbe2048257eda547cbdbe21b45cd3605",
+      "gitBlob": "N/A"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md",
       "role": "OrderedMember",
-      "normalizedSha256": "58f5f7ce72fd6aab5d125ab5e2163de0398e40e26e2f65c34dd17b94ad867f68",
-      "gitBlob": "17aa688dca8972912c8428fce60e88801709f270"
+      "normalizedSha256": "61d5bdb72c038bb0cf30e45cb20699b3617da7eaee2b9f2578da7e73ede34172",
+      "gitBlob": "N/A"
     },
     {
       "path": "requirements/intakes/archive/Lastenheft_RL-SE-Checklist-Selbstpruefung.004-rl-se-self-assessment.md",
       "role": "OrderedMember",
       "normalizedSha256": "96a5ef9c414d55c69ad117509d41f056f10d005824890bd5a2867eaf8ab948da",
-      "gitBlob": "0cd87941bb49e73b11aa15ec7b529bc36788b245"
+      "gitBlob": "N/A"
     },
     {
       "path": "requirements/intakes/archive/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.005-gsdb-intensive-review.md",
       "role": "OrderedMember",
       "normalizedSha256": "f4dcb3fac6cb755faed296847ffd40170f0d008fa3640e5e5fa5bc38e4af5375",
-      "gitBlob": "1df4cd2af93098ab1bb0e95de9e10d2811273210"
+      "gitBlob": "N/A"
     }
   ],
-  "status": "Ready",
   "findings": [],
+  "questions": [],
+  "acceptedRisks": [],
+  "operatorExceptions": [],
   "summary": {
     "critical": 0,
     "high": 0,
     "medium": 0,
     "low": 0
   },
-  "questions": [],
-  "acceptedRisks": [],
-  "operatorExceptions": [],
-  "supersedes": "349b8f02-de11-4b47-8307-d8c55943249b",
+  "supersedes": "3a928801-a858-4a37-a084-f0e8d1037d3a",
+  "supersessionEvidence": "requirements/intakes/series-archive/tinycalc-delivery/20261213-roadmap/intake-review-result.json",
   "coverage": {
     "individual": [
       "requirements/intakes/archive/Lastenheft_Constitution_Change.002-constitution-change.md",
@@ -113,29 +204,32 @@
       "requirements/intakes/active/Lastenheft_Rename_MicroCalc_TinyCalc.md",
       "requirements/intakes/active/Lastenheft_Didactic-Inline-Code-Comment-Hardening.md",
       "requirements/intakes/active/Lastenheft_Secure-Development-Hardening.md",
-      "requirements/intakes/active/Lastenheft_PL0-Zellfunktionen_V1.md",
+      "requirements/intakes/active/Lastenheft_Custom_Cell_Function_Architecture.md",
+      "requirements/intakes/active/Lastenheft_PL0_NuGet_Integration.md",
+      "requirements/intakes/active/Lastenheft_PL0_Function_Catalog.md",
+      "requirements/intakes/active/Lastenheft_PL0_Compiler_VM_Host.md",
+      "requirements/intakes/active/Lastenheft_PL0_Formula_Integration.md",
+      "requirements/intakes/active/Lastenheft_PL0_Persistence.md",
+      "requirements/intakes/active/Lastenheft_Custom_Function_Manager.md",
+      "requirements/intakes/active/Lastenheft_PL0_Debugger.md",
       "requirements/intakes/active/Lastenheft_Legacy-Kompatibilitaet_V1.md",
       "requirements/intakes/active/Lastenheft_Formelkopie-und-Tabellenoperationen_V1.md",
+      "requirements/intakes/active/Lastenheft_RPN_NuGet_Integration.md",
+      "requirements/intakes/active/Lastenheft_RPN_Calculator_TUI.md",
+      "requirements/intakes/active/Lastenheft_RPN_Cell_Exchange.md",
+      "requirements/intakes/active/Lastenheft_RPN_Program_Execution.md",
+      "requirements/intakes/active/Lastenheft_RPN_Program_Editor.md",
+      "requirements/intakes/active/Lastenheft_RPN_Debugger.md",
+      "requirements/intakes/active/Lastenheft_RPN_Formula_Integration.md",
+      "requirements/intakes/active/Lastenheft_RPN_Cell_Functions.md",
       "requirements/intakes/active/Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md",
       "requirements/intakes/archive/Lastenheft_RL-SE-Checklist-Selbstpruefung.004-rl-se-self-assessment.md",
       "requirements/intakes/archive/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.005-gsdb-intensive-review.md"
     ],
     "series": [
-      "13 targets, 4 roots, 9 dependencies; identity, order, boundaries and authority preserved",
-      "12 targets byte-identical to prior review; independent reviewer rechecked PL/0 text, scope, prompts, delivery and all 14 receipt source hashes"
+      "28 targets, 3 roots, 25 dependencies. Closed archives remain unchanged.",
+      "Review of scope, acceptance examples, successor mapping, authority, language, security, accessibility, platform and M1–M3 boundaries. See requirements/consolidation.md."
     ],
     "workers": []
-  },
-  "evidenceBoundary": {
-    "manifest": {
-      "path": "requirements/intakes/series/tinycalc-delivery/manifest.json",
-      "normalizedSha256": "176ac6d84f9bfd7862dfd98443c35e9f6b755cc381ebf5e93a60223a4d0fa2a3"
-    },
-    "priorReviewArchive": "requirements/intakes/series-archive/tinycalc-delivery/20261206-ir151-superseded",
-    "independentReviewer": "independent_intake_review (read-only agent who did not author the correction)",
-    "resolvedFindings": [
-      "IR151"
-    ],
-    "executionAuthority": "None"
   }
 }

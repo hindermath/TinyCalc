@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "documentType": "IntakeSeriesReceipt",
+  "receiptId": "9b312ee1-a2a1-4fe6-a92c-fc4d2d4957fa",
+  "seriesId": "5b4523b4-d946-4091-9cbc-11825af94332",
+  "generator": {
+    "preset": "intake-sequencing-governance",
+    "version": "0.2.9"
+  },
+  "createdAt": "2026-12-06T21:35:46Z",
+  "operation": {
+    "operationId": "b40d5f64-8dff-440a-8a10-235e5d502f9b",
+    "type": "Update",
+    "authorityEvidence": "Thorsten approved the IR151 repair plan: align PL/0 runtime references, renew lineage, perform independent review and align Feature 007 documents. Local governance work only; no implementation or delivery authority."
+  },
+  "status": "Ready",
+  "manifest": {
+    "path": "requirements/intakes/series/tinycalc-delivery/manifest.json",
+    "normalizedSha256": "176ac6d84f9bfd7862dfd98443c35e9f6b755cc381ebf5e93a60223a4d0fa2a3"
+  },
+  "supersedes": {
+    "receiptPath": "requirements/intakes/series/tinycalc-delivery/history/b40d5f64-8dff-440a-8a10-235e5d502f9b/receipt.json",
+    "receiptNormalizedSha256": "82e2cd39ffd43efda24cefa8bbae57e9c54f832dd2f73c13d2128bc2172d89e0",
+    "manifestArchivePath": "requirements/intakes/series/tinycalc-delivery/history/b40d5f64-8dff-440a-8a10-235e5d502f9b/manifest.json",
+    "manifestArchiveSha256": "2207912827708d15f518f10aabbeec698b8b7e09ae8660e267577090c20ddf76"
+  },
+  "tombstone": {
+    "path": "N/A",
+    "normalizedSha256": "N/A"
+  },
+  "nextAction": "$speckit-intake-review requirements/intakes/series/tinycalc-delivery/manifest.json"
+}

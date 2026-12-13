@@ -1,31 +1,31 @@
 {
   "schemaVersion": "2.0",
   "documentType": "IntakeReceipt",
-  "receiptId": "d6d615d5-b671-4130-8af1-c92c747c86d9",
+  "receiptId": "c17a739a-b1b3-45ae-aed0-551d19881147",
   "intakeId": "b4f18668-0276-45ee-8a6f-16a8bd8b833d",
   "generator": {
-    "version": "0.3.14",
-    "preset": "intake-authoring-governance"
+    "preset": "intake-authoring-governance",
+    "version": "0.3.14"
   },
-  "createdAt": "2026-12-05T22:42:09Z",
+  "createdAt": "2026-12-12T23:50:54Z",
   "operation": {
-    "operationId": "7cfe120a-cacc-4453-9287-3e7c56df02bf",
+    "operationId": "00278f9b-8c8d-4807-b064-d8ad2b310536",
     "type": "Update",
-    "authorityEvidence": "Local documentation-only repair of the CI source binding during the authorized .NET 11/C# 15 migration: retain the exact approved historical README bytes instead of adopting the changed live README. No requirement, prior approval, readiness state, delivery authority, or feature change."
+    "authorityEvidence": "Approved consolidation plan 2026-12-13, sections 5, 9 and 15. Requirements only. No product execution or release."
   },
   "status": "ReadyForReview",
   "target": {
     "path": "requirements/intakes/active/Lastenheft_Rename_MicroCalc_TinyCalc.md",
-    "normalizedSha256": "ed761c150526f18c0b1d98d8febac1def260b1890aca6d0a341279dec19985b9"
+    "normalizedSha256": "310f2a83c7295433ef2f5ec3b5888090e8ea52b710a272d20bd4e60940d1ce46"
   },
   "sources": [
     {
       "sourceId": "SRC001",
       "order": 1,
       "kind": "File",
-      "label": "First binding source: byte-identical immediate predecessor intake / Bytegleicher unmittelbarer Intake-Vorgaenger",
+      "label": "Preserved predecessor",
       "location": "Repository",
-      "path": "requirements/intakes/history/20261130-receipt-lineage-repair/Lastenheft_Rename_MicroCalc_TinyCalc.md",
+      "path": "requirements/intakes/history/20261213-roadmap/Lastenheft_Rename_MicroCalc_TinyCalc.md",
       "requestedUrl": "N/A",
       "finalUrl": "N/A",
       "retrievedAt": "N/A",
@@ -38,15 +38,15 @@
       "rawSha256": "N/A",
       "normalizedSha256": "ed761c150526f18c0b1d98d8febac1def260b1890aca6d0a341279dec19985b9",
       "gitBlob": "N/A",
-      "proofBoundary": "Strict UTF-8 normalized SHA-256; byte-preserved historical input, no product acceptance / Byteerhaltener historischer Eingang, keine Produktabnahme."
+      "proofBoundary": "Repository snapshot"
     },
     {
       "sourceId": "SRC002",
       "order": 2,
       "kind": "File",
-      "label": "Frozen predecessor receipt retains complete historical provenance / Eingefrorenes Vorgaenger-Receipt bewahrt Herkunft",
+      "label": "Approved scope and handoffs",
       "location": "Repository",
-      "path": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/predecessors/rename-microcalc-tinycalc.json",
+      "path": "requirements/roadmap.md",
       "requestedUrl": "N/A",
       "finalUrl": "N/A",
       "retrievedAt": "N/A",
@@ -57,72 +57,9 @@
       "lastModified": "N/A",
       "redirectChain": [],
       "rawSha256": "N/A",
-      "normalizedSha256": "c82c71883d598b20e673e386f3e5d8ec2f767c15cd53ec181107ff2ce241d25c",
+      "normalizedSha256": "9d3fae45822e195360105bc36a788591fb469c1b771c39d6750064a72d19b1da",
       "gitBlob": "N/A",
-      "proofBoundary": "Strict UTF-8 normalized SHA-256; byte-preserved historical input, no product acceptance / Byteerhaltener historischer Eingang, keine Produktabnahme."
-    },
-    {
-      "sourceId": "SRC003",
-      "order": 3,
-      "kind": "File",
-      "label": "First binding source: byte-identical predecessor intake",
-      "location": "Repository",
-      "path": "requirements/intakes/history/20261104-model-routing-readme-source-renewal/Lastenheft_Rename_MicroCalc_TinyCalc.md",
-      "requestedUrl": "N/A",
-      "finalUrl": "N/A",
-      "retrievedAt": "N/A",
-      "httpStatus": "N/A",
-      "contentType": "N/A",
-      "contentLength": "N/A",
-      "etag": "N/A",
-      "lastModified": "N/A",
-      "redirectChain": [],
-      "rawSha256": "N/A",
-      "normalizedSha256": "ed761c150526f18c0b1d98d8febac1def260b1890aca6d0a341279dec19985b9",
-      "gitBlob": "N/A",
-      "proofBoundary": "Strict UTF-8 normalized SHA-256; source adoption is not product conformance / Quellenbindung ist keine Produktkonformitaet."
-    },
-    {
-      "sourceId": "SRC004",
-      "order": 4,
-      "kind": "File",
-      "label": "Byte-identical prior receipt preserves historical source context",
-      "location": "Repository",
-      "path": "specs/intake-authoring-receipts/history/rename-microcalc-tinycalc.20261104-model-routing-readme-source-renewal.json",
-      "requestedUrl": "N/A",
-      "finalUrl": "N/A",
-      "retrievedAt": "N/A",
-      "httpStatus": "N/A",
-      "contentType": "N/A",
-      "contentLength": "N/A",
-      "etag": "N/A",
-      "lastModified": "N/A",
-      "redirectChain": [],
-      "rawSha256": "N/A",
-      "normalizedSha256": "38f7e4622e6e928fc879004720b2e2ba11cf9347ed25f48c81741dfdb8af6f0f",
-      "gitBlob": "N/A",
-      "proofBoundary": "Strict UTF-8 normalized SHA-256; source adoption is not product conformance / Quellenbindung ist keine Produktkonformitaet."
-    },
-    {
-      "sourceId": "SRC005",
-      "order": 5,
-      "kind": "File",
-      "label": "Explicitly approved README renewal after Model Routing Governance 0.2.3 documentation change; no intake requirement change",
-      "location": "Repository",
-      "path": "specs/intake-authoring-operations/7cfe120a-cacc-4453-9287-3e7c56df02bf/predecessors/README.original.txt",
-      "requestedUrl": "N/A",
-      "finalUrl": "N/A",
-      "retrievedAt": "N/A",
-      "httpStatus": "N/A",
-      "contentType": "N/A",
-      "contentLength": "N/A",
-      "etag": "N/A",
-      "lastModified": "N/A",
-      "redirectChain": [],
-      "rawSha256": "N/A",
-      "normalizedSha256": "9fe90cea82e36f1ad62dddde08536ef29643a765f0530aae5caaebe4ae7f0cd3",
-      "gitBlob": "N/A",
-      "proofBoundary": "Strict UTF-8 normalized SHA-256; source adoption is not product conformance / Quellenbindung ist keine Produktkonformitaet. Historical source bytes only; the live README is not newly adopted."
+      "proofBoundary": "Repository snapshot"
     }
   ],
   "profile": "level2-lastenheft",
@@ -131,41 +68,13 @@
     {
       "id": "IAD001",
       "status": "Answered",
-      "question": "Which execution order is binding?",
-      "answer": "Functional acceptance and A11Y acceptance must pass before rename release-closeout.",
-      "evidence": "Explicit user decision and active series."
-    },
-    {
-      "id": "IAD002",
-      "status": "Answered",
-      "question": "Are fixed file and occurrence counts permitted?",
-      "answer": "No. A fresh execution-time inventory is authoritative; counts are evidence rather than requirements.",
-      "evidence": "Approved consolidation plan."
-    },
-    {
-      "id": "IAD003",
-      "status": "Answered",
-      "question": "May historical MicroCalc references remain?",
-      "answer": "Yes, only under an explicit, reviewed historical and compatibility allowlist.",
-      "evidence": "Approved rename scope."
-    },
-    {
-      "id": "IAD004",
-      "status": "Answered",
-      "question": "How are persisted JSON files treated?",
-      "answer": "Existing .mcalc.json files remain readable and round-trip compatible unless a separately approved migration contract changes that boundary.",
-      "evidence": "Approved compatibility decision."
-    },
-    {
-      "id": "IAD005",
-      "status": "Answered",
-      "question": "Which regression tier applies to the rename?",
-      "answer": "ReleaseCloseout applies and requires the complete current functional, A11Y, documentation, PTY, VoiceOver, and cross-platform evidence matrix.",
-      "evidence": "Approved impact matrix."
+      "question": "Which approved scope applies?",
+      "answer": "TC1-02 Rename projects consistently",
+      "evidence": "requirements/roadmap.md"
     }
   ],
   "openDecisionIds": [],
-  "questionCount": 5,
+  "questionCount": 0,
   "agentSurface": {
     "specifyCanonicalId": "speckit.specify",
     "specifyInvocation": "$speckit-specify",
@@ -173,23 +82,23 @@
     "autonomousInvocation": "$speckit-autonomous"
   },
   "deliveryAuthority": "LocalImplementation",
-  "authorityEvidence": "LocalImplementation boundary only; this repair grants no product execution, commit, push, PR, merge or follow-on feature authority.",
+  "authorityEvidence": "Default: no explicit remote authority",
   "promptState": "Enabled",
   "provenanceMode": "Supersession",
   "supersedes": {
+    "receiptPath": "specs/intake-authoring-operations/5d9c291b-c273-40b3-8af5-a763472548e5/predecessors/rename-microcalc-tinycalc.json",
+    "archiveReceiptPath": "specs/intake-authoring-receipts/history/20261213-roadmap/rename-microcalc-tinycalc.json",
+    "archiveTargetPath": "requirements/intakes/history/20261213-roadmap/Lastenheft_Rename_MicroCalc_TinyCalc.md",
     "targetNormalizedSha256": "ed761c150526f18c0b1d98d8febac1def260b1890aca6d0a341279dec19985b9",
-    "archiveTargetPath": "requirements/intakes/history/20261130-receipt-lineage-repair/Lastenheft_Rename_MicroCalc_TinyCalc.md",
-    "receiptPath": "specs/intake-authoring-operations/7cfe120a-cacc-4453-9287-3e7c56df02bf/predecessors/rename-microcalc-tinycalc.json",
-    "archiveReceiptPath": "specs/intake-authoring-receipts/history/rename-microcalc-tinycalc.869dc662-be68-4c80-8e76-4f8f48370826.json",
-    "receiptNormalizedSha256": "77f7a4aadc64be3cb97933c405a9d5dd58a0221a59388b0a57bff3e9482f9a10"
+    "receiptNormalizedSha256": "c82236892bab85cadc2e418083644175b1e4d71e04443b7f3853247ba6e7a7a3"
   },
   "legacyAdoption": {
+    "evidenceType": "N/A",
     "priorTargetNormalizedSha256": "N/A",
-    "priorGitBlob": "N/A",
-    "evidenceType": "N/A"
+    "priorGitBlob": "N/A"
   },
   "updateAuthorized": true,
-  "updateAuthorityEvidence": "Local documentation-only repair of the CI source binding during the authorized .NET 11/C# 15 migration: retain the exact approved historical README bytes instead of adopting the changed live README. No requirement, prior approval, readiness state, delivery authority, or feature change.",
+  "updateAuthorityEvidence": "Approved consolidation plan 2026-12-13, sections 5, 9 and 15. Requirements only. No product execution or release.",
   "series": {
     "seriesId": "5b4523b4-d946-4091-9cbc-11825af94332",
     "manifestPath": "requirements/intakes/series/tinycalc-delivery/manifest.json",

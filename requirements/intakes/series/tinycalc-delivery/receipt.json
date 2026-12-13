@@ -1,28 +1,28 @@
 {
   "schemaVersion": "1.0",
   "documentType": "IntakeSeriesReceipt",
-  "receiptId": "9b312ee1-a2a1-4fe6-a92c-fc4d2d4957fa",
+  "receiptId": "b58bff80-6cae-496b-87e5-9b9a7fb17beb",
   "seriesId": "5b4523b4-d946-4091-9cbc-11825af94332",
   "generator": {
     "preset": "intake-sequencing-governance",
-    "version": "0.2.9"
+    "version": "0.2.14"
   },
-  "createdAt": "2026-12-06T21:35:46Z",
+  "createdAt": "2026-12-12T23:50:54Z",
   "operation": {
-    "operationId": "b40d5f64-8dff-440a-8a10-235e5d502f9b",
+    "operationId": "5d9c291b-c273-40b3-8af5-a763472548e5",
     "type": "Update",
-    "authorityEvidence": "Thorsten approved the IR151 repair plan: align PL/0 runtime references, renew lineage, perform independent review and align Feature 007 documents. Local governance work only; no implementation or delivery authority."
+    "authorityEvidence": "Approved consolidation plan 2026-12-13, sections 5, 9 and 15. Requirements only. No product execution or release."
   },
   "status": "Ready",
   "manifest": {
     "path": "requirements/intakes/series/tinycalc-delivery/manifest.json",
-    "normalizedSha256": "176ac6d84f9bfd7862dfd98443c35e9f6b755cc381ebf5e93a60223a4d0fa2a3"
+    "normalizedSha256": "810025891cf5d21f11568396b4b0cfce25fe23e1f9ff0b2c0bb69b67d7f698a5"
   },
   "supersedes": {
-    "receiptPath": "requirements/intakes/series/tinycalc-delivery/history/b40d5f64-8dff-440a-8a10-235e5d502f9b/receipt.json",
-    "receiptNormalizedSha256": "82e2cd39ffd43efda24cefa8bbae57e9c54f832dd2f73c13d2128bc2172d89e0",
-    "manifestArchivePath": "requirements/intakes/series/tinycalc-delivery/history/b40d5f64-8dff-440a-8a10-235e5d502f9b/manifest.json",
-    "manifestArchiveSha256": "2207912827708d15f518f10aabbeec698b8b7e09ae8660e267577090c20ddf76"
+    "receiptPath": "requirements/intakes/series-archive/tinycalc-delivery/20261213-roadmap/receipt.json",
+    "receiptNormalizedSha256": "0dbc9c19d1dd2ec096eb9c2babe7b318eee1a8db465134fe2f36a562751bbe0d",
+    "manifestArchivePath": "requirements/intakes/series-archive/tinycalc-delivery/20261213-roadmap/manifest.json",
+    "manifestArchiveSha256": "176ac6d84f9bfd7862dfd98443c35e9f6b755cc381ebf5e93a60223a4d0fa2a3"
   },
   "tombstone": {
     "path": "N/A",

@@ -106,13 +106,7 @@ native TUI-/Screenreader-Prüfung.
 
 ### PL/0: bestehende Grundlage und neue Erweiterung
 
-Die PL/0-Integration in TinyCalc ist bereits im verbindlichen
-[PL/0-Lastenheft](https://github.com/hindermath/TinyCalc/blob/main/requirements/intakes/active/Lastenheft_PL0-Zellfunktionen_V1.md)
-vorgesehen, nicht nur eine unverbindliche Integrationsidee. Die wiederverwendbaren
-Komponenten sind bereits als NuGet-Pakete geliefert: `TinyPl0.Core` und
-`TinyPl0.Vm`. Das Lastenheft dokumentiert den erfüllten Liefernachweis für
-[Release v0.4.1](https://github.com/hindermath/TinyPl0/releases/tag/v0.4.1).
-Dies ist keine feste Versionsvorgabe für die spätere Integration.
+Die [Roadmap A0–A7](https://github.com/hindermath/TinyCalc/blob/main/requirements/roadmap.md) beschreibt die PL/0-Integration. [Release v0.4.1](https://github.com/hindermath/TinyPl0/releases/tag/v0.4.1) lieferte TinyPl0.Core und TinyPl0.Vm für Ganzzahlen. Für Float64 und RPN ist der gesonderte Liefernachweis M1 erforderlich.
 
 Davon getrennt bleiben TinyCalcs technischer Preflight und Implementierung
 noch offen; die bestehenden Gates werden nicht aufgehoben. Die Nutzung dieser
@@ -276,13 +270,7 @@ remain the baseline. PowerShell does not replace native TUI/screenreader checks.
 
 ### PL/0: existing foundation and new extension
 
-TinyCalc's PL/0 integration is already defined in the binding
-[PL/0 requirements](https://github.com/hindermath/TinyCalc/blob/main/requirements/intakes/active/Lastenheft_PL0-Zellfunktionen_V1.md),
-not merely a non-binding integration idea. Reusable components have already
-been delivered as NuGet packages: `TinyPl0.Core` and `TinyPl0.Vm`. The intake
-records the satisfied delivery gate for
-[release v0.4.1](https://github.com/hindermath/TinyPl0/releases/tag/v0.4.1).
-This is not a fixed version requirement for the later integration.
+The [A0–A7 roadmap](https://github.com/hindermath/TinyCalc/blob/main/requirements/roadmap.md) covers PL/0 integration. [Release v0.4.1](https://github.com/hindermath/TinyPl0/releases/tag/v0.4.1) delivered TinyPl0.Core and TinyPl0.Vm for integers. Float64 and RPN require separate M1 evidence.
 
 Separately, TinyCalc's technical preflight and implementation remain open;
 existing gates are not waived. Using these components in TinyEdit is the new

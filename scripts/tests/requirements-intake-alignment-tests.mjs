@@ -11,7 +11,7 @@ import {validate} from "../validate-requirements-intake-alignment.mjs";
 const root = process.cwd();
 const configSource = "requirements/intake-governance-config.json";
 const manifestSource = "requirements/intakes/series/tinycalc-delivery/manifest.json";
-const coverageSource = "specs/requirements-reconciliation-20260726/requirements-coverage.json";
+const coverageSource = "requirements/traceability/requirements-coverage.json";
 const fixtureSource = "scripts/tests/linked-intake-evidence";
 const temp = fs.mkdtempSync(path.join(os.tmpdir(), "tinycalc-requirements-"));
 const normalize = (value) => value.replace(/^\uFEFF/, "").replace(/\r\n?/g, "\n");
@@ -101,6 +101,12 @@ expectFailure("dangling target", {
     value.orderedTargets[8].path = "requirements/intakes/active/Missing.md";
   }),
 }, /directory and series targets differ|target is missing/);
+// Die Zuordnung muss den geprüften Text binden. / Bind coverage to reviewed content.
+expectFailure("coverage hash drift", {
+  coveragePath: fixture("coverage-drift", coverageSource, (value) => {
+    value.requirements[0].sourceNormalizedSha256 = "0".repeat(64);
+  }),
+}, /coverage target mismatch/);
 expectFailure("duplicate requirement", {
   coveragePath: fixture("duplicate-requirement", coverageSource, (value) => {
     value.requirements[1].requirementId = value.requirements[0].requirementId;
@@ -323,6 +329,16 @@ function expectLinkedFailure(name, fixtureData, mutate, expectedCode, overrides 
     throw new Error(`${name} created output despite failure`);
   }
   executedLinkedCases.set(name, {expectedDiagnostic: actual, writes: 0});
+}
+
+// DocFX benötigt ein Dateiziel. / DocFX needs a file target.
+const documented = createLinkedFixture("documented-feature");
+const linked = documented.definition.entries.find(entry => entry.featureState === "Linked");
+writeFixtureFile(documented.fixtureRoot, linked.featureDirectory + "/spec.md", "# Spec\n");
+renderLinkedIntakeViews(renderOptions(documented, {write: true}));
+for (const output of documented.outputs) {
+  const view = fs.readFileSync(path.join(documented.fixtureRoot, output), "utf8");
+  if (!view.includes("/spec.md)")) throw new Error("Missing direct specification link in " + output);
 }
 
 const positive = createLinkedFixture("linked-positive");

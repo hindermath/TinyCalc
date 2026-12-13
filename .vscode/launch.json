@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "MicroCalc.Tui · Terminal",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "TinyCalc build",
+      "program": "${workspaceFolder}/src/MicroCalc.Tui/bin/Debug/net11.0/MicroCalc.Tui.dll",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": []
+    }
+  ]
+}

@@ -1,8 +1,12 @@
 {
   "schemaVersion": "1.1",
-  "reviewId": "3a928801-a858-4a37-a084-f0e8d1037d3a",
+  "reviewId": "e5ae4025-5035-4ec5-8356-8973342e4534",
   "mode": "Series",
   "policy": "tinycalc-delivery-v1",
+  "manifestEvidence": {
+    "path": "requirements/intakes/series/tinycalc-delivery/manifest.json",
+    "normalizedSha256": "810025891cf5d21f11568396b4b0cfce25fe23e1f9ff0b2c0bb69b67d7f698a5"
+  },
   "targets": [
     {
       "path": "requirements/intakes/archive/Lastenheft_Constitution_Change.002-constitution-change.md",
@@ -33,7 +37,35 @@
       "role": "OrderedMember"
     },
     {
-      "path": "requirements/intakes/active/Lastenheft_PL0-Zellfunktionen_V1.md",
+      "path": "requirements/intakes/active/Lastenheft_Custom_Cell_Function_Architecture.md",
+      "role": "OrderedMember"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_PL0_NuGet_Integration.md",
+      "role": "OrderedMember"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_PL0_Function_Catalog.md",
+      "role": "OrderedMember"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_PL0_Compiler_VM_Host.md",
+      "role": "OrderedMember"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_PL0_Formula_Integration.md",
+      "role": "OrderedMember"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_PL0_Persistence.md",
+      "role": "OrderedMember"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_Custom_Function_Manager.md",
+      "role": "OrderedMember"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_PL0_Debugger.md",
       "role": "OrderedMember"
     },
     {
@@ -42,6 +74,38 @@
     },
     {
       "path": "requirements/intakes/active/Lastenheft_Formelkopie-und-Tabellenoperationen_V1.md",
+      "role": "OrderedMember"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_NuGet_Integration.md",
+      "role": "OrderedMember"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Calculator_TUI.md",
+      "role": "OrderedMember"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Cell_Exchange.md",
+      "role": "OrderedMember"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Program_Execution.md",
+      "role": "OrderedMember"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Program_Editor.md",
+      "role": "OrderedMember"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Debugger.md",
+      "role": "OrderedMember"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Formula_Integration.md",
+      "role": "OrderedMember"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Cell_Functions.md",
       "role": "OrderedMember"
     },
     {
@@ -58,9 +122,38 @@
     }
   ],
   "series": {
+    "orderedTargetPaths": [
+      "requirements/intakes/archive/Lastenheft_Constitution_Change.002-constitution-change.md",
+      "requirements/intakes/archive/Lastenheft_TerminalGui_Migration.003-terminalgui-migration.md",
+      "requirements/intakes/archive/Lastenheft_TUI-Funktionsabnahme-und-Regressionsvertrag.md",
+      "requirements/intakes/active/Lastenheft_A11Y_TUI.md",
+      "requirements/intakes/active/Lastenheft_Rename_MicroCalc_TinyCalc.md",
+      "requirements/intakes/active/Lastenheft_Didactic-Inline-Code-Comment-Hardening.md",
+      "requirements/intakes/active/Lastenheft_Secure-Development-Hardening.md",
+      "requirements/intakes/active/Lastenheft_Custom_Cell_Function_Architecture.md",
+      "requirements/intakes/active/Lastenheft_PL0_NuGet_Integration.md",
+      "requirements/intakes/active/Lastenheft_PL0_Function_Catalog.md",
+      "requirements/intakes/active/Lastenheft_PL0_Compiler_VM_Host.md",
+      "requirements/intakes/active/Lastenheft_PL0_Formula_Integration.md",
+      "requirements/intakes/active/Lastenheft_PL0_Persistence.md",
+      "requirements/intakes/active/Lastenheft_Custom_Function_Manager.md",
+      "requirements/intakes/active/Lastenheft_PL0_Debugger.md",
+      "requirements/intakes/active/Lastenheft_Legacy-Kompatibilitaet_V1.md",
+      "requirements/intakes/active/Lastenheft_Formelkopie-und-Tabellenoperationen_V1.md",
+      "requirements/intakes/active/Lastenheft_RPN_NuGet_Integration.md",
+      "requirements/intakes/active/Lastenheft_RPN_Calculator_TUI.md",
+      "requirements/intakes/active/Lastenheft_RPN_Cell_Exchange.md",
+      "requirements/intakes/active/Lastenheft_RPN_Program_Execution.md",
+      "requirements/intakes/active/Lastenheft_RPN_Program_Editor.md",
+      "requirements/intakes/active/Lastenheft_RPN_Debugger.md",
+      "requirements/intakes/active/Lastenheft_RPN_Formula_Integration.md",
+      "requirements/intakes/active/Lastenheft_RPN_Cell_Functions.md",
+      "requirements/intakes/active/Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md",
+      "requirements/intakes/archive/Lastenheft_RL-SE-Checklist-Selbstpruefung.004-rl-se-self-assessment.md",
+      "requirements/intakes/archive/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.005-gsdb-intensive-review.md"
+    ],
     "roots": [
       "requirements/intakes/archive/Lastenheft_Constitution_Change.002-constitution-change.md",
-      "requirements/intakes/active/Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md",
       "requirements/intakes/archive/Lastenheft_RL-SE-Checklist-Selbstpruefung.004-rl-se-self-assessment.md",
       "requirements/intakes/archive/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.005-gsdb-intensive-review.md"
     ],
@@ -97,11 +190,46 @@
       },
       {
         "from": "requirements/intakes/active/Lastenheft_Secure-Development-Hardening.md",
-        "to": "requirements/intakes/active/Lastenheft_PL0-Zellfunktionen_V1.md",
+        "to": "requirements/intakes/active/Lastenheft_Custom_Cell_Function_Architecture.md",
         "kind": "HardCompletionGate"
       },
       {
-        "from": "requirements/intakes/active/Lastenheft_PL0-Zellfunktionen_V1.md",
+        "from": "requirements/intakes/active/Lastenheft_Custom_Cell_Function_Architecture.md",
+        "to": "requirements/intakes/active/Lastenheft_PL0_NuGet_Integration.md",
+        "kind": "HardCompletionGate"
+      },
+      {
+        "from": "requirements/intakes/active/Lastenheft_PL0_NuGet_Integration.md",
+        "to": "requirements/intakes/active/Lastenheft_PL0_Function_Catalog.md",
+        "kind": "HardCompletionGate"
+      },
+      {
+        "from": "requirements/intakes/active/Lastenheft_PL0_Function_Catalog.md",
+        "to": "requirements/intakes/active/Lastenheft_PL0_Compiler_VM_Host.md",
+        "kind": "HardCompletionGate"
+      },
+      {
+        "from": "requirements/intakes/active/Lastenheft_PL0_Compiler_VM_Host.md",
+        "to": "requirements/intakes/active/Lastenheft_PL0_Formula_Integration.md",
+        "kind": "HardCompletionGate"
+      },
+      {
+        "from": "requirements/intakes/active/Lastenheft_PL0_Formula_Integration.md",
+        "to": "requirements/intakes/active/Lastenheft_PL0_Persistence.md",
+        "kind": "HardCompletionGate"
+      },
+      {
+        "from": "requirements/intakes/active/Lastenheft_PL0_Persistence.md",
+        "to": "requirements/intakes/active/Lastenheft_Custom_Function_Manager.md",
+        "kind": "HardCompletionGate"
+      },
+      {
+        "from": "requirements/intakes/active/Lastenheft_Custom_Function_Manager.md",
+        "to": "requirements/intakes/active/Lastenheft_PL0_Debugger.md",
+        "kind": "HardCompletionGate"
+      },
+      {
+        "from": "requirements/intakes/active/Lastenheft_PL0_Debugger.md",
         "to": "requirements/intakes/active/Lastenheft_Legacy-Kompatibilitaet_V1.md",
         "kind": "HardCompletionGate"
       },
@@ -109,31 +237,57 @@
         "from": "requirements/intakes/active/Lastenheft_Legacy-Kompatibilitaet_V1.md",
         "to": "requirements/intakes/active/Lastenheft_Formelkopie-und-Tabellenoperationen_V1.md",
         "kind": "HardCompletionGate"
+      },
+      {
+        "from": "requirements/intakes/active/Lastenheft_Formelkopie-und-Tabellenoperationen_V1.md",
+        "to": "requirements/intakes/active/Lastenheft_RPN_NuGet_Integration.md",
+        "kind": "HardCompletionGate"
+      },
+      {
+        "from": "requirements/intakes/active/Lastenheft_RPN_NuGet_Integration.md",
+        "to": "requirements/intakes/active/Lastenheft_RPN_Calculator_TUI.md",
+        "kind": "HardCompletionGate"
+      },
+      {
+        "from": "requirements/intakes/active/Lastenheft_RPN_Calculator_TUI.md",
+        "to": "requirements/intakes/active/Lastenheft_RPN_Cell_Exchange.md",
+        "kind": "HardCompletionGate"
+      },
+      {
+        "from": "requirements/intakes/active/Lastenheft_RPN_Cell_Exchange.md",
+        "to": "requirements/intakes/active/Lastenheft_RPN_Program_Execution.md",
+        "kind": "HardCompletionGate"
+      },
+      {
+        "from": "requirements/intakes/active/Lastenheft_RPN_Program_Execution.md",
+        "to": "requirements/intakes/active/Lastenheft_RPN_Program_Editor.md",
+        "kind": "HardCompletionGate"
+      },
+      {
+        "from": "requirements/intakes/active/Lastenheft_RPN_Program_Editor.md",
+        "to": "requirements/intakes/active/Lastenheft_RPN_Debugger.md",
+        "kind": "HardCompletionGate"
+      },
+      {
+        "from": "requirements/intakes/active/Lastenheft_RPN_Debugger.md",
+        "to": "requirements/intakes/active/Lastenheft_RPN_Formula_Integration.md",
+        "kind": "HardCompletionGate"
+      },
+      {
+        "from": "requirements/intakes/active/Lastenheft_RPN_Formula_Integration.md",
+        "to": "requirements/intakes/active/Lastenheft_RPN_Cell_Functions.md",
+        "kind": "HardCompletionGate"
+      },
+      {
+        "from": "requirements/intakes/active/Lastenheft_RPN_Cell_Functions.md",
+        "to": "requirements/intakes/active/Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md",
+        "kind": "HardCompletionGate"
       }
-    ],
-    "orderedTargetPaths": [
-      "requirements/intakes/archive/Lastenheft_Constitution_Change.002-constitution-change.md",
-      "requirements/intakes/archive/Lastenheft_TerminalGui_Migration.003-terminalgui-migration.md",
-      "requirements/intakes/archive/Lastenheft_TUI-Funktionsabnahme-und-Regressionsvertrag.md",
-      "requirements/intakes/active/Lastenheft_A11Y_TUI.md",
-      "requirements/intakes/active/Lastenheft_Rename_MicroCalc_TinyCalc.md",
-      "requirements/intakes/active/Lastenheft_Didactic-Inline-Code-Comment-Hardening.md",
-      "requirements/intakes/active/Lastenheft_Secure-Development-Hardening.md",
-      "requirements/intakes/active/Lastenheft_PL0-Zellfunktionen_V1.md",
-      "requirements/intakes/active/Lastenheft_Legacy-Kompatibilitaet_V1.md",
-      "requirements/intakes/active/Lastenheft_Formelkopie-und-Tabellenoperationen_V1.md",
-      "requirements/intakes/active/Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md",
-      "requirements/intakes/archive/Lastenheft_RL-SE-Checklist-Selbstpruefung.004-rl-se-self-assessment.md",
-      "requirements/intakes/archive/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.005-gsdb-intensive-review.md"
     ]
   },
   "campaign": {
     "manifestPath": "N/A",
     "workers": [],
     "operatorExceptions": []
-  },
-  "manifestEvidence": {
-    "path": "requirements/intakes/series/tinycalc-delivery/manifest.json",
-    "normalizedSha256": "176ac6d84f9bfd7862dfd98443c35e9f6b755cc381ebf5e93a60223a4d0fa2a3"
   }
 }

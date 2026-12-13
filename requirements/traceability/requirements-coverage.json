@@ -1,0 +1,609 @@
+{
+  "schemaVersion": "1.0",
+  "documentType": "RequirementsReconciliation",
+  "repository": "hindermath/TinyCalc",
+  "reviewedAt": "2026-12-12T23:50:54Z",
+  "sources": [
+    {
+      "sourceId": "TC-BASELINE",
+      "path": "PLAN_MICROCALC_CSHARP_DOTNET10.md",
+      "normalizedSha256": "f49dc38460ca5baa06c06ebe0fc887c20e8ffd1ae6d74eecefd22ed6b6a244e4",
+      "role": "HistoricalProductBaseline"
+    },
+    {
+      "sourceId": "TC-RQ-001",
+      "path": "requirements/intakes/archive/Lastenheft_Constitution_Change.002-constitution-change.md",
+      "normalizedSha256": "04c4e1ba93d626463829a07f33b5591a6417b6aeaf89e805b637ab1bf5c26a0a",
+      "role": "Completed"
+    },
+    {
+      "sourceId": "TC-RQ-002",
+      "path": "requirements/intakes/archive/Lastenheft_TerminalGui_Migration.003-terminalgui-migration.md",
+      "normalizedSha256": "01db3bd8f2dc375fe1400a91580ce1a906dfc446c12fb8ad011419fe50fee94d",
+      "role": "Completed"
+    },
+    {
+      "sourceId": "TC-RQ-011",
+      "path": "requirements/intakes/archive/Lastenheft_TUI-Funktionsabnahme-und-Regressionsvertrag.md",
+      "normalizedSha256": "c07016800b9e02e56f123ed6af187d0b5fedd22c1689a1b8909fcc6e8f70c6ac",
+      "role": "Completed"
+    },
+    {
+      "sourceId": "TC-RQ-004",
+      "path": "requirements/intakes/active/Lastenheft_A11Y_TUI.md",
+      "normalizedSha256": "71460e8a30d2b32f6aeb4390485fdac18e461dee6a7e44ecaad76ab20073e496",
+      "role": "ActiveIntakeCandidate"
+    },
+    {
+      "sourceId": "TC-RQ-003",
+      "path": "requirements/intakes/active/Lastenheft_Rename_MicroCalc_TinyCalc.md",
+      "normalizedSha256": "310f2a83c7295433ef2f5ec3b5888090e8ea52b710a272d20bd4e60940d1ce46",
+      "role": "ActiveIntakeCandidate"
+    },
+    {
+      "sourceId": "TC-RQ-005",
+      "path": "requirements/intakes/active/Lastenheft_Didactic-Inline-Code-Comment-Hardening.md",
+      "normalizedSha256": "f069ea73e5b504be1a1f119b21413eb6740dd667dc0d6e4f5bb64511c3015dcc",
+      "role": "ActiveIntakeCandidate"
+    },
+    {
+      "sourceId": "TC-RQ-006",
+      "path": "requirements/intakes/active/Lastenheft_Secure-Development-Hardening.md",
+      "normalizedSha256": "f434ee42409bc566ae4cf1f7ee91c7fe8ee50b8c7fd13f114998155655005ef3",
+      "role": "ActiveIntakeCandidate"
+    },
+    {
+      "sourceId": "TinyCalc-A0",
+      "path": "requirements/intakes/active/Lastenheft_Custom_Cell_Function_Architecture.md",
+      "normalizedSha256": "54ca8c98c79a0795b1f95de38c09a6b070632751510078c9d93459bdc8642034",
+      "role": "ActiveIntakeCandidate"
+    },
+    {
+      "sourceId": "TinyCalc-A1",
+      "path": "requirements/intakes/active/Lastenheft_PL0_NuGet_Integration.md",
+      "normalizedSha256": "23b13b1fa99a572108f79b76752850ca93e163999e3c8815bfbce0a394dc1d16",
+      "role": "ActiveIntakeCandidate"
+    },
+    {
+      "sourceId": "TinyCalc-A2",
+      "path": "requirements/intakes/active/Lastenheft_PL0_Function_Catalog.md",
+      "normalizedSha256": "b99cf8b1f60fe39f5168bf60393573ddf7fda1786146648480eca696c57a4273",
+      "role": "ActiveIntakeCandidate"
+    },
+    {
+      "sourceId": "TinyCalc-A3",
+      "path": "requirements/intakes/active/Lastenheft_PL0_Compiler_VM_Host.md",
+      "normalizedSha256": "2bbec3e71616c0e7b7de4af93ff3be8f2a591018d0355e268fd575d1cc35e4f9",
+      "role": "ActiveIntakeCandidate"
+    },
+    {
+      "sourceId": "TinyCalc-A4",
+      "path": "requirements/intakes/active/Lastenheft_PL0_Formula_Integration.md",
+      "normalizedSha256": "6eb26cde4b3ed3d3a20f320344cb027f6780e024b093e8e7c6c4af47a6b4a9ad",
+      "role": "ActiveIntakeCandidate"
+    },
+    {
+      "sourceId": "TinyCalc-A5",
+      "path": "requirements/intakes/active/Lastenheft_PL0_Persistence.md",
+      "normalizedSha256": "80bd736c03093515030e8cc48d2249d159555da36c1f46b22cabcf10c3f0b3e0",
+      "role": "ActiveIntakeCandidate"
+    },
+    {
+      "sourceId": "TinyCalc-A6",
+      "path": "requirements/intakes/active/Lastenheft_Custom_Function_Manager.md",
+      "normalizedSha256": "5122ebd5d39c3e2aa7abf930c60920cb402bb0bf3dc7b5159d3496855e49e262",
+      "role": "ActiveIntakeCandidate"
+    },
+    {
+      "sourceId": "TinyCalc-A7",
+      "path": "requirements/intakes/active/Lastenheft_PL0_Debugger.md",
+      "normalizedSha256": "258d47c4fcf7b93afe6ae4881be4c35566e102f4aac22c6db025bebbaddbbb7c",
+      "role": "ActiveIntakeCandidate"
+    },
+    {
+      "sourceId": "TC-RQ-012",
+      "path": "requirements/intakes/active/Lastenheft_Legacy-Kompatibilitaet_V1.md",
+      "normalizedSha256": "7530a350cb0bf130f68f1264e8f3fff086e6e8e2c6c45208d20a0a3802bf16ef",
+      "role": "ActiveIntakeCandidate"
+    },
+    {
+      "sourceId": "TC-RQ-013",
+      "path": "requirements/intakes/active/Lastenheft_Formelkopie-und-Tabellenoperationen_V1.md",
+      "normalizedSha256": "0fc937437cd4049c9fb2da37bc8a1f3d0a89d2d20c7fbdf2e9ef8e37edd7c20c",
+      "role": "ActiveIntakeCandidate"
+    },
+    {
+      "sourceId": "TinyCalc-B1",
+      "path": "requirements/intakes/active/Lastenheft_RPN_NuGet_Integration.md",
+      "normalizedSha256": "74664076be39d7283e3b079e590534fbe355a4e5d94ccd34b2a2dfff2f56c096",
+      "role": "ActiveIntakeCandidate"
+    },
+    {
+      "sourceId": "TinyCalc-B2",
+      "path": "requirements/intakes/active/Lastenheft_RPN_Calculator_TUI.md",
+      "normalizedSha256": "2f52a1a69696db753c1fe7d8dca81c129d6e378ab09c53bfc4ee00ce74009b29",
+      "role": "ActiveIntakeCandidate"
+    },
+    {
+      "sourceId": "TinyCalc-B3",
+      "path": "requirements/intakes/active/Lastenheft_RPN_Cell_Exchange.md",
+      "normalizedSha256": "42566166919795fda89e977064debc98dec503a0e78b22c57ecb6d6de0546bcf",
+      "role": "ActiveIntakeCandidate"
+    },
+    {
+      "sourceId": "TinyCalc-B4",
+      "path": "requirements/intakes/active/Lastenheft_RPN_Program_Execution.md",
+      "normalizedSha256": "d78ff9e9cfc0548b25c29eacd76bfd0e809b2353bb57be0b7b15ca1ed68e43c8",
+      "role": "ActiveIntakeCandidate"
+    },
+    {
+      "sourceId": "TinyCalc-B5",
+      "path": "requirements/intakes/active/Lastenheft_RPN_Program_Editor.md",
+      "normalizedSha256": "93a5410f3ae51af94cf5c607de3eeb1738f1df1e85dd02ee8b92f56b25955247",
+      "role": "ActiveIntakeCandidate"
+    },
+    {
+      "sourceId": "TinyCalc-B6",
+      "path": "requirements/intakes/active/Lastenheft_RPN_Debugger.md",
+      "normalizedSha256": "465fc32aa51063e50ee54ee5afe7068dc467ac510d03816eaaf4c81be1b5b2e4",
+      "role": "ActiveIntakeCandidate"
+    },
+    {
+      "sourceId": "TinyCalc-B7",
+      "path": "requirements/intakes/active/Lastenheft_RPN_Formula_Integration.md",
+      "normalizedSha256": "16eabfe3bc9078ec522f24f3b197cdfd469d6aebb33df4eeb41292eaa11131d0",
+      "role": "ActiveIntakeCandidate"
+    },
+    {
+      "sourceId": "TinyCalc-B8",
+      "path": "requirements/intakes/active/Lastenheft_RPN_Cell_Functions.md",
+      "normalizedSha256": "c06301689648238a843d016b176ee1cfbbe2048257eda547cbdbe21b45cd3605",
+      "role": "ActiveIntakeCandidate"
+    },
+    {
+      "sourceId": "TC-RQ-007",
+      "path": "requirements/intakes/active/Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md",
+      "normalizedSha256": "61d5bdb72c038bb0cf30e45cb20699b3617da7eaee2b9f2578da7e73ede34172",
+      "role": "ActiveIntakeCandidate"
+    },
+    {
+      "sourceId": "TC-RQ-008",
+      "path": "requirements/intakes/archive/Lastenheft_RL-SE-Checklist-Selbstpruefung.004-rl-se-self-assessment.md",
+      "normalizedSha256": "96a5ef9c414d55c69ad117509d41f056f10d005824890bd5a2867eaf8ab948da",
+      "role": "Completed"
+    },
+    {
+      "sourceId": "TC-RQ-009",
+      "path": "requirements/intakes/archive/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.005-gsdb-intensive-review.md",
+      "normalizedSha256": "f4dcb3fac6cb755faed296847ffd40170f0d008fa3640e5e5fa5bc38e4af5375",
+      "role": "Completed"
+    }
+  ],
+  "summary": {
+    "total": 28,
+    "Open": 23,
+    "AlreadySatisfied": 5
+  },
+  "requirements": [
+    {
+      "requirementId": "TC-RQ-001",
+      "sourceId": "TC-RQ-001",
+      "sourcePath": "requirements/intakes/archive/Lastenheft_Constitution_Change.002-constitution-change.md",
+      "sourceNormalizedSha256": "04c4e1ba93d626463829a07f33b5591a6417b6aeaf89e805b637ab1bf5c26a0a",
+      "statement": "Lastenheft_Constitution_Change.002-constitution-change.md",
+      "status": "AlreadySatisfied",
+      "evidencePaths": [
+        "requirements/intakes/archive/Lastenheft_Constitution_Change.002-constitution-change.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "Archive",
+      "residualRisk": "Historical evidence",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TC-RQ-002",
+      "sourceId": "TC-RQ-002",
+      "sourcePath": "requirements/intakes/archive/Lastenheft_TerminalGui_Migration.003-terminalgui-migration.md",
+      "sourceNormalizedSha256": "01db3bd8f2dc375fe1400a91580ce1a906dfc446c12fb8ad011419fe50fee94d",
+      "statement": "Lastenheft_TerminalGui_Migration.003-terminalgui-migration.md",
+      "status": "AlreadySatisfied",
+      "evidencePaths": [
+        "requirements/intakes/archive/Lastenheft_TerminalGui_Migration.003-terminalgui-migration.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "Archive",
+      "residualRisk": "Historical evidence",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TC-RQ-011",
+      "sourceId": "TC-RQ-011",
+      "sourcePath": "requirements/intakes/archive/Lastenheft_TUI-Funktionsabnahme-und-Regressionsvertrag.md",
+      "sourceNormalizedSha256": "c07016800b9e02e56f123ed6af187d0b5fedd22c1689a1b8909fcc6e8f70c6ac",
+      "statement": "Lastenheft_TUI-Funktionsabnahme-und-Regressionsvertrag.md",
+      "status": "AlreadySatisfied",
+      "evidencePaths": [
+        "requirements/intakes/archive/Lastenheft_TUI-Funktionsabnahme-und-Regressionsvertrag.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "Archive",
+      "residualRisk": "Historical evidence",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TC-RQ-004",
+      "sourceId": "TC-RQ-004",
+      "sourcePath": "requirements/intakes/active/Lastenheft_A11Y_TUI.md",
+      "sourceNormalizedSha256": "71460e8a30d2b32f6aeb4390485fdac18e461dee6a7e44ecaad76ab20073e496",
+      "statement": "Use sheets without a mouse",
+      "status": "Open",
+      "evidencePaths": [
+        "requirements/intakes/active/Lastenheft_A11Y_TUI.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "TC1",
+      "residualRisk": "Acceptance outstanding",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TC-RQ-003",
+      "sourceId": "TC-RQ-003",
+      "sourcePath": "requirements/intakes/active/Lastenheft_Rename_MicroCalc_TinyCalc.md",
+      "sourceNormalizedSha256": "310f2a83c7295433ef2f5ec3b5888090e8ea52b710a272d20bd4e60940d1ce46",
+      "statement": "Rename projects consistently",
+      "status": "Open",
+      "evidencePaths": [
+        "requirements/intakes/active/Lastenheft_Rename_MicroCalc_TinyCalc.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "TC1",
+      "residualRisk": "Acceptance outstanding",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TC-RQ-005",
+      "sourceId": "TC-RQ-005",
+      "sourcePath": "requirements/intakes/active/Lastenheft_Didactic-Inline-Code-Comment-Hardening.md",
+      "sourceNormalizedSha256": "f069ea73e5b504be1a1f119b21413eb6740dd667dc0d6e4f5bb64511c3015dcc",
+      "statement": "Explain formula evaluation",
+      "status": "Open",
+      "evidencePaths": [
+        "requirements/intakes/active/Lastenheft_Didactic-Inline-Code-Comment-Hardening.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "TC1",
+      "residualRisk": "Acceptance outstanding",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TC-RQ-006",
+      "sourceId": "TC-RQ-006",
+      "sourcePath": "requirements/intakes/active/Lastenheft_Secure-Development-Hardening.md",
+      "sourceNormalizedSha256": "f434ee42409bc566ae4cf1f7ee91c7fe8ee50b8c7fd13f114998155655005ef3",
+      "statement": "Bound untrusted input",
+      "status": "Open",
+      "evidencePaths": [
+        "requirements/intakes/active/Lastenheft_Secure-Development-Hardening.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "TC1",
+      "residualRisk": "Acceptance outstanding",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TinyCalc-A0",
+      "sourceId": "TinyCalc-A0",
+      "sourcePath": "requirements/intakes/active/Lastenheft_Custom_Cell_Function_Architecture.md",
+      "sourceNormalizedSha256": "54ca8c98c79a0795b1f95de38c09a6b070632751510078c9d93459bdc8642034",
+      "statement": "Make cell functions replaceable",
+      "status": "Open",
+      "evidencePaths": [
+        "requirements/intakes/active/Lastenheft_Custom_Cell_Function_Architecture.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "TC2 A0",
+      "residualRisk": "Acceptance outstanding",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TinyCalc-A1",
+      "sourceId": "TinyCalc-A1",
+      "sourcePath": "requirements/intakes/active/Lastenheft_PL0_NuGet_Integration.md",
+      "sourceNormalizedSha256": "23b13b1fa99a572108f79b76752850ca93e163999e3c8815bfbce0a394dc1d16",
+      "statement": "Restore M1 packages reproducibly",
+      "status": "Open",
+      "evidencePaths": [
+        "requirements/intakes/active/Lastenheft_PL0_NuGet_Integration.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "TC2 A1",
+      "residualRisk": "Acceptance outstanding",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TinyCalc-A2",
+      "sourceId": "TinyCalc-A2",
+      "sourcePath": "requirements/intakes/active/Lastenheft_PL0_Function_Catalog.md",
+      "sourceNormalizedSha256": "b99cf8b1f60fe39f5168bf60393573ddf7fda1786146648480eca696c57a4273",
+      "statement": "Catalogue functions unambiguously",
+      "status": "Open",
+      "evidencePaths": [
+        "requirements/intakes/active/Lastenheft_PL0_Function_Catalog.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "TC2 A2",
+      "residualRisk": "Acceptance outstanding",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TinyCalc-A3",
+      "sourceId": "TinyCalc-A3",
+      "sourcePath": "requirements/intakes/active/Lastenheft_PL0_Compiler_VM_Host.md",
+      "sourceNormalizedSha256": "2bbec3e71616c0e7b7de4af93ff3be8f2a591018d0355e268fd575d1cc35e4f9",
+      "statement": "Run cell code under limits",
+      "status": "Open",
+      "evidencePaths": [
+        "requirements/intakes/active/Lastenheft_PL0_Compiler_VM_Host.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "TC2 A3",
+      "residualRisk": "Acceptance outstanding",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TinyCalc-A4",
+      "sourceId": "TinyCalc-A4",
+      "sourcePath": "requirements/intakes/active/Lastenheft_PL0_Formula_Integration.md",
+      "sourceNormalizedSha256": "6eb26cde4b3ed3d3a20f320344cb027f6780e024b093e8e7c6c4af47a6b4a9ad",
+      "statement": "Recalculate formulas",
+      "status": "Open",
+      "evidencePaths": [
+        "requirements/intakes/active/Lastenheft_PL0_Formula_Integration.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "TC2 A4",
+      "residualRisk": "Acceptance outstanding",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TinyCalc-A5",
+      "sourceId": "TinyCalc-A5",
+      "sourcePath": "requirements/intakes/active/Lastenheft_PL0_Persistence.md",
+      "sourceNormalizedSha256": "80bd736c03093515030e8cc48d2249d159555da36c1f46b22cabcf10c3f0b3e0",
+      "statement": "Persist source safely",
+      "status": "Open",
+      "evidencePaths": [
+        "requirements/intakes/active/Lastenheft_PL0_Persistence.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "TC2 A5",
+      "residualRisk": "Acceptance outstanding",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TinyCalc-A6",
+      "sourceId": "TinyCalc-A6",
+      "sourcePath": "requirements/intakes/active/Lastenheft_Custom_Function_Manager.md",
+      "sourceNormalizedSha256": "5122ebd5d39c3e2aa7abf930c60920cb402bb0bf3dc7b5159d3496855e49e262",
+      "statement": "Manage definitions together",
+      "status": "Open",
+      "evidencePaths": [
+        "requirements/intakes/active/Lastenheft_Custom_Function_Manager.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "TC2 A6",
+      "residualRisk": "Acceptance outstanding",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TinyCalc-A7",
+      "sourceId": "TinyCalc-A7",
+      "sourcePath": "requirements/intakes/active/Lastenheft_PL0_Debugger.md",
+      "sourceNormalizedSha256": "258d47c4fcf7b93afe6ae4881be4c35566e102f4aac22c6db025bebbaddbbb7c",
+      "statement": "Inspect the VM step by step",
+      "status": "Open",
+      "evidencePaths": [
+        "requirements/intakes/active/Lastenheft_PL0_Debugger.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "TC2 A7",
+      "residualRisk": "Acceptance outstanding",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TC-RQ-012",
+      "sourceId": "TC-RQ-012",
+      "sourcePath": "requirements/intakes/active/Lastenheft_Legacy-Kompatibilitaet_V1.md",
+      "sourceNormalizedSha256": "7530a350cb0bf130f68f1264e8f3fff086e6e8e2c6c45208d20a0a3802bf16ef",
+      "statement": "Protect legacy sheets",
+      "status": "Open",
+      "evidencePaths": [
+        "requirements/intakes/active/Lastenheft_Legacy-Kompatibilitaet_V1.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "TC3",
+      "residualRisk": "Acceptance outstanding",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TC-RQ-013",
+      "sourceId": "TC-RQ-013",
+      "sourcePath": "requirements/intakes/active/Lastenheft_Formelkopie-und-Tabellenoperationen_V1.md",
+      "sourceNormalizedSha256": "0fc937437cd4049c9fb2da37bc8a1f3d0a89d2d20c7fbdf2e9ef8e37edd7c20c",
+      "statement": "Move references correctly",
+      "status": "Open",
+      "evidencePaths": [
+        "requirements/intakes/active/Lastenheft_Formelkopie-und-Tabellenoperationen_V1.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "TC3",
+      "residualRisk": "Acceptance outstanding",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TinyCalc-B1",
+      "sourceId": "TinyCalc-B1",
+      "sourcePath": "requirements/intakes/active/Lastenheft_RPN_NuGet_Integration.md",
+      "sourceNormalizedSha256": "74664076be39d7283e3b079e590534fbe355a4e5d94ccd34b2a2dfff2f56c096",
+      "statement": "Verify M2 as a consumer",
+      "status": "Open",
+      "evidencePaths": [
+        "requirements/intakes/active/Lastenheft_RPN_NuGet_Integration.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "TC4 B1",
+      "residualRisk": "Acceptance outstanding",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TinyCalc-B2",
+      "sourceId": "TinyCalc-B2",
+      "sourcePath": "requirements/intakes/active/Lastenheft_RPN_Calculator_TUI.md",
+      "sourceNormalizedSha256": "2f52a1a69696db753c1fe7d8dca81c129d6e378ab09c53bfc4ee00ce74009b29",
+      "statement": "Use a calculator in the terminal",
+      "status": "Open",
+      "evidencePaths": [
+        "requirements/intakes/active/Lastenheft_RPN_Calculator_TUI.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "TC4 B2",
+      "residualRisk": "Acceptance outstanding",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TinyCalc-B3",
+      "sourceId": "TinyCalc-B3",
+      "sourcePath": "requirements/intakes/active/Lastenheft_RPN_Cell_Exchange.md",
+      "sourceNormalizedSha256": "42566166919795fda89e977064debc98dec503a0e78b22c57ecb6d6de0546bcf",
+      "statement": "Exchange cells and registers",
+      "status": "Open",
+      "evidencePaths": [
+        "requirements/intakes/active/Lastenheft_RPN_Cell_Exchange.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "TC4 B3",
+      "residualRisk": "Acceptance outstanding",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TinyCalc-B4",
+      "sourceId": "TinyCalc-B4",
+      "sourcePath": "requirements/intakes/active/Lastenheft_RPN_Program_Execution.md",
+      "sourceNormalizedSha256": "d78ff9e9cfc0548b25c29eacd76bfd0e809b2353bb57be0b7b15ca1ed68e43c8",
+      "statement": "Run a saved program",
+      "status": "Open",
+      "evidencePaths": [
+        "requirements/intakes/active/Lastenheft_RPN_Program_Execution.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "TC5 B4",
+      "residualRisk": "Acceptance outstanding",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TinyCalc-B5",
+      "sourceId": "TinyCalc-B5",
+      "sourcePath": "requirements/intakes/active/Lastenheft_RPN_Program_Editor.md",
+      "sourceNormalizedSha256": "93a5410f3ae51af94cf5c607de3eeb1738f1df1e85dd02ee8b92f56b25955247",
+      "statement": "Edit RPN in the function manager",
+      "status": "Open",
+      "evidencePaths": [
+        "requirements/intakes/active/Lastenheft_RPN_Program_Editor.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "TC5 B5",
+      "residualRisk": "Acceptance outstanding",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TinyCalc-B6",
+      "sourceId": "TinyCalc-B6",
+      "sourcePath": "requirements/intakes/active/Lastenheft_RPN_Debugger.md",
+      "sourceNormalizedSha256": "465fc32aa51063e50ee54ee5afe7068dc467ac510d03816eaaf4c81be1b5b2e4",
+      "statement": "Explain register changes",
+      "status": "Open",
+      "evidencePaths": [
+        "requirements/intakes/active/Lastenheft_RPN_Debugger.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "TC5 B6",
+      "residualRisk": "Acceptance outstanding",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TinyCalc-B7",
+      "sourceId": "TinyCalc-B7",
+      "sourcePath": "requirements/intakes/active/Lastenheft_RPN_Formula_Integration.md",
+      "sourceNormalizedSha256": "16eabfe3bc9078ec522f24f3b197cdfd469d6aebb33df4eeb41292eaa11131d0",
+      "statement": "Convert calculations into formulas",
+      "status": "Open",
+      "evidencePaths": [
+        "requirements/intakes/active/Lastenheft_RPN_Formula_Integration.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "TC5 B7",
+      "residualRisk": "Acceptance outstanding",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TinyCalc-B8",
+      "sourceId": "TinyCalc-B8",
+      "sourcePath": "requirements/intakes/active/Lastenheft_RPN_Cell_Functions.md",
+      "sourceNormalizedSha256": "c06301689648238a843d016b176ee1cfbbe2048257eda547cbdbe21b45cd3605",
+      "statement": "Run RPN cell functions",
+      "status": "Open",
+      "evidencePaths": [
+        "requirements/intakes/active/Lastenheft_RPN_Cell_Functions.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "TC5 B8",
+      "residualRisk": "Acceptance outstanding",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TC-RQ-007",
+      "sourceId": "TC-RQ-007",
+      "sourcePath": "requirements/intakes/active/Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md",
+      "sourceNormalizedSha256": "61d5bdb72c038bb0cf30e45cb20699b3617da7eaee2b9f2578da7e73ede34172",
+      "statement": "Repeat isolated checks",
+      "status": "Open",
+      "evidencePaths": [
+        "requirements/intakes/active/Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "TC6",
+      "residualRisk": "Acceptance outstanding",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TC-RQ-008",
+      "sourceId": "TC-RQ-008",
+      "sourcePath": "requirements/intakes/archive/Lastenheft_RL-SE-Checklist-Selbstpruefung.004-rl-se-self-assessment.md",
+      "sourceNormalizedSha256": "96a5ef9c414d55c69ad117509d41f056f10d005824890bd5a2867eaf8ab948da",
+      "statement": "Lastenheft_RL-SE-Checklist-Selbstpruefung.004-rl-se-self-assessment.md",
+      "status": "AlreadySatisfied",
+      "evidencePaths": [
+        "requirements/intakes/archive/Lastenheft_RL-SE-Checklist-Selbstpruefung.004-rl-se-self-assessment.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "Archive",
+      "residualRisk": "Historical evidence",
+      "reevaluationTrigger": "Change to scope or delivery"
+    },
+    {
+      "requirementId": "TC-RQ-009",
+      "sourceId": "TC-RQ-009",
+      "sourcePath": "requirements/intakes/archive/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.005-gsdb-intensive-review.md",
+      "sourceNormalizedSha256": "f4dcb3fac6cb755faed296847ffd40170f0d008fa3640e5e5fa5bc38e4af5375",
+      "statement": "Lastenheft_GSDB-Spec-Kit-Intensivpruefung.005-gsdb-intensive-review.md",
+      "status": "AlreadySatisfied",
+      "evidencePaths": [
+        "requirements/intakes/archive/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.005-gsdb-intensive-review.md",
+        "requirements/intakes/series/tinycalc-delivery/manifest.json"
+      ],
+      "proposedOwnerGroup": "Archive",
+      "residualRisk": "Historical evidence",
+      "reevaluationTrigger": "Change to scope or delivery"
+    }
+  ]
+}

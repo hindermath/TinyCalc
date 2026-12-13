@@ -122,7 +122,7 @@ For GitLab repositories, use the authenticated `glab` CLI first for equivalent a
 - Keine C5-Testat-, Zertifizierungs- oder vollständige Readiness-Prüfung; `Ready` gilt nur für den gebundenen Evidence-Kontext. Projektgeführte Baseline-Versionen werden nicht durch die Preset-Version ersetzt.
 - Bedienung, Paketbindung, Erhaltungsnachweis und Grenzen: [Integrationsnachweis](../docs/maintenance/secure-development-assurance-integration.md), relativ zur Repository-Wurzel.
 
-*The optional fourteen-preset statistics pilot retains this thirteen-preset base: its existing twelve presets plus Secure Development Assurance v0.1.8, enabled at priority 15. Other profiles and global defaults stay unchanged. Published standalone GitHub repositories are the only product sources; installed copies are integrations, not competing sources. Status is read-only; a gate review requires explicit context-specific authority. Installation starts no reviews and grants no human approvals. This is not a C5 attestation, certification, or full readiness check; `Ready` is evidence-context-specific. The project baseline retains its own version. See the integration record relative to the repository root.*
+*The optional fourteen-preset statistics pilot retains this thirteen-preset base: its existing twelve presets plus Secure Development Assurance v0.1.10, enabled at priority 15. Other profiles and global defaults stay unchanged. Published standalone GitHub repositories are the only product sources; installed copies are integrations, not competing sources. Status is read-only; a gate review requires explicit context-specific authority. Installation starts no reviews and grants no human approvals. This is not a C5 attestation, certification, or full readiness check; `Ready` is evidence-context-specific. The project baseline retains its own version. See the integration record relative to the repository root.*
 
 ## Governance-Pilot und Liefergrenzen / Governance pilot and delivery boundaries
 
@@ -285,7 +285,7 @@ relativ zur Repository-Wurzel. Kein Home-Runtime-Sync und keine globale
 Default-Aenderung. Operative Profilzuordnung erst nach gepruefter Lieferung.
 
 This project's approved pilot branch opts into fourteen presets: the unchanged
-thirteen-preset base plus Project Statistics Governance v0.1.3 at priority 90.
+thirteen-preset base plus Project Statistics Governance v0.1.4 at priority 90.
 It provides reproducible project transparency, not learner ratings, quality
 scores or AI time-savings measurements. Existing statistics remain canonical;
 the future pilot context is separate and reference estimates remain off.
@@ -294,6 +294,16 @@ authority. See the integration record relative to the repository root.
 No Home Runtime sync or global default change; operational assignment follows
 reviewed delivery.
 <!-- project-statistics-pilot:end -->
+
+## Projektregeln für die Roadmap / Project roadmap rules
+
+**Mac-first · 2026-12-13** — Verbindlich ist macOS auf Apple Silicon mit .NET 11 und C# 15. Rider ist primär, VS Code optional. Windows, WSL2/Ubuntu und Linux sind optionale Kompatibilitätsprüfungen. Fehlende oder fehlgeschlagene Läufe dokumentieren. Sicherheits-, Integritäts- und Lieferkettenprüfungen bleiben unabhängig vom Runner Pflicht.
+
+*Require macOS on Apple Silicon with .NET 11 and C# 15. Prefer Rider. VS Code is optional. Windows, WSL2/Ubuntu and Linux compatibility checks are optional. Report missing or failed runs. Security, integrity and supply-chain checks remain mandatory on any runner.*
+
+Sprachadapter verwenden ausschließlich veröffentlichte, geprüfte NuGet-Versionen. TC2, TC4 und TC5 brauchen zusätzlich M1, M2 und M3. Bewahre vorhandene Vertrags-IDs und isolierte Aufrufzustände. Die Serie in requirements/intakes/series/ ist maßgeblich. requirements/roadmap.md erklärt die Übergaben. Die lokalen 14 Presets stehen in .specify/presets/.registry. Historische Installationsstände sind keine Upgrade-Anweisung.
+
+*Adapters use verified published NuGet pins only. TC2, TC4 and TC5 also require M1, M2 and M3. Preserve existing contract IDs and isolate calls. The series manifest governs order. See requirements/roadmap.md for handoffs. The local 14-preset inventory is in .specify/presets/.registry. Historical snapshots do not request upgrades.*
 
 ## Agentenvorlagen / Agent templates
 

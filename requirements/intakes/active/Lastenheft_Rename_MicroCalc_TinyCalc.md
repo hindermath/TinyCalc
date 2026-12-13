@@ -1,5 +1,48 @@
 <!-- intake-authoring:begin -->
-# Lastenheft: Umbenennung MicroCalc zu TinyCalc
+# TC1-02 · Projekte konsistent umbenennen / Rename projects consistently
+
+[Begriffe und Lieferbedingungen / Terms and delivery conditions](../../roadmap.md) · Formeln und Tabellen / Formulas and sheets
+
+Für Auszubildende ab Jahr 1 genügt eine einfache Rechnung. Der erste Schritt ist die Prüfung der Vorgänger. Die vorhandene Terminalanwendung ist Ausgangspunkt.
+Voraussetzung für die Umsetzung / Required before implementation: [A11Y_TUI](../active/Lastenheft_A11Y_TUI.md).
+
+*First-year learners need only basic arithmetic. Check predecessors first. Start from the existing terminal application.*
+
+## Auftrag und Grenzen / Scope and limits
+
+**TC1-02-FR** · Die Solution heißt noch MicroCalc.sln. Aktualisiere Verweise, Tests, Debugprofile und Dokumentation gemeinsam und erhalte historische Dateiformate.
+
+*The solution is still MicroCalc.sln. Update references, tests, debug profiles and documentation together while preserving historical formats.*
+
+Ausgenommen sind weitere Arbeiten am Thema „Dateimigration“. / *Excluded here: File migration.*
+
+## Übung und Abnahme / Exercise and acceptance
+
+**TC1-02-AC** · Öffne eine alte Testdatei nach Umbenennung. Werte bleiben gleich. Prüfe den neuen Lösungsnamen in Rider und in den Befehlen.
+
+*Open an old fixture after renaming. Values stay the same. Check the new solution name in Rider and commands.*
+
+```mermaid
+flowchart LR
+  P["TC1-01"] --> S["Projekte konsistent umbenennen / Rename projects consistently"]
+  S --> T["TC1-02-AC · Vergleich / Check"]
+```
+
+Nach den oben genannten Voraussetzungen folgt „Projekte konsistent umbenennen“. Vergleiche anschließend Soll und Ist in TC1-02-AC und halte Abweichungen offen.
+
+*Once the listed prerequisites hold, complete “Rename projects consistently”. Compare expected and actual results in TC1-02-AC and keep differences open.*
+
+## Nachweis / Evidence
+
+**Mac-first · 2026-12-13** — Verbindlich ist macOS auf Apple Silicon mit .NET 11 und C# 15. Rider ist primär, VS Code optional. Windows, WSL2/Ubuntu und Linux sind optionale Kompatibilitätsprüfungen. Fehlende oder fehlgeschlagene Läufe dokumentieren. Sicherheits-, Integritäts- und Lieferkettenprüfungen bleiben unabhängig vom Runner Pflicht.
+
+*Require macOS on Apple Silicon with .NET 11 and C# 15. Prefer Rider. VS Code is optional. Windows, WSL2/Ubuntu and Linux compatibility checks are optional. Report missing or failed runs. Security, integrity and supply-chain checks remain mandatory on any runner.*
+
+Liefere den betroffenen Entwurf, Testfälle und eine zweisprachige Erklärung mit Revision, Eingabe, Soll, Ist und Grenze des Nachweises. Prüfe fehlerhafte Eingaben und Abbruch ohne Datenverlust. Keine privaten Daten in Beispielen oder Protokollen. Nutze den [Prüfrahmen](../../consolidation.md) einschließlich Sicherheits- und Barrierefreiheitsregeln. Das Manifest entscheidet über den Status.
+
+*Deliver the affected design, tests and a bilingual explanation with revision, input, expected and actual results and evidence limits. Check invalid input and cancellation without data loss. Keep private data out of examples and logs. Apply the linked security and accessibility checks. The manifest determines status.*
+
+## Fortgeltende Details / Retained details
 
 ## Lesehilfe und Workflow / Reading Guide and Workflow
 
@@ -203,7 +246,7 @@ archives, repository location, packages, or dependencies.*
 - **R-RN-TC-08:** Der vollständige aktive Produktvertrag einschließlich
   Funktionsmatrix aus `Lastenheft_TUI-Funktionsabnahme-und-Regressionsvertrag.md` und A11Y-Gates aus `Lastenheft_A11Y_TUI.md` besteht nach dem
   Rename auf demselben Commit.
-- **R-RN-TC-09:** Linux-/Windows-CI, macOS-PTY/VoiceOver sowie
+- **R-RN-TC-09:** macOS-PTY/VoiceOver sowie
   DocFX/axe/lynx bestehen gemäß `ReleaseCloseout`-Matrix.
 - **R-RN-TC-10:** Öffentliche XML-Dokumentation, API-Links und generierte
   DocFX-Seiten enthalten keine gebrochenen Namespace- oder Assembly-Verweise.
@@ -218,7 +261,7 @@ changes, historical preservation, JSON compatibility, complete regression,
 cross-platform A11Y, documentation integrity, drift scanning, and
 version-neutral dependency handling.*
 
-Die Funktionsmatrix ist durch [TUI-Funktionsabnahme und Regressionsvertrag](Lastenheft_TUI-Funktionsabnahme-und-Regressionsvertrag.md)
+Die Funktionsmatrix ist durch [TUI-Funktionsabnahme und Regressionsvertrag](../archive/Lastenheft_TUI-Funktionsabnahme-und-Regressionsvertrag.md)
 gebunden; die Barrierefreiheits-Gates durch [A11Y TUI](Lastenheft_A11Y_TUI.md).
 Diese fachlichen Intake-Namen bleiben verbindlich, auch wenn spaeter andere
 Feature-Nummern vergeben werden. Feature 004 (RL-SE) und Feature 005 (GSDB)
@@ -255,7 +298,7 @@ supply-chain evidence, explicit N/A decisions, and accessible bilingual text.*
   JSON-Inkompatibilität, überschriebenes historisches Material und
   abgeschwächte Tests.
 - Evidenz umfasst Vorher-/Nachher-Inventar, Klassifikationsmatrix,
-  Allowlist-Scan, Build/Test/Smoke, Produktvertrag, Linux-/Windows-CI,
+  Allowlist-Scan, Build/Test/Smoke, Produktvertrag, macOS-Build,
   macOS-PTY/VoiceOver und DocFX/axe/lynx.
 - Die exakten Dateizahlen werden erst aus dem Ausführungscommit gewonnen und
   als Evidenz gebunden; keine Zahl in diesem Intake gilt als zeitlos.
@@ -292,7 +335,7 @@ statistics.*
   bestehen über die neuen Pfade.
 - **AK-RN-TC-06:** Alle bisherigen Vertrags- und A11Y-IDs bestehen auf dem
   Rename-Commit.
-- **AK-RN-TC-07:** Linux-/Windows-CI, macOS-PTY/VoiceOver und
+- **AK-RN-TC-07:** macOS-PTY/VoiceOver und
   DocFX/axe/lynx bestehen auf demselben Commit.
 - **AK-RN-TC-08:** Die migrierte Hilfe besitzt den neuen Pfad; alle aktiven
   Links, XML-Verweise und DocFX-Navigationen sind gültig.
@@ -357,7 +400,7 @@ URL change, upgrades or repeated functional/A11Y implementation.
 - R-RN-TC-06: No global historical replacement; retained old names outside active surfaces have justified allowlist entries.
 - R-RN-TC-07: Pre-rename JSON loads/saves with identical meaning.
 - R-RN-TC-08: Full preceding function matrix and A11Y gates pass on that same rename commit.
-- R-RN-TC-09: Linux/Windows, macOS PTY/VoiceOver and DocFX/axe/lynx satisfy ReleaseCloseout.
+- R-RN-TC-09: macOS PTY/VoiceOver and DocFX/axe/lynx satisfy ReleaseCloseout.
 - R-RN-TC-10: Public XML/API/generated DocFX has no broken namespace/assembly reference.
 - R-RN-TC-11: Final drift scan blocks unallowlisted active old names, missing new paths and broken references.
 - R-RN-TC-12: Resolve exact dependencies from current pins; perform no upgrade.
@@ -374,7 +417,7 @@ RL-SE/GSDB are governance, not function/A11Y acceptance. Risks: stale inventory,
 broken references/mixed assemblies/DocFX/JSON, overwritten history/weakened tests.
 Artifacts/evidence: renamed identities/help; before/after inventory, classification,
 allowlist; references/CI/scripts/XML/DocFX/README/help/agent updates; JSON/build/
-test/smoke/product/Linux/Windows/PTY/VoiceOver/axe/lynx; SBOM/SLSA/security/statistics.
+test/smoke/product/PTY/VoiceOver/axe/lynx; SBOM/SLSA/security/statistics.
 Exact counts come from the execution commit, never a timeless intake count.
 
 ### English: acceptance and decisions
@@ -385,7 +428,7 @@ Exact counts come from the execution commit, never a timeless intake count.
 - AK-RN-TC-04: Existing .mcalc.json fixtures retain identical before/after meaning.
 - AK-RN-TC-05: Restore/Release build/full tests/smoke pass through new paths.
 - AK-RN-TC-06: All old product/A11Y IDs pass on rename commit.
-- AK-RN-TC-07: Linux/Windows, macOS PTY/VoiceOver and DocFX/axe/lynx pass on one commit.
+- AK-RN-TC-07: macOS PTY/VoiceOver and DocFX/axe/lynx pass on one commit.
 - AK-RN-TC-08: New help path and all active links/XML/navigation are valid.
 - AK-RN-TC-09: A deliberately restored active old name is detected and blocks.
 
@@ -396,21 +439,22 @@ Autonomous stops without acceptance/live inventory/classification/allowlist.
 Delivery stays LocalImplementation: this intake grants no commit/push/PR/merge/
 bypass/follow-up permission to the future rename feature.
 
-
 <!-- intake-authoring:prompts -->
-## Ausführbare Spec-Kit-Prompts / Copy-Ready Spec Kit Prompts
+## Getrennte Folgeaufträge / Separate follow-up requests
+
+Spec Kit führt von der Anforderung zur Spezifikation. Wähle erst nach Prüfung der Reihenfolge und eigenem Auftrag eine Alternative. Specify beschreibt das Feature. Autonomous bearbeitet genau dieses Feature lokal.
+
+*Spec Kit turns a requirement into a specification. Check order and obtain a separate request before choosing. Specify describes the feature. Autonomous handles that single feature locally.*
 
 ### Specify
-
 <!-- spec-kit-command-id: speckit.specify -->
 ```text
-$speckit-specify Nutze requirements/intakes/active/Lastenheft_Rename_MicroCalc_TinyCalc.md als verbindliches Intake. Erstelle oder aktualisiere ausschließlich die passende Feature-Spezifikation. Erzeuge das Live-Inventar zur Ausführungszeit und bewahre die Reihenfolge Funktionsabnahme -> A11Y -> Rename, historische Allowlist, JSON-Kompatibilität, atomaren Solution-/Projekt-/Assembly-/Namespace-Rename, vollständigen Produktvertrag, ReleaseCloseout-Matrix sowie Security-, A11Y-, Plattform-, Dokumentations- und Evidenzgrenzen. Implementiere nichts; committe und pushe nicht; erstelle oder merge keinen Pull Request und starte kein Folgefeature.
+$speckit-specify Verwende requirements/intakes/active/Lastenheft_Rename_MicroCalc_TinyCalc.md und alle zugehörigen Voraussetzungen. Nur Spezifikation. Keine Implementierung, Commits oder Remote-Aktionen.
 ```
 
 ### Autonomous
-
 <!-- spec-kit-command-id: speckit.autonomous -->
 ```text
-$speckit-autonomous Führe genau einen vollständigen autonomen Spec-Kit-Lauf mit requirements/intakes/active/Lastenheft_Rename_MicroCalc_TinyCalc.md als verbindlichem Intake aus. Delivery Mode: LocalImplementation. Stoppe vor Änderungen, solange Funktions- und A11Y-Abnahme oder das Live-Inventar mit Disposition und historischer Allowlist fehlen. Bewahre JSON-Kompatibilität, atomaren Rename, vollständigen Produktvertrag, Linux-/Windows-, macOS-PTY-/VoiceOver-, DocFX/axe/lynx-, Security-, Dokumentations- und Evidenzgrenzen. Nicht pushen, keinen Pull Request erstellen oder mergen, keinen Bypass nutzen, keine Secrets offenlegen und kein Folgefeature starten.
+$speckit-autonomous Bearbeite genau requirements/intakes/active/Lastenheft_Rename_MicroCalc_TinyCalc.md im Modus LocalImplementation unter Beachtung aller Abhängigkeiten und Abnahmeregeln. Keine Veröffentlichung, Remote-Aktion, Umgehung, Geheimnisse oder Folgefeatures.
 ```
 <!-- intake-authoring:end -->

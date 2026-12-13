@@ -1,0 +1,222 @@
+{
+  "schemaVersion": "2.0",
+  "documentType": "IntakeReceipt",
+  "receiptId": "1afaf501-033c-4292-90ac-e87715a41a16",
+  "intakeId": "5f813415-ee1c-42dd-bb0c-7706459d54e9",
+  "generator": {
+    "preset": "intake-authoring-governance",
+    "version": "0.3.14"
+  },
+  "createdAt": "2026-11-30T21:23:13Z",
+  "operation": {
+    "operationId": "7893eb63-d4b5-46cf-9342-c0687a0af569",
+    "type": "Update",
+    "authorityEvidence": "Thorsten explicitly approved PLEASE IMPLEMENT THIS PLAN: renew all 13 receipt lineages and six assessed source bindings, preserve every intake identity, target byte, historical acceptance, series order/status, 13 targets/4 roots/9 dependencies; validate transactionally, supersede the review, perform separate Series review and Feature 007 Analyze. Local governance only: no product implementation, package/build/test/restore, commit, push or PR. Exclude sheet.mcalc.json."
+  },
+  "status": "ReadyForReview",
+  "target": {
+    "path": "requirements/intakes/active/Lastenheft_Formelkopie-und-Tabellenoperationen_V1.md",
+    "normalizedSha256": "7890c8e1358e002044b352adc94fcbe2a104f38e5fc1504f6919830de03d2fb4"
+  },
+  "sources": [
+    {
+      "sourceId": "SRC001",
+      "order": 1,
+      "kind": "File",
+      "label": "First binding source: byte-identical immediate predecessor intake / Bytegleicher unmittelbarer Intake-Vorgaenger",
+      "location": "Repository",
+      "path": "requirements/intakes/history/20261130-receipt-lineage-repair/Lastenheft_Formelkopie-und-Tabellenoperationen_V1.md",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "7890c8e1358e002044b352adc94fcbe2a104f38e5fc1504f6919830de03d2fb4",
+      "gitBlob": "N/A",
+      "proofBoundary": "Strict UTF-8 normalized SHA-256; byte-preserved historical input, no product acceptance / Byteerhaltener historischer Eingang, keine Produktabnahme."
+    },
+    {
+      "sourceId": "SRC002",
+      "order": 2,
+      "kind": "File",
+      "label": "Frozen predecessor receipt retains complete historical provenance / Eingefrorenes Vorgaenger-Receipt bewahrt Herkunft",
+      "location": "Repository",
+      "path": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/predecessors/formelkopie-und-tabellenoperationen-v1.json",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "9171d97bd88c430b0aa2a7635116a573c458c9eea006967d9b73ac8bc294de17",
+      "gitBlob": "N/A",
+      "proofBoundary": "Strict UTF-8 normalized SHA-256; byte-preserved historical input, no product acceptance / Byteerhaltener historischer Eingang, keine Produktabnahme."
+    },
+    {
+      "finalUrl": "N/A",
+      "label": "First binding source: unchanged predecessor intake",
+      "normalizedSha256": "3bf64c36fde0c6e109f3e331d2595a06232deb275b3a8eb65a5136e0fd27aec8",
+      "kind": "File",
+      "retrievedAt": "N/A",
+      "redirectChain": [],
+      "path": "requirements/intakes/history/20261004-language-repair/Lastenheft_Formelkopie-und-Tabellenoperationen_V1.md",
+      "contentType": "N/A",
+      "lastModified": "N/A",
+      "location": "Repository",
+      "sourceId": "SRC003",
+      "httpStatus": "N/A",
+      "order": 3,
+      "gitBlob": "N/A",
+      "requestedUrl": "N/A",
+      "rawSha256": "N/A",
+      "proofBoundary": "Repository file; strict UTF-8 normalized SHA-256; archive preserves predecessor bytes",
+      "contentLength": "N/A",
+      "etag": "N/A"
+    },
+    {
+      "finalUrl": "N/A",
+      "label": "Archived prior receipt preserves the full original ordered source inventory",
+      "normalizedSha256": "c53e84690282b7b342f0297dd14ffaa21970edfa0c60286135e78ca62eb9e3a6",
+      "kind": "File",
+      "retrievedAt": "N/A",
+      "redirectChain": [],
+      "path": "specs/intake-authoring-receipts/history/formelkopie-und-tabellenoperationen-v1.20261004-language-repair.json",
+      "contentType": "N/A",
+      "lastModified": "N/A",
+      "location": "Repository",
+      "sourceId": "SRC004",
+      "httpStatus": "N/A",
+      "order": 4,
+      "gitBlob": "N/A",
+      "requestedUrl": "N/A",
+      "rawSha256": "N/A",
+      "proofBoundary": "Repository file; strict UTF-8 normalized SHA-256; archive preserves predecessor bytes",
+      "contentLength": "N/A",
+      "etag": "N/A"
+    },
+    {
+      "finalUrl": "N/A",
+      "label": "Binding six-finding review and approved repair boundary",
+      "normalizedSha256": "f76344f4e2c16654362670ee4c8747438d6280ebb39e0dc5616cac194a685c3f",
+      "kind": "File",
+      "retrievedAt": "N/A",
+      "redirectChain": [],
+      "path": "requirements/intakes/series-archive/tinycalc-delivery/20261004-language-repair/intake-review-result.json",
+      "contentType": "N/A",
+      "lastModified": "N/A",
+      "location": "Repository",
+      "sourceId": "SRC005",
+      "httpStatus": "N/A",
+      "order": 5,
+      "gitBlob": "N/A",
+      "requestedUrl": "N/A",
+      "rawSha256": "N/A",
+      "proofBoundary": "Repository file; strict UTF-8 normalized SHA-256; archive preserves predecessor bytes",
+      "contentLength": "N/A",
+      "etag": "N/A"
+    },
+    {
+      "finalUrl": "N/A",
+      "label": "Explicit current approval",
+      "normalizedSha256": "408ec0967f777b7bf13d4a28181edef9b8ea95eedf19b9216d07af21a4360041",
+      "kind": "Inline",
+      "retrievedAt": "N/A",
+      "redirectChain": [],
+      "path": "N/A",
+      "contentType": "N/A",
+      "lastModified": "N/A",
+      "location": "SnapshotOnly",
+      "sourceId": "SRC006",
+      "httpStatus": "N/A",
+      "order": 6,
+      "gitBlob": "N/A",
+      "requestedUrl": "N/A",
+      "rawSha256": "N/A",
+      "proofBoundary": "Exact authority text retained in operation.authorityEvidence and updateAuthorityEvidence",
+      "contentLength": "N/A",
+      "etag": "N/A"
+    }
+  ],
+  "profile": "level2-lastenheft",
+  "languagePolicy": "GermanFirstEnglishSecond",
+  "decisions": [
+    {
+      "id": "IAD001",
+      "status": "Answered",
+      "question": "Does the worksheet remain fixed?",
+      "answer": "Yes. Version 1 retains the seven-column by twenty-one-row grid.",
+      "evidence": "Explicit user decision."
+    },
+    {
+      "id": "IAD002",
+      "status": "Answered",
+      "question": "How are references handled?",
+      "answer": "Relative references, ranges, built-in functions, and PL0 arguments are adjusted structurally.",
+      "evidence": "Approved intake scope."
+    },
+    {
+      "id": "IAD003",
+      "status": "Answered",
+      "question": "What happens to deleted targets?",
+      "answer": "They become a visible and persistent REF error.",
+      "evidence": "Explicit user decision."
+    },
+    {
+      "id": "IAD004",
+      "status": "Answered",
+      "question": "Where is the feature ordered?",
+      "answer": "It is a hard successor to completed legacy compatibility.",
+      "evidence": "Explicit user decision."
+    },
+    {
+      "id": "IAD005",
+      "status": "Answered",
+      "question": "What moves, and how are overlapping copies evaluated?",
+      "answer": "The complete persistent cell record moves; derived states are revalidated, and every overlapping copy is planned from one immutable original source snapshot without cascading.",
+      "evidence": "Explicit whole-cell selection and approved fail-safe copy decision."
+    }
+  ],
+  "openDecisionIds": [],
+  "questionCount": 5,
+  "agentSurface": {
+    "specifyCanonicalId": "speckit.specify",
+    "specifyInvocation": "$speckit-specify",
+    "autonomousCanonicalId": "speckit.autonomous",
+    "autonomousInvocation": "$speckit-autonomous"
+  },
+  "deliveryAuthority": "LocalImplementation",
+  "authorityEvidence": "LocalImplementation boundary only; this repair grants no product execution, commit, push, PR, merge or follow-on feature authority.",
+  "promptState": "Enabled",
+  "provenanceMode": "Supersession",
+  "supersedes": {
+    "targetNormalizedSha256": "7890c8e1358e002044b352adc94fcbe2a104f38e5fc1504f6919830de03d2fb4",
+    "archiveTargetPath": "requirements/intakes/history/20261130-receipt-lineage-repair/Lastenheft_Formelkopie-und-Tabellenoperationen_V1.md",
+    "receiptPath": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/predecessors/formelkopie-und-tabellenoperationen-v1.json",
+    "archiveReceiptPath": "specs/intake-authoring-receipts/history/formelkopie-und-tabellenoperationen-v1.20261130-receipt-lineage-repair.json",
+    "receiptNormalizedSha256": "9171d97bd88c430b0aa2a7635116a573c458c9eea006967d9b73ac8bc294de17"
+  },
+  "legacyAdoption": {
+    "priorTargetNormalizedSha256": "N/A",
+    "priorGitBlob": "N/A",
+    "evidenceType": "N/A"
+  },
+  "updateAuthorized": true,
+  "updateAuthorityEvidence": "Thorsten explicitly approved PLEASE IMPLEMENT THIS PLAN: renew all 13 receipt lineages and six assessed source bindings, preserve every intake identity, target byte, historical acceptance, series order/status, 13 targets/4 roots/9 dependencies; validate transactionally, supersede the review, perform separate Series review and Feature 007 Analyze. Local governance only: no product implementation, package/build/test/restore, commit, push or PR. Exclude sheet.mcalc.json.",
+  "series": {
+    "seriesId": "5b4523b4-d946-4091-9cbc-11825af94332",
+    "manifestPath": "requirements/intakes/series/tinycalc-delivery/manifest.json",
+    "order": 10,
+    "role": "OrderedMember",
+    "supersedesIntakeIds": []
+  },
+  "nextAction": "$speckit-intake-review requirements/intakes/active/Lastenheft_Formelkopie-und-Tabellenoperationen_V1.md"
+}

@@ -1,5 +1,48 @@
 <!-- intake-authoring:begin -->
-# Lastenheft: Formelkopie und Tabellenoperationen Version 1
+# TC3-14 · Bezüge korrekt verschieben / Move references correctly
+
+[Begriffe und Lieferbedingungen / Terms and delivery conditions](../../roadmap.md) · Formeln und Tabellen / Formulas and sheets
+
+Für Auszubildende ab Jahr 1 genügt eine einfache Rechnung. Der erste Schritt ist die Prüfung der Vorgänger. Zellen speichern double-Werte. Sprachadapter schützen die Tabelle vor fremdem Programmzustand.
+Voraussetzung für die Umsetzung / Required before implementation: [Legacy-Kompatibilitaet_V1](../active/Lastenheft_Legacy-Kompatibilitaet_V1.md).
+
+*First-year learners need only basic arithmetic. Check predecessors first. Cells hold double values. Language adapters isolate the sheet from program state.*
+
+## Auftrag und Grenzen / Scope and limits
+
+**TC3-14-FR** · Passe beim Kopieren relative Argumentbezüge an und erhalte qualifizierte Funktionsnamen. Nutze dieselbe Regel später für RPN.
+
+*Adjust relative argument references on copy and preserve qualified function names. Reuse this rule later for RPN.*
+
+Ausgenommen sind weitere Arbeiten am Thema „RPN-Laufzeit“. / *Excluded here: RPN runtime.*
+
+## Übung und Abnahme / Exercise and acceptance
+
+**TC3-14-AC** · Eine Zeile tiefer wird PL0.F(A1) zu PL0.F(A2). Ein ungültiges Ziel hinterlässt keine Teilkopie.
+
+*One row down PL0.F(A1) becomes PL0.F(A2). An invalid destination leaves no partial copy.*
+
+```mermaid
+flowchart LR
+  P["TC3-13"] --> S["Bezüge korrekt verschieben / Move references correctly"]
+  S --> T["TC3-14-AC · Vergleich / Check"]
+```
+
+Nach den oben genannten Voraussetzungen folgt „Bezüge korrekt verschieben“. Vergleiche anschließend Soll und Ist in TC3-14-AC und halte Abweichungen offen.
+
+*Once the listed prerequisites hold, complete “Move references correctly”. Compare expected and actual results in TC3-14-AC and keep differences open.*
+
+## Nachweis / Evidence
+
+**Mac-first · 2026-12-13** — Verbindlich ist macOS auf Apple Silicon mit .NET 11 und C# 15. Rider ist primär, VS Code optional. Windows, WSL2/Ubuntu und Linux sind optionale Kompatibilitätsprüfungen. Fehlende oder fehlgeschlagene Läufe dokumentieren. Sicherheits-, Integritäts- und Lieferkettenprüfungen bleiben unabhängig vom Runner Pflicht.
+
+*Require macOS on Apple Silicon with .NET 11 and C# 15. Prefer Rider. VS Code is optional. Windows, WSL2/Ubuntu and Linux compatibility checks are optional. Report missing or failed runs. Security, integrity and supply-chain checks remain mandatory on any runner.*
+
+Liefere den betroffenen Entwurf, Testfälle und eine zweisprachige Erklärung mit Revision, Eingabe, Soll, Ist und Grenze des Nachweises. Prüfe fehlerhafte Eingaben und Abbruch ohne Datenverlust. Keine privaten Daten in Beispielen oder Protokollen. Nutze den [Prüfrahmen](../../consolidation.md) einschließlich Sicherheits- und Barrierefreiheitsregeln. Das Manifest entscheidet über den Status.
+
+*Deliver the affected design, tests and a bilingual explanation with revision, input, expected and actual results and evidence limits. Check invalid input and cancellation without data loss. Keep private data out of examples and logs. Apply the linked security and accessibility checks. The manifest determines status.*
+
+## Fortgeltende Details / Retained details
 
 ## Lesehilfe und Workflow / Reading Guide and Workflow
 
@@ -232,7 +275,7 @@ defaults, secure C#/.NET, and accessible bilingual interaction are mandatory.*
 - Testfälle umfassen erste, mittlere und letzte Zeile/Spalte, Einzel- und
   Bereichsbezüge, verschachtelte Funktionen, PL/0-Aufrufe, leere und belegte
   Ränder, Abbruch, JSON-Rundreise und `#REF!`.
-- Vollständige Linux-/Windows-, macOS-PTY-, VoiceOver-, DocFX/axe/lynx- und
+- Vollständige macOS-PTY-, VoiceOver-, DocFX/axe/lynx- und
   Security-Gates sind erforderlich.
 
 *The feature depends on completed legacy compatibility and requires boundary,
@@ -349,7 +392,7 @@ are justified N/A. UI preview/confirm/errors meet WCAG AA/DE-first/EN-second.
 Hard predecessor complete Legacy includes PL/0/import contract. Risks: off-by-one,
 corrupted references, silent loss/partial mutations/stale AutoCalc. Test first/
 middle/last axes, single/range/nested/PL0, empty/occupied edges, cancel/JSON/REF.
-Full Linux/Windows/macOS PTY/VoiceOver/DocFX/axe/lynx/security gates required.
+Full macOS PTY/VoiceOver/DocFX/axe/lynx/security gates required.
 Artifacts: Core AST rewriter/immutable plan, atomic copy/shifts/loss preview,
 persistent REF/backward-compatible JSON, SHEET-* plus old tests/unit/integration/
 file/PTY/A11Y, help/API/security/statistics.
@@ -371,21 +414,22 @@ Specify only prepares matching spec; separately requested Autonomous stops
 without full Legacy. Delivery stays LocalImplementation with no remote/bypass/
 secrets/follow-up authority on that feature from this maintenance delivery.
 
-
 <!-- intake-authoring:prompts -->
-## Ausführbare Spec-Kit-Prompts / Copy-Ready Spec Kit Prompts
+## Getrennte Folgeaufträge / Separate follow-up requests
+
+Spec Kit führt von der Anforderung zur Spezifikation. Wähle erst nach Prüfung der Reihenfolge und eigenem Auftrag eine Alternative. Specify beschreibt das Feature. Autonomous bearbeitet genau dieses Feature lokal.
+
+*Spec Kit turns a requirement into a specification. Check order and obtain a separate request before choosing. Specify describes the feature. Autonomous handles that single feature locally.*
 
 ### Specify
-
 <!-- spec-kit-command-id: speckit.specify -->
 ```text
-$speckit-specify Nutze requirements/intakes/active/Lastenheft_Formelkopie-und-Tabellenoperationen_V1.md als verbindliches Intake. Erstelle oder aktualisiere ausschließlich die passende Feature-Spezifikation. Bewahre das feste 7x21-Raster, Snapshot-basierte überlappende Formelkopie, AST-basierte relative Referenzen einschließlich PL0-Aufrufen, Ziel-Formatierung bei Kopie, vollständige Zellrecords bei struktureller Verschiebung, atomare Vorschau/Bestätigung, sichtbares #REF! sowie Security-, A11Y-, Dokumentations- und Evidenzgrenzen. Implementiere nichts; committe und pushe nicht; erstelle oder merge keinen Pull Request und starte kein Folgefeature.
+$speckit-specify Verwende requirements/intakes/active/Lastenheft_Formelkopie-und-Tabellenoperationen_V1.md und alle zugehörigen Voraussetzungen. Nur Spezifikation. Keine Implementierung, Commits oder Remote-Aktionen.
 ```
 
 ### Autonomous
-
 <!-- spec-kit-command-id: speckit.autonomous -->
 ```text
-$speckit-autonomous Führe genau einen vollständigen autonomen Spec-Kit-Lauf mit requirements/intakes/active/Lastenheft_Formelkopie-und-Tabellenoperationen_V1.md als verbindlichem Intake aus. Delivery Mode: LocalImplementation. Stoppe vor Änderungen, solange die Legacy-Kompatibilität nicht vollständig abgeschlossen ist. Bewahre das feste Raster, unveränderliche Quell-Snapshots, AST-basierte Referenzanpassung, vollständige Zellrecords bei Verschiebungen, atomare Operationen, explizites #REF!, Ziel-Formatierung bei Kopie, vollständige Regression sowie Security-, A11Y-, Plattform-, Dokumentations- und Evidenzgrenzen. Nicht pushen, keinen Pull Request erstellen oder mergen, keinen Bypass nutzen, keine Secrets offenlegen und kein Folgefeature starten.
+$speckit-autonomous Bearbeite genau requirements/intakes/active/Lastenheft_Formelkopie-und-Tabellenoperationen_V1.md im Modus LocalImplementation unter Beachtung aller Abhängigkeiten und Abnahmeregeln. Keine Veröffentlichung, Remote-Aktion, Umgehung, Geheimnisse oder Folgefeatures.
 ```
 <!-- intake-authoring:end -->

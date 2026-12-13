@@ -1,31 +1,31 @@
 {
   "schemaVersion": "2.0",
   "documentType": "IntakeReceipt",
-  "receiptId": "cea1bf64-08a2-4355-b414-00ee9ce8ab3b",
+  "receiptId": "531dd478-4867-4106-9054-3be0bad2b675",
   "intakeId": "beb93d96-c7eb-4a45-b87b-fe1c6ebd51c0",
   "generator": {
-    "version": "0.3.14",
-    "preset": "intake-authoring-governance"
+    "preset": "intake-authoring-governance",
+    "version": "0.3.14"
   },
-  "createdAt": "2026-11-30T21:23:13Z",
+  "createdAt": "2026-12-12T23:50:54Z",
   "operation": {
-    "operationId": "7893eb63-d4b5-46cf-9342-c0687a0af569",
+    "operationId": "e1401cdc-4c7b-4c03-8e76-ec08235608e3",
     "type": "Update",
-    "authorityEvidence": "Thorsten explicitly approved PLEASE IMPLEMENT THIS PLAN: renew all 13 receipt lineages and six assessed source bindings, preserve every intake identity, target byte, historical acceptance, series order/status, 13 targets/4 roots/9 dependencies; validate transactionally, supersede the review, perform separate Series review and Feature 007 Analyze. Local governance only: no product implementation, package/build/test/restore, commit, push or PR. Exclude sheet.mcalc.json."
+    "authorityEvidence": "Approved consolidation plan 2026-12-13, sections 5, 9 and 15. Requirements only. No product execution or release."
   },
   "status": "ReadyForReview",
   "target": {
     "path": "requirements/intakes/active/Lastenheft_A11Y_TUI.md",
-    "normalizedSha256": "7fec8e9dea123fdeb0753119d06c18a8389a24645a541d3b60413166bbcbd6e2"
+    "normalizedSha256": "71460e8a30d2b32f6aeb4390485fdac18e461dee6a7e44ecaad76ab20073e496"
   },
   "sources": [
     {
       "sourceId": "SRC001",
       "order": 1,
       "kind": "File",
-      "label": "First binding source: byte-identical immediate predecessor intake / Bytegleicher unmittelbarer Intake-Vorgaenger",
+      "label": "Preserved predecessor",
       "location": "Repository",
-      "path": "requirements/intakes/history/20261130-receipt-lineage-repair/Lastenheft_A11Y_TUI.md",
+      "path": "requirements/intakes/history/20261213-roadmap/Lastenheft_A11Y_TUI.md",
       "requestedUrl": "N/A",
       "finalUrl": "N/A",
       "retrievedAt": "N/A",
@@ -38,15 +38,15 @@
       "rawSha256": "N/A",
       "normalizedSha256": "7fec8e9dea123fdeb0753119d06c18a8389a24645a541d3b60413166bbcbd6e2",
       "gitBlob": "N/A",
-      "proofBoundary": "Strict UTF-8 normalized SHA-256; byte-preserved historical input, no product acceptance / Byteerhaltener historischer Eingang, keine Produktabnahme."
+      "proofBoundary": "Repository snapshot"
     },
     {
       "sourceId": "SRC002",
       "order": 2,
       "kind": "File",
-      "label": "Frozen predecessor receipt retains complete historical provenance / Eingefrorenes Vorgaenger-Receipt bewahrt Herkunft",
+      "label": "Approved scope and handoffs",
       "location": "Repository",
-      "path": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/predecessors/a11y-tui.json",
+      "path": "requirements/roadmap.md",
       "requestedUrl": "N/A",
       "finalUrl": "N/A",
       "retrievedAt": "N/A",
@@ -57,93 +57,9 @@
       "lastModified": "N/A",
       "redirectChain": [],
       "rawSha256": "N/A",
-      "normalizedSha256": "3b435e4494c4ea5d33ff4a3a6eae7e697a0e6e5aa15748760bb9f908a66dd5f9",
+      "normalizedSha256": "9d3fae45822e195360105bc36a788591fb469c1b771c39d6750064a72d19b1da",
       "gitBlob": "N/A",
-      "proofBoundary": "Strict UTF-8 normalized SHA-256; byte-preserved historical input, no product acceptance / Byteerhaltener historischer Eingang, keine Produktabnahme."
-    },
-    {
-      "etag": "N/A",
-      "lastModified": "N/A",
-      "contentType": "N/A",
-      "redirectChain": [],
-      "kind": "File",
-      "requestedUrl": "N/A",
-      "contentLength": "N/A",
-      "httpStatus": "N/A",
-      "path": "requirements/intakes/history/20261004-language-repair/Lastenheft_A11Y_TUI.md",
-      "order": 3,
-      "label": "First binding source: unchanged predecessor intake",
-      "finalUrl": "N/A",
-      "sourceId": "SRC003",
-      "gitBlob": "N/A",
-      "normalizedSha256": "820e10c7229720fbda87360b9ee1abf6ac907aa2b27a1d9dc42bfa7b110a2a01",
-      "retrievedAt": "N/A",
-      "rawSha256": "N/A",
-      "location": "Repository",
-      "proofBoundary": "Repository file; strict UTF-8 normalized SHA-256; archive preserves predecessor bytes"
-    },
-    {
-      "etag": "N/A",
-      "lastModified": "N/A",
-      "contentType": "N/A",
-      "redirectChain": [],
-      "kind": "File",
-      "requestedUrl": "N/A",
-      "contentLength": "N/A",
-      "httpStatus": "N/A",
-      "path": "specs/intake-authoring-receipts/history/a11y-tui.20261004-language-repair.json",
-      "order": 4,
-      "label": "Archived prior receipt preserves the full original ordered source inventory",
-      "finalUrl": "N/A",
-      "sourceId": "SRC004",
-      "gitBlob": "N/A",
-      "normalizedSha256": "6a2892453458fcd2bc82703d540e7d69115c9bf5fb08522a14716e25458d592e",
-      "retrievedAt": "N/A",
-      "rawSha256": "N/A",
-      "location": "Repository",
-      "proofBoundary": "Repository file; strict UTF-8 normalized SHA-256; archive preserves predecessor bytes"
-    },
-    {
-      "etag": "N/A",
-      "lastModified": "N/A",
-      "contentType": "N/A",
-      "redirectChain": [],
-      "kind": "File",
-      "requestedUrl": "N/A",
-      "contentLength": "N/A",
-      "httpStatus": "N/A",
-      "path": "requirements/intakes/series-archive/tinycalc-delivery/20261004-language-repair/intake-review-result.json",
-      "order": 5,
-      "label": "Binding six-finding review and approved repair boundary",
-      "finalUrl": "N/A",
-      "sourceId": "SRC005",
-      "gitBlob": "N/A",
-      "normalizedSha256": "f76344f4e2c16654362670ee4c8747438d6280ebb39e0dc5616cac194a685c3f",
-      "retrievedAt": "N/A",
-      "rawSha256": "N/A",
-      "location": "Repository",
-      "proofBoundary": "Repository file; strict UTF-8 normalized SHA-256; archive preserves predecessor bytes"
-    },
-    {
-      "etag": "N/A",
-      "lastModified": "N/A",
-      "contentType": "N/A",
-      "redirectChain": [],
-      "kind": "Inline",
-      "requestedUrl": "N/A",
-      "contentLength": "N/A",
-      "httpStatus": "N/A",
-      "path": "N/A",
-      "order": 6,
-      "label": "Explicit current approval",
-      "finalUrl": "N/A",
-      "sourceId": "SRC006",
-      "gitBlob": "N/A",
-      "normalizedSha256": "408ec0967f777b7bf13d4a28181edef9b8ea95eedf19b9216d07af21a4360041",
-      "retrievedAt": "N/A",
-      "rawSha256": "N/A",
-      "location": "SnapshotOnly",
-      "proofBoundary": "Exact authority text retained in operation.authorityEvidence and updateAuthorityEvidence"
+      "proofBoundary": "Repository snapshot"
     }
   ],
   "profile": "level2-lastenheft",
@@ -152,34 +68,13 @@
     {
       "id": "IAD001",
       "status": "Answered",
-      "question": "Is the Terminal.Gui migration still part of this intake?",
-      "answer": "No. The migration is technically complete; this intake verifies current interaction and accessibility behaviour.",
-      "evidence": "Repository state and approved consolidation plan."
-    },
-    {
-      "id": "IAD002",
-      "status": "Answered",
-      "question": "Which execution order is binding?",
-      "answer": "Functional acceptance precedes A11Y acceptance, and rename release-closeout follows it.",
-      "evidence": "Explicit user decision and active series."
-    },
-    {
-      "id": "IAD003",
-      "status": "Answered",
-      "question": "Does the intake permanently require one Terminal.Gui version?",
-      "answer": "No. Execution resolves the then-current explicitly approved repository pin and classifies drift without an automatic dependency upgrade.",
-      "evidence": "Explicit user decision."
-    },
-    {
-      "id": "IAD004",
-      "status": "Answered",
-      "question": "When are PTY, VoiceOver, DocFX, axe, and lynx evidence required?",
-      "answer": "The binding impact matrix selects proportionate gates; major, unclear, dependency, rename, and release-closeout changes require the full matrix.",
-      "evidence": "Approved functional contract and this intake."
+      "question": "Which approved scope applies?",
+      "answer": "TC1-01 Use sheets without a mouse",
+      "evidence": "requirements/roadmap.md"
     }
   ],
   "openDecisionIds": [],
-  "questionCount": 4,
+  "questionCount": 0,
   "agentSurface": {
     "specifyCanonicalId": "speckit.specify",
     "specifyInvocation": "$speckit-specify",
@@ -187,23 +82,23 @@
     "autonomousInvocation": "$speckit-autonomous"
   },
   "deliveryAuthority": "LocalImplementation",
-  "authorityEvidence": "LocalImplementation boundary only; this repair grants no product execution, commit, push, PR, merge or follow-on feature authority.",
+  "authorityEvidence": "Default: no explicit remote authority",
   "promptState": "Enabled",
   "provenanceMode": "Supersession",
   "supersedes": {
+    "receiptPath": "specs/intake-authoring-operations/5d9c291b-c273-40b3-8af5-a763472548e5/predecessors/a11y-tui.json",
+    "archiveReceiptPath": "specs/intake-authoring-receipts/history/20261213-roadmap/a11y-tui.json",
+    "archiveTargetPath": "requirements/intakes/history/20261213-roadmap/Lastenheft_A11Y_TUI.md",
     "targetNormalizedSha256": "7fec8e9dea123fdeb0753119d06c18a8389a24645a541d3b60413166bbcbd6e2",
-    "archiveTargetPath": "requirements/intakes/history/20261130-receipt-lineage-repair/Lastenheft_A11Y_TUI.md",
-    "receiptPath": "specs/intake-authoring-operations/7893eb63-d4b5-46cf-9342-c0687a0af569/predecessors/a11y-tui.json",
-    "archiveReceiptPath": "specs/intake-authoring-receipts/history/a11y-tui.20261130-receipt-lineage-repair.json",
-    "receiptNormalizedSha256": "3b435e4494c4ea5d33ff4a3a6eae7e697a0e6e5aa15748760bb9f908a66dd5f9"
+    "receiptNormalizedSha256": "e328e13679382eec2a5a5f5474f4e8cb4f990f7b3ac971210a26fe26e06d2d09"
   },
   "legacyAdoption": {
-    "priorTargetNormalizedSha256": "N/A",
     "evidenceType": "N/A",
+    "priorTargetNormalizedSha256": "N/A",
     "priorGitBlob": "N/A"
   },
   "updateAuthorized": true,
-  "updateAuthorityEvidence": "Thorsten explicitly approved PLEASE IMPLEMENT THIS PLAN: renew all 13 receipt lineages and six assessed source bindings, preserve every intake identity, target byte, historical acceptance, series order/status, 13 targets/4 roots/9 dependencies; validate transactionally, supersede the review, perform separate Series review and Feature 007 Analyze. Local governance only: no product implementation, package/build/test/restore, commit, push or PR. Exclude sheet.mcalc.json.",
+  "updateAuthorityEvidence": "Approved consolidation plan 2026-12-13, sections 5, 9 and 15. Requirements only. No product execution or release.",
   "series": {
     "seriesId": "5b4523b4-d946-4091-9cbc-11825af94332",
     "manifestPath": "requirements/intakes/series/tinycalc-delivery/manifest.json",

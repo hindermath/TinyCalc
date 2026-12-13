@@ -25,3 +25,10 @@ input:focus-visible {
   outline: 3px solid #145a86;
   outline-offset: 2px;
 }
+
+/* Lange Pfade und Prüfsummen in Tabellen umbrechen.
+   Wrap long paths and checksums inside tables. */
+.table-responsive :is(td, th, code) {
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
