@@ -6,7 +6,7 @@ Ergebnis: **Ready** für die geprüfte Serie. Review `3a928801-a858-4a37-a084-f0
 
 Ein unabhängiger Reviewer hat den PL/0-Änderungsumfang, die beiden Laufzeitaussagen, IAD003, die 17 Anforderungen, zwölf Abnahmen und beide Stufen des Liefergates geprüft. Die 14 Quellenhashes des PL/0-Receipts stimmen. Für die anderen zwölf Ziele wurde der vorige fachliche Review nach bestätigter Bytegleichheit herangezogen. Reihenfolge, Zustände und Befugnisse blieben erhalten. **IR151 ist geschlossen.**
 
-Die [Review-Anfrage](intake-review-request.json) und das [Ergebnis](intake-review-result.json) binden den aktuellen Manifest- und Zielstand. Der [frühere Review](../../series-archive/tinycalc-delivery/20261206-ir151-superseded/README.md) bleibt mit seinem damaligen Urteil archiviert. Bash und PowerShell prüfen die Nachweiskette. NIST SSDF und CWE Top 25 gelten für deren Integrität. Neue Produktnachweise sind für diese Dokumentationsarbeit N/A und werden bei Produktänderung oder Release neu bewertet.
+Die [Review-Anfrage](intake-review-request.json) und das [Ergebnis](intake-review-result.json) binden den aktuellen Manifest- und Zielstand. Der [frühere Review](../../../series-archive/tinycalc-delivery/20261206-ir151-superseded/README.md) bleibt mit seinem damaligen Urteil archiviert. Bash und PowerShell prüfen die Nachweiskette. NIST SSDF und CWE Top 25 gelten für deren Integrität. Neue Produktnachweise sind für diese Dokumentationsarbeit N/A und werden bei Produktänderung oder Release neu bewertet.
 
 Der nächste Schritt für Feature 007 ist die Owner-Prüfung in T001 nach dem Dokumentenabgleich. Alle 60 Aufgaben sind offen. Die Serienprüfung erteilt keine Umsetzungs-, Produktabnahme- oder Lieferfreigabe. Der TinyCalc-Preflight für PL/0 bleibt erforderlich.
 
