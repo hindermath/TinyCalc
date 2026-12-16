@@ -1192,14 +1192,14 @@ Profil 2 verwendet Git-getrackte Textdateien und sichtbare Git-Aktivitaet. Die W
 | Textdateien / Text files | 2442 |
 | Beobachtbarer Zeitraum / Observable period | 2025-12-21..2026-12-16 |
 | Aktivtage / Active days | 119 |
-| Relevante Commits / Relevant commits | 398 |
+| Relevante Commits / Relevant commits | 400 |
 | Zeilen je Aktivtag / Lines per active day | 4116.8 |
 | Peak-Tag im Fenster / Peak day in window | 2026-10-24 / 58461 |
 | Peak-Woche im Fenster / Peak week in window | 2026-10-18 / 106574 |
 | Laengste Serie / Longest streak | 8 days |
 | Speedup vs. 80 lines/day | 51.5x |
 | Speedup vs. 125 lines/day | 32.9x |
-| Methodik / Methodology | v2; source `6a983d38deef` |
+| Methodik / Methodology | v2; source `d8ff0146303c` |
 
 ### Artefaktmix / Artifact Mix
 
@@ -1396,6 +1396,6 @@ DE: Das Fenster beginnt am 2025-12-21 und endet am 2026-12-16. Es enthaelt 119 a
 | 2026-09 | 70997 |
 | 2026-10 | 167479 |
 | 2026-11 | 104868 |
-| 2026-12 | 47168 |
+| 2026-12 | 47174 |
 
 <!-- project-statistics-v2:end -->
