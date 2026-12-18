@@ -182,9 +182,9 @@
       "sourceId": "PRESET-project-statistics-governance",
       "sourceClass": "Preset",
       "path": ".specify/presets/project-statistics-governance/preset.yml",
-      "version": "0.1.4",
-      "reviewedAt": "2026-11-13",
-      "normalizedSha256": "5df28b92acb7d6182974efe4156de84a1197e332b41737865bb793c5c6bca212",
+      "version": "0.1.5",
+      "reviewedAt": "2026-12-18",
+      "normalizedSha256": "146039ad8113b8d348acb4197ead383419fd8f2b4db310ccdc8ea3eab4917362",
       "scope": {
         "de": "Optionaler Statistik-Pilot: Installations- und Dokumentationszuordnung, keine Wirksamkeits- oder Freigabeaussage.",
         "en": "Optional statistics pilot: installation and documentation mapping, no effectiveness or approval claim."
@@ -197,9 +197,9 @@
       "sourceId": "PRESET-secure-development-assurance-governance",
       "sourceClass": "Preset",
       "path": ".specify/presets/secure-development-assurance-governance/preset.yml",
-      "version": "0.1.10",
-      "reviewedAt": "2026-11-13",
-      "normalizedSha256": "2d79cc9d2b1fa8f9b925966f495e9f2ee58f45d664803bc130228f20449f9de8",
+      "version": "0.1.11",
+      "reviewedAt": "2026-12-18",
+      "normalizedSha256": "4c7fa7287f2ce16ffa549215d2f44465a4a2a4d7d3cbb10cd07c666a8e7c2df4",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -783,8 +783,8 @@
       "sourceClass": "Constitution",
       "path": "constitution.md",
       "version": "Current",
-      "reviewedAt": "2026-12-06",
-      "normalizedSha256": "3efd73d77e41e6e4b58206f481dc5f6f99d980ce99a8c5a30da367db9db58bb9",
+      "reviewedAt": "2026-12-18",
+      "normalizedSha256": "ac3789dfa0cfeaefcb5d41411111c316dd5e854c3248707381d84900d30b65ac",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -798,8 +798,8 @@
       "sourceClass": "Constitution",
       "path": ".specify/memory/constitution.md",
       "version": "Current",
-      "reviewedAt": "2026-12-06",
-      "normalizedSha256": "3efd73d77e41e6e4b58206f481dc5f6f99d980ce99a8c5a30da367db9db58bb9",
+      "reviewedAt": "2026-12-18",
+      "normalizedSha256": "ac3789dfa0cfeaefcb5d41411111c316dd5e854c3248707381d84900d30b65ac",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -1263,8 +1263,8 @@
       "sourceClass": "ProjectEvidence",
       "path": "AGENTS.md",
       "version": "Current",
-      "reviewedAt": "2026-11-13",
-      "normalizedSha256": "67bbed486c5790cfe9564c376312318d3c24c7749eb78016458cbfa6f7918a6d",
+      "reviewedAt": "2026-12-18",
+      "normalizedSha256": "2d5d6b06e8b29e6b58937b72e3f23999daa31f07405826597b1199cdab72c981",
       "scope": {
         "de": "Zeilenspezifischer aktueller Nachweis aus AGENTS.md; der Hash beweist Inhalt, nicht automatisch Erfuellung.",
         "en": "Current row-specific evidence from AGENTS.md; the hash proves content, not automatic fulfilment."
@@ -1278,8 +1278,8 @@
       "sourceClass": "ProjectEvidence",
       "path": ".specify/presets/.registry",
       "version": "Current",
-      "reviewedAt": "2026-11-13",
-      "normalizedSha256": "3f2c77aea83cc3d493a211bf11431fcacdd5ff174c9c015d39f47dbc84c572b6",
+      "reviewedAt": "2026-12-18",
+      "normalizedSha256": "f7b9b582744697a0979a9bde7cc7de22558d3ed74a3711530e4d89ea5315347e",
       "scope": {
         "de": "Zeilenspezifischer aktueller Nachweis aus .specify/presets/.registry; der Hash beweist Inhalt, nicht automatisch Erfuellung.",
         "en": "Current row-specific evidence from .specify/presets/.registry; the hash proves content, not automatic fulfilment."
@@ -13287,7 +13287,7 @@
     },
     {
       "presetId": "project-statistics-governance",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "priority": "NotInStandardMatrix",
       "standardMatrixMember": false,
       "applicability": "Applicable",
@@ -13329,7 +13329,7 @@
     },
     {
       "presetId": "secure-development-assurance-governance",
-      "version": "0.1.10",
+      "version": "0.1.11",
       "priority": "NotInStandardMatrix",
       "standardMatrixMember": false,
       "applicability": "Applicable",

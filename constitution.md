@@ -1044,7 +1044,7 @@ Sprachadapter verwenden ausschließlich veröffentlichte, geprüfte NuGet-Versio
 | Preset | Version | Priorität / Priority |
 |---|---|---:|
 | security-governance | 0.7.5 | 10 |
-| secure-development-assurance-governance | 0.1.10 | 15 |
+| secure-development-assurance-governance | 0.1.11 | 15 |
 | architecture-governance | 0.6.6 | 20 |
 | isaqb-architecture-governance | 0.2.6 | 30 |
 | a11y-governance | 0.4.7 | 40 |
@@ -1056,4 +1056,4 @@ Sprachadapter verwenden ausschließlich veröffentlichte, geprüfte NuGet-Versio
 | intake-sequencing-governance | 0.2.14 | 66 |
 | autonomous-run-governance | 0.4.12 | 70 |
 | parallel-autonomous-run-governance | 0.2.13 | 80 |
-| project-statistics-governance | 0.1.4 | 90 |
+| project-statistics-governance | 0.1.5 | 90 |
