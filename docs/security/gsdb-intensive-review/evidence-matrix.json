@@ -186,8 +186,8 @@
       "reviewedAt": "2026-12-18",
       "normalizedSha256": "146039ad8113b8d348acb4197ead383419fd8f2b4db310ccdc8ea3eab4917362",
       "scope": {
-        "de": "Optionaler Statistik-Pilot: Installations- und Dokumentationszuordnung, keine Wirksamkeits- oder Freigabeaussage.",
-        "en": "Optional statistics pilot: installation and documentation mapping, no effectiveness or approval claim."
+        "de": "Statistik im 15er-Profil. Der Nachweis belegt die Installation.",
+        "en": "Statistics in the fifteen-preset profile. Evidence covers installation."
       },
       "freshness": "Revalidated",
       "locator": "id: \"project-statistics-governance\"",
@@ -663,7 +663,7 @@
       "sourceClass": "RelatedDocument",
       "path": "docs/secure-development/mitgeltende-dokumente/Verzahnung_Richtlinie_Checklisten_Spec-Kit-Presets.md",
       "version": "1.5.3",
-      "reviewedAt": "2026-10-20",
+      "reviewedAt": "2026-12-18",
       "normalizedSha256": "702e93704405090c3daa785495fc19b676fe3a63c85d576acf0861ed9206d58a",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
@@ -784,7 +784,7 @@
       "path": "constitution.md",
       "version": "Current",
       "reviewedAt": "2026-12-18",
-      "normalizedSha256": "ac3789dfa0cfeaefcb5d41411111c316dd5e854c3248707381d84900d30b65ac",
+      "normalizedSha256": "98be9ec4c756c0d14094c2838f28a9fb8c7790af388b505ca98e19e7f4bb6e63",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -799,7 +799,7 @@
       "path": ".specify/memory/constitution.md",
       "version": "Current",
       "reviewedAt": "2026-12-18",
-      "normalizedSha256": "ac3789dfa0cfeaefcb5d41411111c316dd5e854c3248707381d84900d30b65ac",
+      "normalizedSha256": "98be9ec4c756c0d14094c2838f28a9fb8c7790af388b505ca98e19e7f4bb6e63",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -1264,7 +1264,7 @@
       "path": "AGENTS.md",
       "version": "Current",
       "reviewedAt": "2026-12-18",
-      "normalizedSha256": "2d5d6b06e8b29e6b58937b72e3f23999daa31f07405826597b1199cdab72c981",
+      "normalizedSha256": "7b08da4ada921682f865d777183608f68518e68b1a8d1d9227de4c303bb6c227",
       "scope": {
         "de": "Zeilenspezifischer aktueller Nachweis aus AGENTS.md; der Hash beweist Inhalt, nicht automatisch Erfuellung.",
         "en": "Current row-specific evidence from AGENTS.md; the hash proves content, not automatic fulfilment."
@@ -1279,7 +1279,7 @@
       "path": ".specify/presets/.registry",
       "version": "Current",
       "reviewedAt": "2026-12-18",
-      "normalizedSha256": "f7b9b582744697a0979a9bde7cc7de22558d3ed74a3711530e4d89ea5315347e",
+      "normalizedSha256": "a6503a349df92737e7ac9a4e908d592a218be6067ff68e7e8d5f2f0c53c69002",
       "scope": {
         "de": "Zeilenspezifischer aktueller Nachweis aus .specify/presets/.registry; der Hash beweist Inhalt, nicht automatisch Erfuellung.",
         "en": "Current row-specific evidence from .specify/presets/.registry; the hash proves content, not automatic fulfilment."
@@ -1331,6 +1331,21 @@
       },
       "freshness": "Revalidated",
       "locator": "Implementation Plan: RL-SE-/Checklist-Selbstpruefung",
+      "findingIds": []
+    },
+    {
+      "sourceId": "PRESET-constitution-governance",
+      "sourceClass": "Preset",
+      "path": ".specify/presets/constitution-governance/preset.yml",
+      "version": "0.1.5",
+      "reviewedAt": "2026-12-18",
+      "normalizedSha256": "c87403197a45600e0e7528047841dab5b6c4f1757c44e8a53bf61bd2a3c5d23f",
+      "scope": {
+        "de": "Version und Priorität der Verfassungsbefehle. Die Installation bestätigt keine Sicherheitskontrolle.",
+        "en": "Version and priority of constitution commands. Installation does not prove a security control."
+      },
+      "freshness": "Revalidated",
+      "locator": "id: \"constitution-governance\"",
       "findingIds": []
     }
   ],
@@ -12493,8 +12508,8 @@
         }
       ],
       "rationale": {
-        "de": "a11y-governance 0.4.6 ist am exakten Preset-Locator inventarisiert und auf 12 Checklistenzeilen sowie 3 Feature-Gates abgebildet.",
-        "en": "a11y-governance 0.4.6 is inventoried at its exact preset locator and mapped to 12 checklist rows and 3 feature gates."
+        "de": "a11y-governance 0.4.7 ist am exakten Preset-Locator inventarisiert und auf 12 Checklistenzeilen sowie 3 Feature-Gates abgebildet.",
+        "en": "a11y-governance 0.4.7 is inventoried at its exact preset locator and mapped to 12 checklist rows and 3 feature gates."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",
@@ -12583,8 +12598,8 @@
         }
       ],
       "rationale": {
-        "de": "agent-parity-governance 0.4.5 ist am exakten Preset-Locator inventarisiert und auf 46 Checklistenzeilen sowie 2 Feature-Gates abgebildet.",
-        "en": "agent-parity-governance 0.4.5 is inventoried at its exact preset locator and mapped to 46 checklist rows and 2 feature gates."
+        "de": "agent-parity-governance 0.4.6 ist am exakten Preset-Locator inventarisiert und auf 46 Checklistenzeilen sowie 2 Feature-Gates abgebildet.",
+        "en": "agent-parity-governance 0.4.6 is inventoried at its exact preset locator and mapped to 46 checklist rows and 2 feature gates."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",
@@ -12653,8 +12668,8 @@
         }
       ],
       "rationale": {
-        "de": "architecture-governance 0.6.5 ist am exakten Preset-Locator inventarisiert und auf 23 Checklistenzeilen sowie 5 Feature-Gates abgebildet.",
-        "en": "architecture-governance 0.6.5 is inventoried at its exact preset locator and mapped to 23 checklist rows and 5 feature gates."
+        "de": "architecture-governance 0.6.6 ist am exakten Preset-Locator inventarisiert und auf 23 Checklistenzeilen sowie 5 Feature-Gates abgebildet.",
+        "en": "architecture-governance 0.6.6 is inventoried at its exact preset locator and mapped to 23 checklist rows and 5 feature gates."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",
@@ -12746,8 +12761,8 @@
         }
       ],
       "rationale": {
-        "de": "autonomous-run-governance 0.4.10 ist am exakten Preset-Locator inventarisiert und unverändert auf 42 Checklistenzeilen sowie 9 Feature-Gates abgebildet; physische Rename-Pfade, reguläre Indexmodi und Indexbytes stärken GSDB-GATE-027.",
-        "en": "autonomous-run-governance 0.4.10 is inventoried at its exact preset locator and remains mapped to 42 checklist rows and 9 feature gates; physical rename paths, regular index modes, and index bytes strengthen GSDB-GATE-027."
+        "de": "autonomous-run-governance 0.4.12 ist am exakten Preset-Locator inventarisiert und unverändert auf 42 Checklistenzeilen sowie 9 Feature-Gates abgebildet; physische Rename-Pfade, reguläre Indexmodi und Indexbytes stärken GSDB-GATE-027.",
+        "en": "autonomous-run-governance 0.4.12 is inventoried at its exact preset locator and remains mapped to 42 checklist rows and 9 feature gates; physical rename paths, regular index modes, and index bytes strengthen GSDB-GATE-027."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",
@@ -12762,6 +12777,48 @@
       "residualRisk": {
         "de": "Preset-Präsenz beweist nicht die Wirksamkeit jedes nachgelagerten Prozesses.",
         "en": "Preset presence does not prove every downstream process is effective."
+      }
+    },
+    {
+      "presetId": "constitution-governance",
+      "version": "0.1.5",
+      "priority": 5,
+      "standardMatrixMember": true,
+      "applicability": "Applicable",
+      "mappedChecklistIds": [],
+      "mappedGateIds": [
+        "GSDB-GATE-003"
+      ],
+      "evidence": [
+        {
+          "path": ".specify/presets/constitution-governance/preset.yml",
+          "locator": "id: \"constitution-governance\"",
+          "observedAt": "2026-12-18",
+          "freshness": "Revalidated",
+          "availability": "Existing",
+          "supports": {
+            "de": "constitution-governance ist über id: \"constitution-governance\" im Inventar belegt.",
+            "en": "constitution-governance is recorded in the inventory at id: \"constitution-governance\"."
+          }
+        }
+      ],
+      "rationale": {
+        "de": "Version und Priorität der Verfassungsbefehle. Die Installation bestätigt keine Sicherheitskontrolle.",
+        "en": "Version and priority of constitution commands. Installation does not prove a security control."
+      },
+      "owner": "Thorsten Hindermann",
+      "reviewer": "Codex (technical follow-up; not independent human approval)",
+      "followUp": {
+        "de": "Verfassungsänderungen gesondert prüfen.",
+        "en": "Review constitution changes separately."
+      },
+      "reevaluationTrigger": {
+        "de": "Änderung der Verfassung oder des Profils.",
+        "en": "Constitution or profile change."
+      },
+      "residualRisk": {
+        "de": "Ausführung und menschliche Freigabe bleiben getrennt.",
+        "en": "Execution and human approval remain separate."
       }
     },
     {
@@ -12821,8 +12878,8 @@
         }
       ],
       "rationale": {
-        "de": "cross-platform-governance 0.2.5 ist am exakten Preset-Locator inventarisiert und auf 30 Checklistenzeilen sowie 3 Feature-Gates abgebildet.",
-        "en": "cross-platform-governance 0.2.5 is inventoried at its exact preset locator and mapped to 30 checklist rows and 3 feature gates."
+        "de": "cross-platform-governance 0.2.6 ist am exakten Preset-Locator inventarisiert und auf 30 Checklistenzeilen sowie 3 Feature-Gates abgebildet.",
+        "en": "cross-platform-governance 0.2.6 is inventoried at its exact preset locator and mapped to 30 checklist rows and 3 feature gates."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",
@@ -12842,8 +12899,8 @@
     {
       "presetId": "intake-authoring-governance",
       "version": "0.3.14",
-      "priority": "NotInStandardMatrix",
-      "standardMatrixMember": false,
+      "priority": 64,
+      "standardMatrixMember": true,
       "applicability": "Applicable",
       "mappedChecklistIds": [
         "CL-09-01",
@@ -12895,8 +12952,8 @@
         }
       ],
       "rationale": {
-        "de": "intake-authoring-governance 0.3.12 ist am exakten Preset-Locator inventarisiert und auf 29 Checklistenzeilen sowie 3 Feature-Gates abgebildet.",
-        "en": "intake-authoring-governance 0.3.12 is inventoried at its exact preset locator and mapped to 29 checklist rows and 3 feature gates."
+        "de": "intake-authoring-governance 0.3.14 ist am exakten Preset-Locator inventarisiert und auf 29 Checklistenzeilen sowie 3 Feature-Gates abgebildet.",
+        "en": "intake-authoring-governance 0.3.14 is inventoried at its exact preset locator and mapped to 29 checklist rows and 3 feature gates."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",
@@ -12916,8 +12973,8 @@
     {
       "presetId": "intake-review-governance",
       "version": "0.2.9",
-      "priority": "NotInStandardMatrix",
-      "standardMatrixMember": false,
+      "priority": 65,
+      "standardMatrixMember": true,
       "applicability": "Applicable",
       "mappedChecklistIds": [
         "CL-08-01",
@@ -12982,8 +13039,8 @@
         }
       ],
       "rationale": {
-        "de": "intake-review-governance 0.2.8 ist am exakten Preset-Locator inventarisiert und auf 42 Checklistenzeilen sowie 3 Feature-Gates abgebildet.",
-        "en": "intake-review-governance 0.2.8 is inventoried at its exact preset locator and mapped to 42 checklist rows and 3 feature gates."
+        "de": "intake-review-governance 0.2.9 ist am exakten Preset-Locator inventarisiert und auf 42 Checklistenzeilen sowie 3 Feature-Gates abgebildet.",
+        "en": "intake-review-governance 0.2.9 is inventoried at its exact preset locator and mapped to 42 checklist rows and 3 feature gates."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",
@@ -13003,8 +13060,8 @@
     {
       "presetId": "intake-sequencing-governance",
       "version": "0.2.14",
-      "priority": "NotInStandardMatrix",
-      "standardMatrixMember": false,
+      "priority": 66,
+      "standardMatrixMember": true,
       "applicability": "Applicable",
       "mappedChecklistIds": [
         "CL-09-01",
@@ -13056,8 +13113,8 @@
         }
       ],
       "rationale": {
-        "de": "intake-sequencing-governance 0.2.13 ist am exakten Preset-Locator inventarisiert und auf 29 Checklistenzeilen sowie 3 Feature-Gates abgebildet.",
-        "en": "intake-sequencing-governance 0.2.13 is inventoried at its exact preset locator and mapped to 29 checklist rows and 3 feature gates."
+        "de": "intake-sequencing-governance 0.2.14 ist am exakten Preset-Locator inventarisiert und auf 29 Checklistenzeilen sowie 3 Feature-Gates abgebildet.",
+        "en": "intake-sequencing-governance 0.2.14 is inventoried at its exact preset locator and mapped to 29 checklist rows and 3 feature gates."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",
@@ -13122,8 +13179,8 @@
         }
       ],
       "rationale": {
-        "de": "isaqb-architecture-governance 0.2.5 ist am exakten Preset-Locator inventarisiert und auf 23 Checklistenzeilen sowie 1 Feature-Gates abgebildet.",
-        "en": "isaqb-architecture-governance 0.2.5 is inventoried at its exact preset locator and mapped to 23 checklist rows and 1 feature gates."
+        "de": "isaqb-architecture-governance 0.2.6 ist am exakten Preset-Locator inventarisiert und auf 23 Checklistenzeilen sowie 1 Feature-Gates abgebildet.",
+        "en": "isaqb-architecture-governance 0.2.6 is inventoried at its exact preset locator and mapped to 23 checklist rows and 1 feature gates."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",
@@ -13143,8 +13200,8 @@
     {
       "presetId": "model-routing-governance",
       "version": "0.2.9",
-      "priority": "NotInStandardMatrix",
-      "standardMatrixMember": false,
+      "priority": 61,
+      "standardMatrixMember": true,
       "applicability": "Applicable",
       "mappedChecklistIds": [
         "CL-09-01",
@@ -13195,8 +13252,8 @@
         }
       ],
       "rationale": {
-        "de": "model-routing-governance 0.2.8 ist am exakten Preset-Locator inventarisiert und auf 29 Checklistenzeilen sowie 2 Feature-Gates abgebildet.",
-        "en": "model-routing-governance 0.2.8 is inventoried at its exact preset locator and mapped to 29 checklist rows and 2 feature gates."
+        "de": "model-routing-governance 0.2.9 ist am exakten Preset-Locator inventarisiert und auf 29 Checklistenzeilen sowie 2 Feature-Gates abgebildet.",
+        "en": "model-routing-governance 0.2.9 is inventoried at its exact preset locator and mapped to 29 checklist rows and 2 feature gates."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",
@@ -13267,8 +13324,8 @@
         }
       ],
       "rationale": {
-        "de": "parallel-autonomous-run-governance 0.2.12 ist am exakten Preset-Locator inventarisiert und auf 29 Checklistenzeilen sowie 1 Feature-Gates abgebildet.",
-        "en": "parallel-autonomous-run-governance 0.2.12 is inventoried at its exact preset locator and mapped to 29 checklist rows and 1 feature gates."
+        "de": "parallel-autonomous-run-governance 0.2.13 ist am exakten Preset-Locator inventarisiert und auf 29 Checklistenzeilen sowie 1 Feature-Gates abgebildet.",
+        "en": "parallel-autonomous-run-governance 0.2.13 is inventoried at its exact preset locator and mapped to 29 checklist rows and 1 feature gates."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",
@@ -13288,8 +13345,8 @@
     {
       "presetId": "project-statistics-governance",
       "version": "0.1.5",
-      "priority": "NotInStandardMatrix",
-      "standardMatrixMember": false,
+      "priority": 90,
+      "standardMatrixMember": true,
       "applicability": "Applicable",
       "mappedChecklistIds": [],
       "mappedGateIds": [
@@ -13303,14 +13360,14 @@
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "project-statistics-governance ist am Locator id: \"project-statistics-governance\" als optionales Preset inventarisiert. Dies belegt die Dokumentationszuordnung, nicht die Erfüllung einer Sicherheitskontrolle.",
-            "en": "project-statistics-governance is inventoried at locator id: \"project-statistics-governance\" as an optional preset. This supports the documentation mapping, not fulfilment of a security control."
+            "de": "project-statistics-governance ist am Locator id: \"project-statistics-governance\" als Standardpreset inventarisiert. Dies belegt die Dokumentationszuordnung, nicht die Erfüllung einer Sicherheitskontrolle.",
+            "en": "project-statistics-governance is inventoried at locator id: \"project-statistics-governance\" as a standard preset. This supports the documentation mapping, not fulfilment of a security control."
           }
         }
       ],
       "rationale": {
-        "de": "Priorität 90 im optionalen 14er-Pilotprofil; nicht Teil der Standard-Achtermatrix. Gate 025 betrifft Dokumentations- und Statistikpflege. Keine rückwirkende Feature-005-Ausführung oder neue Messung.",
-        "en": "Priority 90 in the optional fourteen-preset pilot, outside the standard eight. Gate 025 covers documentation and statistics maintenance. No retroactive Feature 005 execution or new measurement."
+        "de": "Priorität 90 im 15er-Profil. Gate 025 betrifft die Statistikpflege.",
+        "en": "Priority 90 in the fifteen-preset profile. Gate 025 covers statistics maintenance."
       },
       "owner": "Thorsten Hindermann",
       "reviewer": "Codex (technical follow-up; not independent human approval)",
@@ -13330,8 +13387,8 @@
     {
       "presetId": "secure-development-assurance-governance",
       "version": "0.1.11",
-      "priority": "NotInStandardMatrix",
-      "standardMatrixMember": false,
+      "priority": 15,
+      "standardMatrixMember": true,
       "applicability": "Applicable",
       "mappedChecklistIds": [
         "CL-01-01",
@@ -13525,8 +13582,8 @@
         }
       ],
       "rationale": {
-        "de": "secure-development-assurance-governance 0.1.2 ist am exakten Preset-Locator inventarisiert und auf 157 Checklistenzeilen sowie 17 Feature-Gates abgebildet.",
-        "en": "secure-development-assurance-governance 0.1.2 is inventoried at its exact preset locator and mapped to 157 checklist rows and 17 feature gates."
+        "de": "secure-development-assurance-governance 0.1.11 ist am exakten Preset-Locator inventarisiert und auf 157 Checklistenzeilen sowie 17 Feature-Gates abgebildet.",
+        "en": "secure-development-assurance-governance 0.1.11 is inventoried at its exact preset locator and mapped to 157 checklist rows and 17 feature gates."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",
@@ -13644,8 +13701,8 @@
         }
       ],
       "rationale": {
-        "de": "security-governance 0.7.4 ist am exakten Preset-Locator inventarisiert und auf 65 Checklistenzeilen sowie 12 Feature-Gates abgebildet.",
-        "en": "security-governance 0.7.4 is inventoried at its exact preset locator and mapped to 65 checklist rows and 12 feature gates."
+        "de": "security-governance 0.7.5 ist am exakten Preset-Locator inventarisiert und auf 65 Checklistenzeilen sowie 12 Feature-Gates abgebildet.",
+        "en": "security-governance 0.7.5 is inventoried at its exact preset locator and mapped to 65 checklist rows and 12 feature gates."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",
@@ -14304,9 +14361,9 @@
       "High": 8,
       "Medium": 6
     },
-    "sourceInventoryTotal": 88,
-    "presetTotal": 14,
-    "standardPresetTotal": 8,
+    "sourceInventoryTotal": 89,
+    "presetTotal": 15,
+    "standardPresetTotal": 15,
     "externalDutyTotal": 16,
     "missingIds": 0,
     "duplicateIds": 0,

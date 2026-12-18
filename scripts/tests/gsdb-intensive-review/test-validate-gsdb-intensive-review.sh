@@ -151,7 +151,7 @@ assert_parity_failure "$fixture_root/preset-checklist-drift.json" GSDB008
 jq '.presetAssessments |= map(select(.presetId != "project-statistics-governance"))' \
   "$production_assessment" >"$fixture_root/missing-statistics-preset.json"
 assert_parity_failure "$fixture_root/missing-statistics-preset.json" GSDB001
-for mutation in '.version = "0.0.0"' '.priority = 90' '.mappedChecklistIds = ["CL-01-01"]' '.standardMatrixMember = true'; do
+for mutation in '.version = "0.0.0"' '.priority = 91' '.mappedChecklistIds = ["CL-01-01"]' '.standardMatrixMember = false'; do
   jq "(.presetAssessments[] | select(.presetId == \"project-statistics-governance\")) |= ($mutation)" \
     "$production_assessment" >"$fixture_root/statistics-drift.json"
   assert_parity_failure "$fixture_root/statistics-drift.json" GSDB008

@@ -1004,8 +1004,8 @@ across Spec Kit updates.*
 
 ## Governance-Pilot und Liefergrenzen / Governance pilot and delivery boundaries
 
-DE: Das 14er-Profil bindet Security 0.7.4, Architecture 0.6.5 und Intake
-Authoring 0.3.10 / Review 0.2.7 / Sequencing 0.2.13. Produkt, Werkzeuge und
+DE: Das 15er-Profil bindet Security 0.7.5, Architecture 0.6.6 und Intake
+Authoring 0.3.14 / Review 0.2.9 / Sequencing 0.2.14. Produkt, Werkzeuge und
 Organisation werden regulatorisch getrennt bewertet; Ausbildungszweck und
 AI-SBOM N/A ersetzen keine DS-GVO-/KI-VO-Anwendbarkeitspruefung.
 Unbekannte Rollen, Jurisdiktionen oder direkte/vertragliche Pflichten bleiben Open.
@@ -1017,7 +1017,7 @@ public Level-2-Piloten. C (restliche public Level-2-Verbraucher) und D
 (restliche Flotte) brauchen jeweils einen separaten Auftrag. Admin-Bypass
 ersetzt keine technische Pruefung. Installation startet keine Implementierung.
 
-EN: The fourteen-preset profile binds the five released versions above.
+EN: The fifteen-preset profile includes the five releases above.
 Assess product, tooling and organisation separately; unknown regulatory
 scope remains Open. Education and AI-SBOM N/A are not blanket exemptions.
 Review the original six presets plus Assurance every 3 October, next
@@ -1043,6 +1043,7 @@ Sprachadapter verwenden ausschließlich veröffentlichte, geprüfte NuGet-Versio
 
 | Preset | Version | Priorität / Priority |
 |---|---|---:|
+| constitution-governance | 0.1.5 | 5 |
 | security-governance | 0.7.5 | 10 |
 | secure-development-assurance-governance | 0.1.11 | 15 |
 | architecture-governance | 0.6.6 | 20 |

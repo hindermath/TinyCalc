@@ -1,10 +1,19 @@
 {
   "schemaVersion": 1,
-  "purpose": "Verified installation of the authorised fourteen security-policy patch releases; preset IDs and priorities retained; no Spec Kit execution or model call.",
-  "baselineCommit": "702c328ef7d63078ca8f5ccb65fca5f54705d2b3",
+  "purpose": "Verified fourteen-preset baseline plus optional Constitution Governance v0.1.4 at priority 5; no Spec Kit execution or model call.",
+  "baselineCommit": "cb50f7ec596cea2999b1db101fde28d40249ad21",
   "hashContract": "sha256-utf8-lf-bom-or-raw-v1",
-  "registrySha256": "f7b9b582744697a0979a9bde7cc7de22558d3ed74a3711530e4d89ea5315347e",
+  "registrySha256": "a6503a349df92737e7ac9a4e908d592a218be6067ff68e7e8d5f2f0c53c69002",
   "presets": [
+    {
+      "id": "constitution-governance",
+      "version": "0.1.5",
+      "priority": 5,
+      "enabled": true,
+      "manifest_hash": "sha256:c87403197a45600e0e7528047841dab5b6c4f1757c44e8a53bf61bd2a3c5d23f",
+      "fileCount": 28,
+      "contentSha256": "7d4108e5aa4d69e6ee2c33d00b29cba468228a28015e050b0272a7cb3b64d64e"
+    },
     {
       "id": "security-governance",
       "version": "0.7.5",
