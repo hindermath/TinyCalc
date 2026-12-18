@@ -1,5 +1,74 @@
 # Changelog
 
+## [0.6.0](https://github.com/hindermath/TinyCalc/compare/v0.5.0...v0.6.0) (2026-12-18)
+
+
+### Features / Neue Funktionen
+
+* adopt the canonical fifteen-preset governance profile ([64a7e17](https://github.com/hindermath/TinyCalc/commit/64a7e17e468ed8bd18c4736211c61861ee06a041))
+
+
+### Bug Fixes / Fehlerbehebungen
+
+* align four RL-SE document digests with GSDB 3.4.4 ([72a97b5](https://github.com/hindermath/TinyCalc/commit/72a97b5384821a1eff14a5ff187d3dd7a3b2e34c))
+* classify approved agent templates and guard the Codex index ([d9e2ebd](https://github.com/hindermath/TinyCalc/commit/d9e2ebd39bc726b07f274559f1dba55a10b08fac))
+* handle CRLF policies and scan tracked hard links ([024fc64](https://github.com/hindermath/TinyCalc/commit/024fc64697bde630c37053513801e383197c1f05))
+* install verified Constitution Governance v0.1.4 and preserve GSDB bindings ([398c6f4](https://github.com/hindermath/TinyCalc/commit/398c6f4a0fb547028141a8a3bb18c986535d69ec))
+* install verified Constitution Governance v0.1.5 and preserve GSDB bindings ([216670c](https://github.com/hindermath/TinyCalc/commit/216670c00a9f743ae2fc5aa02617e38aa8e3fcd4))
+
+
+### Documentation / Dokumentation
+
+* add TinyCmdr to the tiny tools family concept ([dbfdb76](https://github.com/hindermath/TinyCalc/commit/dbfdb761395c37b95488aad7b9a83d6f82d2a336))
+* address CQ-001 VoiceOver review feedback ([94f683a](https://github.com/hindermath/TinyCalc/commit/94f683adbac3330e6668e309e31c499aa08f9938))
+* allow eligible Macs for Feature 007 VoiceOver acceptance ([f18105e](https://github.com/hindermath/TinyCalc/commit/f18105e4750560f99bdec499b16701e58c3a14e1))
+* bind GSDB SRC-044 to verified release-please v5.0.2 ([d8ff014](https://github.com/hindermath/TinyCalc/commit/d8ff0146303cb20f262aef3e223d0e1ed2035201))
+* fix workstation fences, archived links and review evidence ([cc1ad1b](https://github.com/hindermath/TinyCalc/commit/cc1ad1bcd3da276548db1ad001ae85f29be365e5))
+* rebind GSDB sources and align agent guidance with installed presets ([e42cf99](https://github.com/hindermath/TinyCalc/commit/e42cf9967441d6036996a023881ac2f4a6d149dc))
+* refresh both statistics contexts after agent scanner maintenance ([02abdc0](https://github.com/hindermath/TinyCalc/commit/02abdc0c804a4ce6e578109ec29d4f2c9f2cdc1d))
+* refresh both statistics contexts after DocFX link repairs ([2c5cbc0](https://github.com/hindermath/TinyCalc/commit/2c5cbc05efe83869ee9941a9c4e0cc03b7569fc5))
+* refresh both statistics contexts after integrating main into the planning branch ([905b906](https://github.com/hindermath/TinyCalc/commit/905b906ac1c2308ef7e7810cf279557a96f814b7))
+* refresh both statistics contexts after roadmap consolidation ([c8be473](https://github.com/hindermath/TinyCalc/commit/c8be473d1d866115c62185cad7c82410758ed29f))
+* refresh both statistics contexts after scanner review fixes ([e15fa76](https://github.com/hindermath/TinyCalc/commit/e15fa7622feb2e494395d58efca3f14357a53aea))
+* refresh dependency update statistics evidence ([7033157](https://github.com/hindermath/TinyCalc/commit/703315761109662911d234bdc11c12464205ca2c))
+* refresh generated statistics after CQ-001 review fixes ([23d854d](https://github.com/hindermath/TinyCalc/commit/23d854dc6b901ef147537405a88d291a702d8002))
+* refresh generated statistics after CQ-001 revision ([d326132](https://github.com/hindermath/TinyCalc/commit/d326132a22df347225fb748943fee51c0e988f5e))
+* refresh governed project statistics for fleet alignment ([8d55afa](https://github.com/hindermath/TinyCalc/commit/8d55afab05efde13422777bc9d38be3ae30017f4))
+* refresh governed project statistics for fleet alignment ([fb4a94e](https://github.com/hindermath/TinyCalc/commit/fb4a94eefed7fbd359fac01061c7b211f7da77c8))
+* refresh Profile 2 after .NET SDK 11 selection ([6df0234](https://github.com/hindermath/TinyCalc/commit/6df0234ff6c018bcbf7f9efd38ae83f7be13fecb))
+* refresh Profile 2 for Dependabot PR [#159](https://github.com/hindermath/TinyCalc/issues/159) ([a70d040](https://github.com/hindermath/TinyCalc/commit/a70d040cfbcaff391b017f20a0ea067996abe6e5))
+* refresh Profile 2 for the dependency update ([2751b5b](https://github.com/hindermath/TinyCalc/commit/2751b5ba008f7dbf9be5eb5ea93c9afb803e4b65))
+* refresh Profile 2 for the dependency update ([1f63f13](https://github.com/hindermath/TinyCalc/commit/1f63f1334236777bf63587b8a02cb16dfa057e46))
+* refresh project statistics after preset updates ([6078d4d](https://github.com/hindermath/TinyCalc/commit/6078d4d1360db7acb4cd7c4fff1497f8db1bd0c5))
+* refresh project statistics after preset updates ([cb50f7e](https://github.com/hindermath/TinyCalc/commit/cb50f7ec596cea2999b1db101fde28d40249ad21))
+* refresh project statistics after preset updates ([495bc4e](https://github.com/hindermath/TinyCalc/commit/495bc4ef9780cca55e36753858aff53d8c0510ce))
+* refresh project statistics after preset updates ([bb83a55](https://github.com/hindermath/TinyCalc/commit/bb83a554e2b166c228950ec205fee2eb5d1274a8))
+* refresh project statistics after preset updates ([82b8bd0](https://github.com/hindermath/TinyCalc/commit/82b8bd0cdf107c026bb47fe4eba7c63d9a5d610a))
+* refresh project statistics for fleet alignment ([c528bdc](https://github.com/hindermath/TinyCalc/commit/c528bdccdfdc9baae8602dabbfc53e75dc299b20))
+* refresh project statistics for fleet alignment ([dd5f432](https://github.com/hindermath/TinyCalc/commit/dd5f43252b02800c9161a8c05aed0178bad604d0))
+* refresh statistics after IR151 repair ([f469282](https://github.com/hindermath/TinyCalc/commit/f46928295cf35888f01780879fa1e98d3865ee9b))
+* refresh statistics after receipt lineage repair ([743ff45](https://github.com/hindermath/TinyCalc/commit/743ff45563e97928880ddfbb7fc1ac8e4319cda6))
+* refresh statistics after TinyCmdr concept update ([ee9979a](https://github.com/hindermath/TinyCalc/commit/ee9979a83b1971cebdc395ca1bc47faeb5b2f07f))
+* refresh statistics for dependency update ([ddf70d2](https://github.com/hindermath/TinyCalc/commit/ddf70d2d6cff53ebc90564930ec4432617d86597))
+* refresh TinyCalc statistics for test dependency update ([75a9b15](https://github.com/hindermath/TinyCalc/commit/75a9b1533466b757386a0665e9cbc4ac464a3442))
+* repair intake receipt lineage and align feature 007 ([a27e675](https://github.com/hindermath/TinyCalc/commit/a27e675c15f59f574b7185e73babd1d2763333b4))
+* repair intake receipts and extend the Tiny family concept ([100e59c](https://github.com/hindermath/TinyCalc/commit/100e59c2c895c3b45a58f1c7e1542492b0c09ffe))
+* resolve DocFX links and improve keyboard access to reference pages ([8f7448d](https://github.com/hindermath/TinyCalc/commit/8f7448d8689695a77275f940c932d1ff7c959708))
+* resolve PL/0 runtime review finding IR151 ([7f2616e](https://github.com/hindermath/TinyCalc/commit/7f2616ec5e7a2bbddac6d2538084adc0b785a258))
+* resolve PL/0 runtime review finding IR151 ([d73471c](https://github.com/hindermath/TinyCalc/commit/d73471ccdb16d365889e35ac19532e664442ee72))
+* revise the Feature 007 VoiceOver reference host ([01ec34b](https://github.com/hindermath/TinyCalc/commit/01ec34b20d43230ac0429accf253f460b5cae34f))
+* split cell function requirements and plan TinyCalc RPN integration ([7a2c06a](https://github.com/hindermath/TinyCalc/commit/7a2c06a44b82f24e5c6bee1428555a370f37cc7b))
+
+
+### Maintenance / Wartung
+
+* align fleet maintenance, governance and security guidance ([c9e1720](https://github.com/hindermath/TinyCalc/commit/c9e1720bacfe9f3452ca24e2b0e5f29123f5086c))
+* align fleet maintenance, governance and security guidance ([df0c562](https://github.com/hindermath/TinyCalc/commit/df0c562e33bc5433ec55b53dbc0aafa5cdfa2420))
+* align preset version references and verification with updated packages ([a4fecc0](https://github.com/hindermath/TinyCalc/commit/a4fecc04318edead84cefadd16565e18fc0dafea))
+* align test dependency update with current main ([1c0ba7e](https://github.com/hindermath/TinyCalc/commit/1c0ba7e1a3db9d3580eda331d4ebc8852caab610))
+* update Assurance to v0.1.11 and Project Statistics to v0.1.5 ([66be198](https://github.com/hindermath/TinyCalc/commit/66be1983b4db5cde7a6dbd0a5fcb6172856dacde))
+* update Assurance to v0.1.11 and Project Statistics to v0.1.5 ([52a6268](https://github.com/hindermath/TinyCalc/commit/52a6268dfe8aedde16bac46b7fc1d681f3ad9fa8))
+
 ## [0.5.0](https://github.com/hindermath/TinyCalc/compare/v0.4.0...v0.5.0) (2026-11-20)
 
 
