@@ -258,8 +258,8 @@
       "sourceClass": "Compendium",
       "path": "docs/secure-development/Checklistensammelband_Sichere-Entwicklung.md",
       "version": "2.4.4",
-      "reviewedAt": "2026-10-20",
-      "normalizedSha256": "9f4eda3b2774b90318d838870b67e7ac10dafb8470e495e808bcca534a8b1699",
+      "reviewedAt": "2026-12-18",
+      "normalizedSha256": "55f48da11d9f7f4ad530a0960e21575c620884d75d9fc6e98cf9f007758dd2a3",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -393,8 +393,8 @@
       "sourceClass": "Checklist",
       "path": "docs/secure-development/checklisten/CL_09_KI-Codeerzeugung.md",
       "version": "2.2.4",
-      "reviewedAt": "2026-10-20",
-      "normalizedSha256": "1a1c97d69b74026d76c76e620b4160e54a4f3bfb2c09d6b5f60f891e2a8b7c62",
+      "reviewedAt": "2026-12-18",
+      "normalizedSha256": "0744dda0e89c8b07b5e35cd306c2871d2f2feff9755b5d34e094ac462e2191fb",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -543,8 +543,8 @@
       "sourceClass": "RelatedDocument",
       "path": "docs/secure-development/mitgeltende-dokumente/Leitlinie_Sichere-Programmierung.md",
       "version": "1.0.2",
-      "reviewedAt": "2026-10-20",
-      "normalizedSha256": "f5e049b8e63595606ff5f8246c55e2dd21217e06c222032ee6230a9483ab030a",
+      "reviewedAt": "2026-12-18",
+      "normalizedSha256": "67af99f62dc0a6b2dd2a5da36c1d5093a541503f4e8f65516b0aecb324b85c40",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -664,7 +664,7 @@
       "path": "docs/secure-development/mitgeltende-dokumente/Verzahnung_Richtlinie_Checklisten_Spec-Kit-Presets.md",
       "version": "1.5.3",
       "reviewedAt": "2026-12-18",
-      "normalizedSha256": "702e93704405090c3daa785495fc19b676fe3a63c85d576acf0861ed9206d58a",
+      "normalizedSha256": "6e821702dac79bb7a172f1fb5552bba2ac01d57da08bb8f39c669965c417c847",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -693,8 +693,8 @@
       "sourceClass": "ManagedReference",
       "path": "docs/secure-development/README.md",
       "version": "Managed",
-      "reviewedAt": "2026-10-20",
-      "normalizedSha256": "ef30beff06360af1a8f8ea04beb445114de43771a2adf366b6eec46534dfb325",
+      "reviewedAt": "2026-12-18",
+      "normalizedSha256": "cbc50822299d08afbbd4ecb1feaa74f97e966a3209f195374b16fdb1cf5d3c8f",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -784,13 +784,13 @@
       "path": "constitution.md",
       "version": "Current",
       "reviewedAt": "2026-12-18",
-      "normalizedSha256": "98be9ec4c756c0d14094c2838f28a9fb8c7790af388b505ca98e19e7f4bb6e63",
+      "normalizedSha256": "338d464b5abb9243bfaff0c5e90e4e099dcea488624d6a533c5227bf385613bd",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
       },
       "freshness": "Revalidated",
-      "locator": "Constitution v1.19.0",
+      "locator": "Constitution v1.20.0",
       "findingIds": []
     },
     {
@@ -799,13 +799,13 @@
       "path": ".specify/memory/constitution.md",
       "version": "Current",
       "reviewedAt": "2026-12-18",
-      "normalizedSha256": "98be9ec4c756c0d14094c2838f28a9fb8c7790af388b505ca98e19e7f4bb6e63",
+      "normalizedSha256": "338d464b5abb9243bfaff0c5e90e4e099dcea488624d6a533c5227bf385613bd",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
       },
       "freshness": "Revalidated",
-      "locator": "Constitution v1.19.0",
+      "locator": "Constitution v1.20.0",
       "findingIds": []
     },
     {
@@ -1264,7 +1264,7 @@
       "path": "AGENTS.md",
       "version": "Current",
       "reviewedAt": "2026-12-18",
-      "normalizedSha256": "7b08da4ada921682f865d777183608f68518e68b1a8d1d9227de4c303bb6c227",
+      "normalizedSha256": "88015858c4bc0ef76d8c6b8b29350ff3ba4b8ef331119beed2143178b80d82cb",
       "scope": {
         "de": "Zeilenspezifischer aktueller Nachweis aus AGENTS.md; der Hash beweist Inhalt, nicht automatisch Erfuellung.",
         "en": "Current row-specific evidence from AGENTS.md; the hash proves content, not automatic fulfilment."
@@ -1364,13 +1364,13 @@
       "evidence": [
         {
           "path": "constitution.md",
-          "locator": "Constitution v1.19.0",
-          "observedAt": "2026-09-12",
+          "locator": "Constitution v1.20.0",
+          "observedAt": "2026-12-18",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-01-01 ist durch constitution.md am exakten Locator 'Constitution v1.19.0' belegt. Der am 2026-09-12 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Fulfilled.",
-            "en": "CL-01-01 is bound to constitution.md at the exact locator 'Constitution v1.19.0'. The content observed on 2026-09-12 as Revalidated supports only the Applicable / Fulfilled disposition."
+            "de": "CL-01-01 ist durch constitution.md am exakten Locator 'Constitution v1.20.0' belegt. Der am 2026-12-18 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Fulfilled.",
+            "en": "CL-01-01 is bound to constitution.md at the exact locator 'Constitution v1.20.0'. The content observed on 2026-12-18 as Revalidated supports only the Applicable / Fulfilled disposition."
           }
         },
         {
@@ -1615,13 +1615,13 @@
         },
         {
           "path": "constitution.md",
-          "locator": "Constitution v1.19.0",
-          "observedAt": "2026-09-12",
+          "locator": "Constitution v1.20.0",
+          "observedAt": "2026-12-18",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-01-05 ist durch constitution.md am exakten Locator 'Constitution v1.19.0' belegt. Der am 2026-09-12 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
-            "en": "CL-01-05 is bound to constitution.md at the exact locator 'Constitution v1.19.0'. The content observed on 2026-09-12 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
+            "de": "CL-01-05 ist durch constitution.md am exakten Locator 'Constitution v1.20.0' belegt. Der am 2026-12-18 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
+            "en": "CL-01-05 is bound to constitution.md at the exact locator 'Constitution v1.20.0'. The content observed on 2026-12-18 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
           }
         },
         {
@@ -1855,13 +1855,13 @@
         },
         {
           "path": "constitution.md",
-          "locator": "Constitution v1.19.0",
-          "observedAt": "2026-09-12",
+          "locator": "Constitution v1.20.0",
+          "observedAt": "2026-12-18",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-01-09 ist durch constitution.md am exakten Locator 'Constitution v1.19.0' belegt. Der am 2026-09-12 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
-            "en": "CL-01-09 is bound to constitution.md at the exact locator 'Constitution v1.19.0'. The content observed on 2026-09-12 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
+            "de": "CL-01-09 ist durch constitution.md am exakten Locator 'Constitution v1.20.0' belegt. Der am 2026-12-18 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
+            "en": "CL-01-09 is bound to constitution.md at the exact locator 'Constitution v1.20.0'. The content observed on 2026-12-18 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
           }
         },
         {
@@ -1938,13 +1938,13 @@
         },
         {
           "path": "constitution.md",
-          "locator": "Constitution v1.19.0",
-          "observedAt": "2026-09-12",
+          "locator": "Constitution v1.20.0",
+          "observedAt": "2026-12-18",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-01-10 ist durch constitution.md am exakten Locator 'Constitution v1.19.0' belegt. Der am 2026-09-12 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
-            "en": "CL-01-10 is bound to constitution.md at the exact locator 'Constitution v1.19.0'. The content observed on 2026-09-12 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
+            "de": "CL-01-10 ist durch constitution.md am exakten Locator 'Constitution v1.20.0' belegt. Der am 2026-12-18 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
+            "en": "CL-01-10 is bound to constitution.md at the exact locator 'Constitution v1.20.0'. The content observed on 2026-12-18 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
           }
         },
         {
@@ -7762,13 +7762,13 @@
       "evidence": [
         {
           "path": "constitution.md",
-          "locator": "Constitution v1.19.0",
-          "observedAt": "2026-09-12",
+          "locator": "Constitution v1.20.0",
+          "observedAt": "2026-12-18",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-08-13 ist durch constitution.md am exakten Locator 'Constitution v1.19.0' belegt. Der am 2026-09-12 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Fulfilled.",
-            "en": "CL-08-13 is bound to constitution.md at the exact locator 'Constitution v1.19.0'. The content observed on 2026-09-12 as Revalidated supports only the Applicable / Fulfilled disposition."
+            "de": "CL-08-13 ist durch constitution.md am exakten Locator 'Constitution v1.20.0' belegt. Der am 2026-12-18 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Fulfilled.",
+            "en": "CL-08-13 is bound to constitution.md at the exact locator 'Constitution v1.20.0'. The content observed on 2026-12-18 as Revalidated supports only the Applicable / Fulfilled disposition."
           }
         },
         {
