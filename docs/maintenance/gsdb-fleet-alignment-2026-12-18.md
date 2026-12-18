@@ -48,3 +48,15 @@ Git-Basis / Git base · `699f69357b68fea4eeb9af14287efb5c6a908080`
 - `docs/security/secure-development/2026-10-24-tinycalc-stable-preset-rollout/baseline.json` · `docs/secure-development/mitgeltende-dokumente/Verzahnung_Richtlinie_Checklisten_Spec-Kit-Presets.md`
   - SHA-256 vorher / before · `702e93704405090c3daa785495fc19b676fe3a63c85d576acf0861ed9206d58a`
   - SHA-256 nachher / after · `6e821702dac79bb7a172f1fb5552bba2ac01d57da08bb8f39c669965c417c847`
+- `docs/security/secure-development/2026-10-20-tinycalc-gsdb344/rl-se-assessment-matrix.json` · `docs/secure-development/Checklistensammelband_Sichere-Entwicklung.md`
+  - SHA-256 vorher / before · `9f4eda3b2774b90318d838870b67e7ac10dafb8470e495e808bcca534a8b1699`
+  - SHA-256 nachher / after · `55f48da11d9f7f4ad530a0960e21575c620884d75d9fc6e98cf9f007758dd2a3`
+- `docs/security/secure-development/2026-10-20-tinycalc-gsdb344/rl-se-assessment-matrix.json` · `docs/secure-development/checklisten/CL_09_KI-Codeerzeugung.md`
+  - SHA-256 vorher / before · `1a1c97d69b74026d76c76e620b4160e54a4f3bfb2c09d6b5f60f891e2a8b7c62`
+  - SHA-256 nachher / after · `0744dda0e89c8b07b5e35cd306c2871d2f2feff9755b5d34e094ac462e2191fb`
+- `docs/security/secure-development/2026-10-20-tinycalc-gsdb344/rl-se-assessment-matrix.json` · `docs/secure-development/mitgeltende-dokumente/Leitlinie_Sichere-Programmierung.md`
+  - SHA-256 vorher / before · `f5e049b8e63595606ff5f8246c55e2dd21217e06c222032ee6230a9483ab030a`
+  - SHA-256 nachher / after · `67af99f62dc0a6b2dd2a5da36c1d5093a541503f4e8f65516b0aecb324b85c40`
+- `docs/security/secure-development/2026-10-20-tinycalc-gsdb344/rl-se-assessment-matrix.json` · `docs/secure-development/mitgeltende-dokumente/Verzahnung_Richtlinie_Checklisten_Spec-Kit-Presets.md`
+  - SHA-256 vorher / before · `702e93704405090c3daa785495fc19b676fe3a63c85d576acf0861ed9206d58a`
+  - SHA-256 nachher / after · `6e821702dac79bb7a172f1fb5552bba2ac01d57da08bb8f39c669965c417c847`
