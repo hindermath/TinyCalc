@@ -324,9 +324,9 @@ authoritative. Never use statistics to rate learners.
 
 *Require macOS on Apple Silicon with .NET 11 and C# 15. Prefer Rider. VS Code is optional. Windows, WSL2/Ubuntu and Linux compatibility checks are optional. Report missing or failed runs. Security, integrity and supply-chain checks remain mandatory on any runner.*
 
-Sprachadapter verwenden ausschließlich veröffentlichte, geprüfte NuGet-Versionen. TC2, TC4 und TC5 brauchen zusätzlich M1, M2 und M3. Bewahre vorhandene Vertrags-IDs und isolierte Aufrufzustände. Die Serie in requirements/intakes/series/ ist maßgeblich. requirements/roadmap.md erklärt die Übergaben. Die lokalen 14 Presets stehen in .specify/presets/.registry. Historische Installationsstände sind keine Upgrade-Anweisung.
+Sprachadapter verwenden ausschließlich veröffentlichte, geprüfte NuGet-Versionen. TC2, TC4 und TC5 brauchen zusätzlich M1, M2 und M3. Bewahre vorhandene Vertrags-IDs und isolierte Aufrufzustände. Die Serie in requirements/intakes/series/ ist maßgeblich. requirements/roadmap.md erklärt die Übergaben. Die lokalen 15 Presets stehen in .specify/presets/.registry. Historische Installationsstände sind keine Upgrade-Anweisung.
 
-*Adapters use verified published NuGet pins only. TC2, TC4 and TC5 also require M1, M2 and M3. Preserve existing contract IDs and isolate calls. The series manifest governs order. See requirements/roadmap.md for handoffs. The local 14-preset inventory is in .specify/presets/.registry. Historical snapshots do not request upgrades.*
+*Adapters use verified published NuGet pins only. TC2, TC4 and TC5 also require M1, M2 and M3. Preserve existing contract IDs and isolate calls. The series manifest governs order. See requirements/roadmap.md for handoffs. The local 15-preset inventory is in .specify/presets/.registry. Historical snapshots do not request upgrades.*
 
 ## Agentenvorlagen / Agent templates
 
@@ -340,3 +340,15 @@ Track only the nine approved Spec Kit prompts under `.codex/`.
 Keep personal settings and sessions in your user profile outside the project.
 Review new templates before adding their exact paths to `scripts/config/agent-template-paths.txt`.
 Every listed file still undergoes content checks. Use the command above to check the Git index.
+
+<!-- fleet-security-2026-12 -->
+## Gemeinsame Sicherheitsprüfung / Shared security review
+
+DE: Vor der Planung `constitution.md` und die passende Projektzeile lesen.
+Auf Level 2 NIST SSDF und CWE Top 25 anwenden. Nach XVI–XIX Lieferkette,
+Bedrohungen, Vertrauensgrenzen und Pflichten mit Begründung und Belegen prüfen.
+
+EN: Read `constitution.md` and the relevant project row before planning.
+Apply NIST SSDF and CWE Top 25 at Level 2. Under XVI–XIX assess supply
+chains, threats, trust boundaries and obligations. Record reasons and evidence.
+<!-- /fleet-security-2026-12 -->
