@@ -1043,7 +1043,7 @@ Sprachadapter verwenden ausschließlich veröffentlichte, geprüfte NuGet-Versio
 
 | Preset | Version | Priorität / Priority |
 |---|---|---:|
-| constitution-governance | 0.1.3 | 5 |
+| constitution-governance | 0.1.4 | 5 |
 | security-governance | 0.7.5 | 10 |
 | secure-development-assurance-governance | 0.1.11 | 15 |
 | architecture-governance | 0.6.6 | 20 |

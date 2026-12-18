@@ -664,7 +664,7 @@
       "path": "docs/secure-development/mitgeltende-dokumente/Verzahnung_Richtlinie_Checklisten_Spec-Kit-Presets.md",
       "version": "1.5.3",
       "reviewedAt": "2026-12-18",
-      "normalizedSha256": "6e821702dac79bb7a172f1fb5552bba2ac01d57da08bb8f39c669965c417c847",
+      "normalizedSha256": "702e93704405090c3daa785495fc19b676fe3a63c85d576acf0861ed9206d58a",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -784,7 +784,7 @@
       "path": "constitution.md",
       "version": "Current",
       "reviewedAt": "2026-12-18",
-      "normalizedSha256": "36f3318ee0c62b15678fc40fd4f2075ee1bfa96d9eea95c38793fa038f02ff78",
+      "normalizedSha256": "13ba1f002802adddf3e1bbe94485fb26f6a182439174a510878ab94969c1cd5e",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -799,7 +799,7 @@
       "path": ".specify/memory/constitution.md",
       "version": "Current",
       "reviewedAt": "2026-12-18",
-      "normalizedSha256": "36f3318ee0c62b15678fc40fd4f2075ee1bfa96d9eea95c38793fa038f02ff78",
+      "normalizedSha256": "13ba1f002802adddf3e1bbe94485fb26f6a182439174a510878ab94969c1cd5e",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -1264,7 +1264,7 @@
       "path": "AGENTS.md",
       "version": "Current",
       "reviewedAt": "2026-12-18",
-      "normalizedSha256": "55792da74ea17141a404fa7f4a4628cbe664a1ee1fa612cca52b8d6e5d942ebb",
+      "normalizedSha256": "2fc382925f66c86ba5646859a351ed668f2bc8a87b71ca8bd217e24ced02fbdc",
       "scope": {
         "de": "Zeilenspezifischer aktueller Nachweis aus AGENTS.md; der Hash beweist Inhalt, nicht automatisch Erfuellung.",
         "en": "Current row-specific evidence from AGENTS.md; the hash proves content, not automatic fulfilment."
@@ -1279,7 +1279,7 @@
       "path": ".specify/presets/.registry",
       "version": "Current",
       "reviewedAt": "2026-12-18",
-      "normalizedSha256": "b9791ba5dd864cb4df509e855a763fc4157541e76f5be1b85bc84416a541390e",
+      "normalizedSha256": "4e580cde8cfb7bbd6e42b8838fba4d0d9c0012444ebb6cef3da22caf8ae2b630",
       "scope": {
         "de": "Zeilenspezifischer aktueller Nachweis aus .specify/presets/.registry; der Hash beweist Inhalt, nicht automatisch Erfuellung.",
         "en": "Current row-specific evidence from .specify/presets/.registry; the hash proves content, not automatic fulfilment."
@@ -1337,9 +1337,9 @@
       "sourceId": "PRESET-constitution-governance",
       "sourceClass": "Preset",
       "path": ".specify/presets/constitution-governance/preset.yml",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "reviewedAt": "2026-12-18",
-      "normalizedSha256": "c4acc04d5153c035ed03c3fb3c7c19b8d84e82ead18f43fbd84c90c447f2c8f8",
+      "normalizedSha256": "6980fce30f360af5b95ddb8d1824d78ddfc2cd5d4d82db0b2f6873f41ac6da01",
       "scope": {
         "de": "Version und Priorität der Verfassungsbefehle. Die Installation bestätigt keine Sicherheitskontrolle.",
         "en": "Version and priority of constitution commands. Installation does not prove a security control."
@@ -12781,7 +12781,7 @@
     },
     {
       "presetId": "constitution-governance",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "priority": 5,
       "standardMatrixMember": true,
       "applicability": "Applicable",

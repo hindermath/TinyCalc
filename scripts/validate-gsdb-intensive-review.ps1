@@ -72,7 +72,7 @@ $script:ExpectedPresets = [ordered]@{
     'agent-parity-governance' = @{ Version = '0.4.6'; Priority = 60; Standard = $true; Families = @('CL-09', 'CL-10', 'CL-12'); Gates = @('025', '026') }
     'architecture-governance' = @{ Version = '0.6.6'; Priority = 20; Standard = $true; Families = @('CL-02', 'CL-04'); Gates = @('010', '015', '016', '017', '018') }
     'autonomous-run-governance' = @{ Version = '0.4.12'; Priority = 70; Standard = $true; Families = @('CL-05', 'CL-09', 'CL-12'); Gates = @('001', '002', '027', '028', '029', '030', '031', '032', '033') }
-    'constitution-governance' = @{ Version = '0.1.3'; Priority = 5; Standard = $true; Families = @(); Gates = @('003') }
+    'constitution-governance' = @{ Version = '0.1.4'; Priority = 5; Standard = $true; Families = @(); Gates = @('003') }
     'cross-platform-governance' = @{ Version = '0.2.6'; Priority = 50; Standard = $true; Families = @('CL-05', 'CL-10'); Gates = @('021', '023', '026') }
     'intake-authoring-governance' = @{ Version = '0.3.14'; Priority = 64; Standard = $true; Families = @('CL-09', 'CL-12'); Gates = @('001', '032', '033') }
     'intake-review-governance' = @{ Version = '0.2.9'; Priority = 65; Standard = $true; Families = @('CL-08', 'CL-09', 'CL-12'); Gates = @('001', '028', '032') }
