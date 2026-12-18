@@ -9,25 +9,25 @@ Git-bound inventory and activity; not a measure of quality, learning performance
 
 | Kennzahl / Metric | Wert / Value |
 | --- | --- |
-| Textdateien / Text files | 2482 |
-| Textzeilen / Text lines | 499588 |
-| Aktivtage / Active days | 116 |
-| Stichtag / As of | 2026-12-13 |
+| Textdateien / Text files | 2541 |
+| Textzeilen / Text lines | 504845 |
+| Aktivtage / Active days | 119 |
+| Stichtag / As of | 2026-12-18 |
 | Fensterbeginn / Window start | 2025-12-21 |
 | Zeitzone / Time zone | UTC |
 
 Quellrevision / Source revision:
-cc1ad1bcd3da276548db1ad001ae85f29be365e5
+df0c562e33bc5433ec55b53dbc0aafa5cdfa2420
 
 ### Artefakte / Artifacts
 
 | Kategorie / Category | Dateien / Files | Zeilen / Lines |
 | --- | ---: | ---: |
 | Production | 22 | 3275 |
-| Tests | 126 | 17955 |
-| Documentation | 1786 | 379602 |
-| Scripts | 152 | 38203 |
-| Configuration | 385 | 56872 |
+| Tests | 126 | 18170 |
+| Documentation | 1842 | 384350 |
+| Scripts | 155 | 38481 |
+| Configuration | 385 | 56888 |
 | DataMedia | 0 | 0 |
 | Other | 11 | 3681 |
 
@@ -51,11 +51,11 @@ Sa/Sa  0 0 0 0 0 0 4 0 0 4 0 0 0 2 0 0 0 0 0 0 0 0 1 0 0 3
 ```text
 Wochen / Weeks 27..52 | 2026-06-21..2026-12-19
 So/Su  0 0 0 1 4 4 0 4 0 0 4 4 4 3 0 4 0 4 0 0 4 0 0 0 4 4
-Mo/Mo  0 3 1 4 0 0 0 0 2 0 0 0 0 0 3 3 3 0 0 0 2 0 2 4 2 -
-Di/Tu  0 2 0 3 4 4 0 0 0 0 4 3 4 0 0 4 0 4 0 4 0 0 0 0 0 -
-Mi/We  0 2 0 0 2 4 0 0 0 0 0 0 0 0 0 3 0 4 0 4 0 0 0 0 0 -
-Do/Th  0 0 0 1 4 0 0 4 0 0 3 0 0 0 0 3 0 0 2 4 4 0 0 0 0 -
-Fr/Fr  2 3 4 4 4 1 0 0 0 0 4 4 2 0 0 3 0 4 3 0 4 4 0 0 0 -
+Mo/Mo  0 3 1 4 0 0 0 0 2 0 0 0 0 0 3 3 3 0 0 0 2 0 2 4 2 1
+Di/Tu  0 2 0 3 4 4 0 0 0 0 4 3 4 0 0 4 0 4 0 4 0 0 0 0 0 0
+Mi/We  0 2 0 0 2 4 0 0 0 0 0 0 0 0 0 3 0 4 0 4 0 0 0 0 0 1
+Do/Th  0 0 0 1 4 0 0 4 0 0 3 0 0 0 0 3 0 0 2 4 4 0 0 0 0 0
+Fr/Fr  2 3 4 4 4 1 0 0 0 0 4 4 2 0 0 3 0 4 3 0 4 4 0 0 0 4
 Sa/Sa  0 4 4 0 4 2 0 4 0 4 4 4 4 2 4 4 0 4 0 0 1 0 0 4 4 -
 ```
 
@@ -177,6 +177,9 @@ Sa/Sa  0 4 4 0 4 2 0 4 0 4 4 4 4 2 4 4 0 4 0 0 1 0 0 4 4 -
 | 2026-12-07 | 174 | 55 |
 | 2026-12-12 | 11231 | 1313 |
 | 2026-12-13 | 15158 | 206 |
+| 2026-12-14 | 27 | 27 |
+| 2026-12-16 | 16 | 5 |
+| 2026-12-18 | 6627 | 1381 |
 
 ### Abdeckung / Coverage
 
