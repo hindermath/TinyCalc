@@ -784,7 +784,7 @@
       "path": "constitution.md",
       "version": "Current",
       "reviewedAt": "2026-12-18",
-      "normalizedSha256": "13ba1f002802adddf3e1bbe94485fb26f6a182439174a510878ab94969c1cd5e",
+      "normalizedSha256": "98be9ec4c756c0d14094c2838f28a9fb8c7790af388b505ca98e19e7f4bb6e63",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -799,7 +799,7 @@
       "path": ".specify/memory/constitution.md",
       "version": "Current",
       "reviewedAt": "2026-12-18",
-      "normalizedSha256": "13ba1f002802adddf3e1bbe94485fb26f6a182439174a510878ab94969c1cd5e",
+      "normalizedSha256": "98be9ec4c756c0d14094c2838f28a9fb8c7790af388b505ca98e19e7f4bb6e63",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -1264,7 +1264,7 @@
       "path": "AGENTS.md",
       "version": "Current",
       "reviewedAt": "2026-12-18",
-      "normalizedSha256": "2fc382925f66c86ba5646859a351ed668f2bc8a87b71ca8bd217e24ced02fbdc",
+      "normalizedSha256": "7b08da4ada921682f865d777183608f68518e68b1a8d1d9227de4c303bb6c227",
       "scope": {
         "de": "Zeilenspezifischer aktueller Nachweis aus AGENTS.md; der Hash beweist Inhalt, nicht automatisch Erfuellung.",
         "en": "Current row-specific evidence from AGENTS.md; the hash proves content, not automatic fulfilment."
@@ -1279,7 +1279,7 @@
       "path": ".specify/presets/.registry",
       "version": "Current",
       "reviewedAt": "2026-12-18",
-      "normalizedSha256": "4e580cde8cfb7bbd6e42b8838fba4d0d9c0012444ebb6cef3da22caf8ae2b630",
+      "normalizedSha256": "a6503a349df92737e7ac9a4e908d592a218be6067ff68e7e8d5f2f0c53c69002",
       "scope": {
         "de": "Zeilenspezifischer aktueller Nachweis aus .specify/presets/.registry; der Hash beweist Inhalt, nicht automatisch Erfuellung.",
         "en": "Current row-specific evidence from .specify/presets/.registry; the hash proves content, not automatic fulfilment."
@@ -1337,9 +1337,9 @@
       "sourceId": "PRESET-constitution-governance",
       "sourceClass": "Preset",
       "path": ".specify/presets/constitution-governance/preset.yml",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "reviewedAt": "2026-12-18",
-      "normalizedSha256": "6980fce30f360af5b95ddb8d1824d78ddfc2cd5d4d82db0b2f6873f41ac6da01",
+      "normalizedSha256": "c87403197a45600e0e7528047841dab5b6c4f1757c44e8a53bf61bd2a3c5d23f",
       "scope": {
         "de": "Version und Priorität der Verfassungsbefehle. Die Installation bestätigt keine Sicherheitskontrolle.",
         "en": "Version and priority of constitution commands. Installation does not prove a security control."
@@ -12781,7 +12781,7 @@
     },
     {
       "presetId": "constitution-governance",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "priority": 5,
       "standardMatrixMember": true,
       "applicability": "Applicable",
