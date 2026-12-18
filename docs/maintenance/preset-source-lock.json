@@ -3,6 +3,14 @@
   "purpose": "Source provenance only; not an installation or rollout profile",
   "presets": [
     {
+      "id": "constitution-governance",
+      "tag": "v0.1.3",
+      "commit": "6086a317cefebb8dab33c63aa99e44d865cda8a5",
+      "repository": "https://github.com/hindermath/spec-kit-preset-constitution-governance",
+      "archiveUrl": "https://github.com/hindermath/spec-kit-preset-constitution-governance/archive/refs/tags/v0.1.3.zip",
+      "archiveSha256": "a41b0dfe5a112137c1b776f6b1ebb0c85d4c05a3f5059f8a8cf39b10b312cfa9"
+    },
+    {
       "id": "security-governance",
       "tag": "v0.7.5",
       "commit": "394c396b4f5c27f4c5e52513944124075c649002",

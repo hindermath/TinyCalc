@@ -107,7 +107,7 @@
               "sourceClass"
             ]
           },
-          "minContains": 14
+          "minContains": 15
         }
       ]
     },
@@ -127,8 +127,8 @@
     },
     "presetAssessments": {
       "type": "array",
-      "minItems": 14,
-      "maxItems": 14,
+      "minItems": 15,
+      "maxItems": 15,
       "items": {
         "$ref": "#/$defs/presetAssessment"
       }
@@ -780,6 +780,7 @@
             "intake-sequencing-governance",
             "autonomous-run-governance",
             "parallel-autonomous-run-governance",
+            "constitution-governance",
             "project-statistics-governance"
           ]
         },
@@ -1005,10 +1006,10 @@
           "minimum": 30
         },
         "presetTotal": {
-          "const": 14
+          "const": 15
         },
         "standardPresetTotal": {
-          "const": 8
+          "const": 15
         },
         "externalDutyTotal": {
           "type": "integer",

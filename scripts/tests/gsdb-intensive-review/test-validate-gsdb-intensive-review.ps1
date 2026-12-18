@@ -265,9 +265,9 @@ try {
             $Preset = $Document.presetAssessments | Where-Object presetId -eq 'project-statistics-governance'
             switch ($Mutation) {
                 'Version' { $Preset.version = '0.0.0' }
-                'Priority' { $Preset.priority = 90 }
+                'Priority' { $Preset.priority = 91 }
                 'ControlClaim' { $Preset.mappedChecklistIds = @('CL-01-01') }
-                'StandardMatrix' { $Preset.standardMatrixMember = $true }
+                'StandardMatrix' { $Preset.standardMatrixMember = $false }
             }
         }
         Assert-GsdbFailure -Assessment $StatisticsDrift -ExpectedCode 'GSDB008'
