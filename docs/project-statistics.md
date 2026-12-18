@@ -1188,25 +1188,25 @@ Profil 2 verwendet Git-getrackte Textdateien und sichtbare Git-Aktivitaet. Die W
 
 | Kennzahl / Metric | Wert / Value |
 |---|---:|
-| Textbasis / Text base | 493665 lines |
+| Textbasis / Text base | 493694 lines |
 | Textdateien / Text files | 2496 |
 | Beobachtbarer Zeitraum / Observable period | 2025-12-21..2026-12-18 |
 | Aktivtage / Active days | 120 |
-| Relevante Commits / Relevant commits | 404 |
-| Zeilen je Aktivtag / Lines per active day | 4113.9 |
+| Relevante Commits / Relevant commits | 405 |
+| Zeilen je Aktivtag / Lines per active day | 4114.1 |
 | Peak-Tag im Fenster / Peak day in window | 2026-10-24 / 58461 |
 | Peak-Woche im Fenster / Peak week in window | 2026-10-18 / 106574 |
 | Laengste Serie / Longest streak | 8 days |
 | Speedup vs. 80 lines/day | 51.4x |
 | Speedup vs. 125 lines/day | 32.9x |
-| Methodik / Methodology | v2; source `398c6f4a0fb5` |
+| Methodik / Methodology | v2; source `216670c00a9f` |
 
 ### Artefaktmix / Artifact Mix
 
 ```text
 Produktiv / Production          [#...................]   0.7% | 3275
 Tests                           [#...................]   3.5% | 17209
-Dokumentation / Documentation   [###############.....]  76.9% | 379433
+Dokumentation / Documentation   [###############.....]  76.9% | 379462
 Skripte / Scripts               [##..................]   7.6% | 37551
 Konfiguration / Configuration   [##..................]  10.6% | 52516
 Daten und Medien / Data and media [....................]   0.0% | 0
@@ -1370,7 +1370,7 @@ Die Faktoren vergleichen sichtbare Lieferdichte mit den dokumentierten manuellen
 Scale: 0..5000 lines/day
 Experienced manual [#...................] 80
 Thorsten solo      [#...................] 125
-Visible repository [################....] 4113.9
+Visible repository [################....] 4114.1
 ```
 
 Die gemeinsame Skala vergleicht Referenzen und sichtbare Lieferdichte. Sie schreibt die Git-Aktivitaet keiner Person oder KI pauschal zu.
@@ -1396,6 +1396,6 @@ DE: Das Fenster beginnt am 2025-12-21 und endet am 2026-12-18. Es enthaelt 120 a
 | 2026-09 | 70997 |
 | 2026-10 | 167479 |
 | 2026-11 | 104868 |
-| 2026-12 | 51896 |
+| 2026-12 | 52165 |
 
 <!-- project-statistics-v2:end -->
