@@ -874,7 +874,7 @@
       "path": ".github/workflows/release-please.yml",
       "version": "Unversioned",
       "reviewedAt": "2026-12-16",
-      "normalizedSha256": "2adf9426ddbc929ab28e1a54f4dba901086e3a035b0de3dd6b47952611d76754",
+      "normalizedSha256": "935cba832cbadbee5eb06e9f60dd4d13893ba08af15d5ef8146233a5efa04107",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
