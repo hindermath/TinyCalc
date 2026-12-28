@@ -24,7 +24,8 @@
       },
       {
         "files": [
-          "README.md"
+          "README.md",
+          "README.en.md"
         ]
       },
       {
@@ -42,6 +43,11 @@
       }
     ],
     "resource": [
+      {
+        "files": [
+          "scripts/config/spec-kit-constitution-governance-presets.json"
+        ]
+      },
       {
         "files": [
           ".github/DEPENDENCY-MAINTENANCE.md",
@@ -128,6 +134,13 @@
       "default",
       "docs/docfx-template"
     ],
+    "fileMetadata": {
+      "_lang": {
+        "README.en.md": "en",
+        "docs/**/*.en.md": "en",
+        "docs/**/*.EN.md": "en"
+      }
+    },
     "globalMetadata": {
       "_lang": "de",
       "_appName": "MicroCalc",

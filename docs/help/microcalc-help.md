@@ -1,5 +1,7 @@
 # MicroCalc Help (Migrated)
 
+[Erste Übung – Tabellenkalkulation](../lernweg.md) · [First exercise – Spreadsheet](../lernweg.en.md)
+
 ## Aktueller Portvertrag / Current port contract
 
 Deutsch: Feature 006 ist lokal implementiert; Plattform- und Produktabnahme
