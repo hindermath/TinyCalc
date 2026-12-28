@@ -1,7 +1,16 @@
 # MicroCalc .NET 11 (Terminal.Gui)
 
-Model Routing Governance **0.2.6** und Autonomous Run Governance **0.4.10**:
-Diese Lieferung aktualisiert die lokale Preset-Integration und den geprüften
+[Deutscher Lernweg](docs/lernweg.md) · [English introduction](README.en.md)
+
+Eine Zelle speichert einen Wert oder eine Formel. MicroCalc überträgt eine ältere Tabellenkalkulation in ein modernes Terminal. Prüfe zuerst, ob der eingebaute Kurztest funktioniert.
+
+**Dein Einstieg ab dem ersten Ausbildungsjahr**
+
+[Tabellenkalkulation](docs/lernweg.md) mit Startordner, Beispiel und Fehlerhilfe.
+Weiterlesen – [Bedienung und historische Hilfe](./docs/help/microcalc-help.md).
+
+Früherer Stand / Earlier versions – Model Routing Governance **0.2.6** und Autonomous Run Governance **0.4.10**.
+Diese Lieferung aktualisierte die lokale Preset-Integration und den geprüften
 normalen Ausführungspfad. [Nachweis und Grenzen](docs/maintenance/model-routing-v026-installation.md).
 
 [Aktueller Dokumentationspatch-Pilot / Current documentation patch pilot](docs/maintenance/documentation-patch-pilot-2026-10-24.md).
@@ -250,7 +259,7 @@ dotnet test MicroCalc.sln
 Optionaler Smoke-Run:
 
 ```bash
-dotnet run --no-build --project src/MicroCalc.Tui/MicroCalc.Tui.csproj -- --smoke
+dotnet run --project src/MicroCalc.Tui/MicroCalc.Tui.csproj -- --smoke
 ```
 
 ## CI
