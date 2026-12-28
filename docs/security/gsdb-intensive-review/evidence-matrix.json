@@ -693,8 +693,8 @@
       "sourceClass": "ManagedReference",
       "path": "docs/secure-development/README.md",
       "version": "Managed",
-      "reviewedAt": "2026-12-18",
-      "normalizedSha256": "cbc50822299d08afbbd4ecb1feaa74f97e966a3209f195374b16fdb1cf5d3c8f",
+      "reviewedAt": "2026-12-28",
+      "normalizedSha256": "4c8887c5b64c3d0cbfa1f986a253b98c2c961b8e5355b414a5fe146092572323",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."

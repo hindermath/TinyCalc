@@ -1,5 +1,18 @@
 # Quelleninventar der GSDB-Intensivprüfung / GSDB Intensive Review Source Inventory
 
+## Verweise zu den Checklisten / Checklist links (2026-12-28)
+
+DE: Bei SRC-032 haben sich nur zwei Links und ihre Beschriftungen geändert.
+Der Kapitelüberblick führt zu denselben zwölf Einzelchecklisten. Der zweite
+Link öffnet die Übersicht der mitgeltenden Dokumente. Beide Ziele wurden mit
+den Quelldateien abgeglichen. Die Bewertung der Anforderungen und die Freigaben
+bleiben unverändert. [Bisherige Prüfmatrix](https://github.com/hindermath/TinyCalc/blob/8314c9457c0f623cfe3dd42b7dfa3d4dd8a41bde/docs/security/gsdb-intensive-review/evidence-matrix.json).
+
+EN: Only two links and their labels changed in SRC-032. The chapter overview
+links to the same twelve checklists. The second link opens the related
+documents index. Both targets were checked against the source files.
+Assessments and approvals are unchanged. [Previous evidence matrix](https://github.com/hindermath/TinyCalc/blob/8314c9457c0f623cfe3dd42b7dfa3d4dd8a41bde/docs/security/gsdb-intensive-review/evidence-matrix.json).
+
 ## TinyCalc-Toolchain / TinyCalc toolchain: 2026-12-06
 
 DE: Nachprüfung nur für die zwei bytegleichen Constitution-Dateien nach der
