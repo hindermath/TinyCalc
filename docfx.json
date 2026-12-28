@@ -45,6 +45,11 @@
     "resource": [
       {
         "files": [
+          "scripts/config/spec-kit-constitution-governance-presets.json"
+        ]
+      },
+      {
+        "files": [
           ".github/DEPENDENCY-MAINTENANCE.md",
           ".github/workflows/ci.yml",
           ".github/workflows/linked-intake-evidence-native-proof.yml",
@@ -129,6 +134,13 @@
       "default",
       "docs/docfx-template"
     ],
+    "fileMetadata": {
+      "_lang": {
+        "README.en.md": "en",
+        "docs/**/*.en.md": "en",
+        "docs/**/*.EN.md": "en"
+      }
+    },
     "globalMetadata": {
       "_lang": "de",
       "_appName": "MicroCalc",
