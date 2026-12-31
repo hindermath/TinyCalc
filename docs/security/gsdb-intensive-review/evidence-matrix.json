@@ -17,9 +17,9 @@
       "sourceId": "PRESET-a11y-governance",
       "sourceClass": "Preset",
       "path": ".specify/presets/a11y-governance/preset.yml",
-      "version": "0.4.7",
-      "reviewedAt": "2026-11-13",
-      "normalizedSha256": "6d95e3a0a7932226030403d23c5a1e61f2864dc66bf42d033a4a8907594e7d2e",
+      "version": "0.4.10",
+      "reviewedAt": "2026-12-31",
+      "normalizedSha256": "f051693ea7ef7342509fe5d5e7a02a6504b1fac23fb550a7726e5dabe23814a3",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -32,9 +32,9 @@
       "sourceId": "PRESET-agent-parity-governance",
       "sourceClass": "Preset",
       "path": ".specify/presets/agent-parity-governance/preset.yml",
-      "version": "0.4.6",
-      "reviewedAt": "2026-11-13",
-      "normalizedSha256": "0e8ca0a24c608d7b1131e4ed5e8d78e809b82dca5c0939ba0a5730f033864bde",
+      "version": "0.6.1",
+      "reviewedAt": "2026-12-31",
+      "normalizedSha256": "11cb4f87b7f6d283b1f5f56d04152136d8a66824ff145efdee7f9bc77c0021c6",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -47,9 +47,9 @@
       "sourceId": "PRESET-architecture-governance",
       "sourceClass": "Preset",
       "path": ".specify/presets/architecture-governance/preset.yml",
-      "version": "0.6.6",
-      "reviewedAt": "2026-11-13",
-      "normalizedSha256": "5b136aeaf0826185829394f8297751702b901673443d3f9c67cdd24643e93c63",
+      "version": "0.6.8",
+      "reviewedAt": "2026-12-31",
+      "normalizedSha256": "3ee40bde926971f7032de3aafad39c5047090a6b6686d0fa92f3ad15b56601c9",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -62,9 +62,9 @@
       "sourceId": "PRESET-autonomous-run-governance",
       "sourceClass": "Preset",
       "path": ".specify/presets/autonomous-run-governance/preset.yml",
-      "version": "0.4.12",
-      "reviewedAt": "2026-11-13",
-      "normalizedSha256": "a49da0425f097a0d6cee192add636f60f813cfdf541c82c688e58564a0c7e418",
+      "version": "0.7.1",
+      "reviewedAt": "2026-12-31",
+      "normalizedSha256": "ab8dd2e6cae3ea8b235f15d2a64ccb991d6815b4d2307d777da925ac942f87c0",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -77,9 +77,9 @@
       "sourceId": "PRESET-cross-platform-governance",
       "sourceClass": "Preset",
       "path": ".specify/presets/cross-platform-governance/preset.yml",
-      "version": "0.2.6",
-      "reviewedAt": "2026-11-13",
-      "normalizedSha256": "0d2ffe805229bfa2c43eefb20531c9da19b978842195e12a9e2c645e106be8e1",
+      "version": "0.2.9",
+      "reviewedAt": "2026-12-31",
+      "normalizedSha256": "5b382310ef9e1f9538abbbc3c618737a85845e329068387586df8a68fbffc58f",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -92,9 +92,9 @@
       "sourceId": "PRESET-intake-authoring-governance",
       "sourceClass": "Preset",
       "path": ".specify/presets/intake-authoring-governance/preset.yml",
-      "version": "0.3.14",
-      "reviewedAt": "2026-11-13",
-      "normalizedSha256": "e89f2f318dca50dcaa3261b16516dd1e8c54816f6ee8ba3cda4a350ea6fe447d",
+      "version": "0.3.17",
+      "reviewedAt": "2026-12-31",
+      "normalizedSha256": "e89b606163915de21cfc7fffad2d2d1495200208b56a1e46ad633d7b4949f0f0",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -107,9 +107,9 @@
       "sourceId": "PRESET-intake-review-governance",
       "sourceClass": "Preset",
       "path": ".specify/presets/intake-review-governance/preset.yml",
-      "version": "0.2.9",
-      "reviewedAt": "2026-11-13",
-      "normalizedSha256": "603497ea985004e7a70e1a12118ca7655f2c101ebffc5ed65a1159c6cef649cf",
+      "version": "0.2.12",
+      "reviewedAt": "2026-12-31",
+      "normalizedSha256": "11751389e21e91cdc4394cc8696b80b76fc7fb91749438ef5d2a73a5f1b2323b",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -122,9 +122,9 @@
       "sourceId": "PRESET-intake-sequencing-governance",
       "sourceClass": "Preset",
       "path": ".specify/presets/intake-sequencing-governance/preset.yml",
-      "version": "0.2.14",
-      "reviewedAt": "2026-11-13",
-      "normalizedSha256": "43a09c190106284184e4a4a401674563750ce680355e19177c61f1397f198ada",
+      "version": "0.4.1",
+      "reviewedAt": "2026-12-31",
+      "normalizedSha256": "1d2512bfb7ff2f0882b3ef57fd90ddad95d3538ba55483ab6181dab3592d94bd",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -137,9 +137,9 @@
       "sourceId": "PRESET-isaqb-architecture-governance",
       "sourceClass": "Preset",
       "path": ".specify/presets/isaqb-architecture-governance/preset.yml",
-      "version": "0.2.6",
-      "reviewedAt": "2026-11-13",
-      "normalizedSha256": "aa4192f29ec90df9c289836e54515cd776094eee2c74f70c21dd60fa4828b9f1",
+      "version": "0.2.7",
+      "reviewedAt": "2026-12-31",
+      "normalizedSha256": "6518875b0b56e7e1ebe67c8ce8ed16518bb7301b7ab3bca9bb3c28f1c96ed95c",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -152,9 +152,9 @@
       "sourceId": "PRESET-model-routing-governance",
       "sourceClass": "Preset",
       "path": ".specify/presets/model-routing-governance/preset.yml",
-      "version": "0.2.9",
-      "reviewedAt": "2026-11-13",
-      "normalizedSha256": "8fec1a3a8a0b2aec9086b892b34f94da4838d3cfb19e484151bf57dbb77e20d3",
+      "version": "0.3.2",
+      "reviewedAt": "2026-12-31",
+      "normalizedSha256": "b4b885120f6181ffaf847ac8abad6d1a669dd0dafca9cb7edc63c910a7c9f311",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -167,9 +167,9 @@
       "sourceId": "PRESET-parallel-autonomous-run-governance",
       "sourceClass": "Preset",
       "path": ".specify/presets/parallel-autonomous-run-governance/preset.yml",
-      "version": "0.2.13",
-      "reviewedAt": "2026-11-13",
-      "normalizedSha256": "0b547239bd172f350f160bd0ba6066e393d2f71231253a71c157afd8e8366dd1",
+      "version": "0.5.1",
+      "reviewedAt": "2026-12-31",
+      "normalizedSha256": "9dbc12ad70006778b73a74d1b390e8400caf4d30793cef7896532a2409b8a1f7",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -182,9 +182,9 @@
       "sourceId": "PRESET-project-statistics-governance",
       "sourceClass": "Preset",
       "path": ".specify/presets/project-statistics-governance/preset.yml",
-      "version": "0.1.5",
-      "reviewedAt": "2026-12-18",
-      "normalizedSha256": "146039ad8113b8d348acb4197ead383419fd8f2b4db310ccdc8ea3eab4917362",
+      "version": "0.1.8",
+      "reviewedAt": "2026-12-31",
+      "normalizedSha256": "70d544bbcde2b1b0ffd1aec690062fed86f17cad035aedf1dc5d0aa005af0cd0",
       "scope": {
         "de": "Statistik im 15er-Profil. Der Nachweis belegt die Installation.",
         "en": "Statistics in the fifteen-preset profile. Evidence covers installation."
@@ -197,9 +197,9 @@
       "sourceId": "PRESET-secure-development-assurance-governance",
       "sourceClass": "Preset",
       "path": ".specify/presets/secure-development-assurance-governance/preset.yml",
-      "version": "0.1.11",
-      "reviewedAt": "2026-12-18",
-      "normalizedSha256": "4c7fa7287f2ce16ffa549215d2f44465a4a2a4d7d3cbb10cd07c666a8e7c2df4",
+      "version": "0.1.13",
+      "reviewedAt": "2026-12-31",
+      "normalizedSha256": "c12a70b771df1c9f4bacaddee528b2c019b4df54e92d1b1790bf4ab0d130fe84",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -212,9 +212,9 @@
       "sourceId": "PRESET-security-governance",
       "sourceClass": "Preset",
       "path": ".specify/presets/security-governance/preset.yml",
-      "version": "0.7.5",
-      "reviewedAt": "2026-11-13",
-      "normalizedSha256": "eba1e48539ff3cbe1d0710bd7db1fdb17d29c18ce63e77edb0c26d556ea5e2aa",
+      "version": "0.7.7",
+      "reviewedAt": "2026-12-31",
+      "normalizedSha256": "edb007de5957c89c70a865c9e73c3043e5c880b7ad51f739d1cc4772e233a3ce",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -783,14 +783,14 @@
       "sourceClass": "Constitution",
       "path": "constitution.md",
       "version": "Current",
-      "reviewedAt": "2026-12-18",
-      "normalizedSha256": "338d464b5abb9243bfaff0c5e90e4e099dcea488624d6a533c5227bf385613bd",
+      "reviewedAt": "2026-12-31",
+      "normalizedSha256": "e051b85c4b524321619d3b8104b54f3bdc1dfdc02c6ed36be22c30157d8df6a0",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
       },
       "freshness": "Revalidated",
-      "locator": "Constitution v1.20.0",
+      "locator": "Constitution v1.20.1",
       "findingIds": []
     },
     {
@@ -798,14 +798,14 @@
       "sourceClass": "Constitution",
       "path": ".specify/memory/constitution.md",
       "version": "Current",
-      "reviewedAt": "2026-12-18",
-      "normalizedSha256": "338d464b5abb9243bfaff0c5e90e4e099dcea488624d6a533c5227bf385613bd",
+      "reviewedAt": "2026-12-31",
+      "normalizedSha256": "e051b85c4b524321619d3b8104b54f3bdc1dfdc02c6ed36be22c30157d8df6a0",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
       },
       "freshness": "Revalidated",
-      "locator": "Constitution v1.20.0",
+      "locator": "Constitution v1.20.1",
       "findingIds": []
     },
     {
@@ -903,8 +903,8 @@
       "sourceClass": "Validator",
       "path": ".specify/presets/autonomous-run-governance/scripts/validate-autonomous-run-state.ps1",
       "version": "0.4.11",
-      "reviewedAt": "2026-11-08",
-      "normalizedSha256": "3d44f0fd13be81746e6c21e092afd5da194100196b6d480673bde20174ed6313",
+      "reviewedAt": "2026-12-31",
+      "normalizedSha256": "cf3b423c6b0fbed664f01a4cb72dbd0e03ba02bce211a83523eb845afdff0f0f",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -933,8 +933,8 @@
       "sourceClass": "Validator",
       "path": ".specify/presets/intake-sequencing-governance/scripts/validate-intake-series-manifest.ps1",
       "version": "0.2.3",
-      "reviewedAt": "2026-09-06",
-      "normalizedSha256": "03e52d13276d44945dd21028a5822f004460cc920e80d22e0f06dbc300a53521",
+      "reviewedAt": "2026-12-31",
+      "normalizedSha256": "f57e994ec8d9ab4ab7e3318222b12e6b71702aff4d081a3157725151649bab28",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -948,8 +948,8 @@
       "sourceClass": "Validator",
       "path": ".specify/presets/secure-development-assurance-governance/scripts/validate-secure-development-assurance.ps1",
       "version": "0.1.9",
-      "reviewedAt": "2026-11-08",
-      "normalizedSha256": "360d20bcbb7c9a7e2d563d129e3f66b2bef08df24f3cbb27f8c50caaf0a7d64a",
+      "reviewedAt": "2026-12-31",
+      "normalizedSha256": "7c8a1013ae9a9e8148da46aa0d09e3789110ffb9fd07f70d5177a3888b2e4af7",
       "scope": {
         "de": "Diese Quelle wird nur für ihren benannten TinyCalc-Prüfumfang verwendet.",
         "en": "This source is used only for its named TinyCalc assessment scope."
@@ -1263,8 +1263,8 @@
       "sourceClass": "ProjectEvidence",
       "path": "AGENTS.md",
       "version": "Current",
-      "reviewedAt": "2026-12-18",
-      "normalizedSha256": "88015858c4bc0ef76d8c6b8b29350ff3ba4b8ef331119beed2143178b80d82cb",
+      "reviewedAt": "2026-12-31",
+      "normalizedSha256": "2757e94de455b1f6a43d31296a52ecb528eaa61d40923a46496938bad407c517",
       "scope": {
         "de": "Zeilenspezifischer aktueller Nachweis aus AGENTS.md; der Hash beweist Inhalt, nicht automatisch Erfuellung.",
         "en": "Current row-specific evidence from AGENTS.md; the hash proves content, not automatic fulfilment."
@@ -1278,8 +1278,8 @@
       "sourceClass": "ProjectEvidence",
       "path": ".specify/presets/.registry",
       "version": "Current",
-      "reviewedAt": "2026-12-18",
-      "normalizedSha256": "a6503a349df92737e7ac9a4e908d592a218be6067ff68e7e8d5f2f0c53c69002",
+      "reviewedAt": "2026-12-31",
+      "normalizedSha256": "ed768065bd0397bcfc89e97be66c74633c45b553ea9519a9faabf3218fc3e7ab",
       "scope": {
         "de": "Zeilenspezifischer aktueller Nachweis aus .specify/presets/.registry; der Hash beweist Inhalt, nicht automatisch Erfuellung.",
         "en": "Current row-specific evidence from .specify/presets/.registry; the hash proves content, not automatic fulfilment."
@@ -1337,9 +1337,9 @@
       "sourceId": "PRESET-constitution-governance",
       "sourceClass": "Preset",
       "path": ".specify/presets/constitution-governance/preset.yml",
-      "version": "0.1.5",
-      "reviewedAt": "2026-12-18",
-      "normalizedSha256": "c87403197a45600e0e7528047841dab5b6c4f1757c44e8a53bf61bd2a3c5d23f",
+      "version": "0.2.2",
+      "reviewedAt": "2026-12-31",
+      "normalizedSha256": "bf6db1debf07ec2af8b59bfbca47987ca65e48de12e6cd41c199f18b407a8986",
       "scope": {
         "de": "Version und Priorität der Verfassungsbefehle. Die Installation bestätigt keine Sicherheitskontrolle.",
         "en": "Version and priority of constitution commands. Installation does not prove a security control."
@@ -1364,13 +1364,13 @@
       "evidence": [
         {
           "path": "constitution.md",
-          "locator": "Constitution v1.20.0",
-          "observedAt": "2026-12-18",
+          "locator": "Constitution v1.20.1",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-01-01 ist durch constitution.md am exakten Locator 'Constitution v1.20.0' belegt. Der am 2026-12-18 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Fulfilled.",
-            "en": "CL-01-01 is bound to constitution.md at the exact locator 'Constitution v1.20.0'. The content observed on 2026-12-18 as Revalidated supports only the Applicable / Fulfilled disposition."
+            "de": "CL-01-01 ist durch constitution.md am exakten Locator 'Constitution v1.20.1' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Fulfilled.",
+            "en": "CL-01-01 is bound to constitution.md at the exact locator 'Constitution v1.20.1'. The content observed on 2026-12-31 as Revalidated supports only the Applicable / Fulfilled disposition."
           }
         },
         {
@@ -1615,13 +1615,13 @@
         },
         {
           "path": "constitution.md",
-          "locator": "Constitution v1.20.0",
-          "observedAt": "2026-12-18",
+          "locator": "Constitution v1.20.1",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-01-05 ist durch constitution.md am exakten Locator 'Constitution v1.20.0' belegt. Der am 2026-12-18 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
-            "en": "CL-01-05 is bound to constitution.md at the exact locator 'Constitution v1.20.0'. The content observed on 2026-12-18 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
+            "de": "CL-01-05 ist durch constitution.md am exakten Locator 'Constitution v1.20.1' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
+            "en": "CL-01-05 is bound to constitution.md at the exact locator 'Constitution v1.20.1'. The content observed on 2026-12-31 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
           }
         },
         {
@@ -1855,13 +1855,13 @@
         },
         {
           "path": "constitution.md",
-          "locator": "Constitution v1.20.0",
-          "observedAt": "2026-12-18",
+          "locator": "Constitution v1.20.1",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-01-09 ist durch constitution.md am exakten Locator 'Constitution v1.20.0' belegt. Der am 2026-12-18 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
-            "en": "CL-01-09 is bound to constitution.md at the exact locator 'Constitution v1.20.0'. The content observed on 2026-12-18 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
+            "de": "CL-01-09 ist durch constitution.md am exakten Locator 'Constitution v1.20.1' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
+            "en": "CL-01-09 is bound to constitution.md at the exact locator 'Constitution v1.20.1'. The content observed on 2026-12-31 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
           }
         },
         {
@@ -1938,13 +1938,13 @@
         },
         {
           "path": "constitution.md",
-          "locator": "Constitution v1.20.0",
-          "observedAt": "2026-12-18",
+          "locator": "Constitution v1.20.1",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-01-10 ist durch constitution.md am exakten Locator 'Constitution v1.20.0' belegt. Der am 2026-12-18 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
-            "en": "CL-01-10 is bound to constitution.md at the exact locator 'Constitution v1.20.0'. The content observed on 2026-12-18 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
+            "de": "CL-01-10 ist durch constitution.md am exakten Locator 'Constitution v1.20.1' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
+            "en": "CL-01-10 is bound to constitution.md at the exact locator 'Constitution v1.20.1'. The content observed on 2026-12-31 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
           }
         },
         {
@@ -7762,13 +7762,13 @@
       "evidence": [
         {
           "path": "constitution.md",
-          "locator": "Constitution v1.20.0",
-          "observedAt": "2026-12-18",
+          "locator": "Constitution v1.20.1",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-08-13 ist durch constitution.md am exakten Locator 'Constitution v1.20.0' belegt. Der am 2026-12-18 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Fulfilled.",
-            "en": "CL-08-13 is bound to constitution.md at the exact locator 'Constitution v1.20.0'. The content observed on 2026-12-18 as Revalidated supports only the Applicable / Fulfilled disposition."
+            "de": "CL-08-13 ist durch constitution.md am exakten Locator 'Constitution v1.20.1' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Fulfilled.",
+            "en": "CL-08-13 is bound to constitution.md at the exact locator 'Constitution v1.20.1'. The content observed on 2026-12-31 as Revalidated supports only the Applicable / Fulfilled disposition."
           }
         },
         {
@@ -8019,12 +8019,12 @@
         {
           "path": "AGENTS.md",
           "locator": "Repository Guidelines",
-          "observedAt": "2026-09-06",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-09-04 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-09-06 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
-            "en": "CL-09-04 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-09-06 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
+            "de": "CL-09-04 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
+            "en": "CL-09-04 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-12-31 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
           }
         },
         {
@@ -8091,12 +8091,12 @@
         {
           "path": "AGENTS.md",
           "locator": "Repository Guidelines",
-          "observedAt": "2026-09-06",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-09-05 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-09-06 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
-            "en": "CL-09-05 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-09-06 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
+            "de": "CL-09-05 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
+            "en": "CL-09-05 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-12-31 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
           }
         },
         {
@@ -8226,12 +8226,12 @@
         {
           "path": "AGENTS.md",
           "locator": "Repository Guidelines",
-          "observedAt": "2026-09-06",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-09-07 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-09-06 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
-            "en": "CL-09-07 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-09-06 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
+            "de": "CL-09-07 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
+            "en": "CL-09-07 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-12-31 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
           }
         },
         {
@@ -8298,12 +8298,12 @@
         {
           "path": "AGENTS.md",
           "locator": "Repository Guidelines",
-          "observedAt": "2026-09-06",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-09-08 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-09-06 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
-            "en": "CL-09-08 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-09-06 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
+            "de": "CL-09-08 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
+            "en": "CL-09-08 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-12-31 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
           }
         },
         {
@@ -8370,12 +8370,12 @@
         {
           "path": "AGENTS.md",
           "locator": "Repository Guidelines",
-          "observedAt": "2026-09-06",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-09-09 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-09-06 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
-            "en": "CL-09-09 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-09-06 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
+            "de": "CL-09-09 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
+            "en": "CL-09-09 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-12-31 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
           }
         },
         {
@@ -8442,12 +8442,12 @@
         {
           "path": "AGENTS.md",
           "locator": "Repository Guidelines",
-          "observedAt": "2026-09-06",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-09-10 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-09-06 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
-            "en": "CL-09-10 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-09-06 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
+            "de": "CL-09-10 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
+            "en": "CL-09-10 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-12-31 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
           }
         },
         {
@@ -8514,12 +8514,12 @@
         {
           "path": "AGENTS.md",
           "locator": "Repository Guidelines",
-          "observedAt": "2026-09-06",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-09-11 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-09-06 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
-            "en": "CL-09-11 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-09-06 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
+            "de": "CL-09-11 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
+            "en": "CL-09-11 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-12-31 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
           }
         },
         {
@@ -8649,12 +8649,12 @@
         {
           "path": "AGENTS.md",
           "locator": "Repository Guidelines",
-          "observedAt": "2026-09-06",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-09-13 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-09-06 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
-            "en": "CL-09-13 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-09-06 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
+            "de": "CL-09-13 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
+            "en": "CL-09-13 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-12-31 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
           }
         },
         {
@@ -8783,12 +8783,12 @@
         {
           "path": "AGENTS.md",
           "locator": "Repository Guidelines",
-          "observedAt": "2026-09-06",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-09-15 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-09-06 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
-            "en": "CL-09-15 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-09-06 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
+            "de": "CL-09-15 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
+            "en": "CL-09-15 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-12-31 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
           }
         },
         {
@@ -8917,12 +8917,12 @@
         {
           "path": "AGENTS.md",
           "locator": "Repository Guidelines",
-          "observedAt": "2026-09-06",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-09-17 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-09-06 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
-            "en": "CL-09-17 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-09-06 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
+            "de": "CL-09-17 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
+            "en": "CL-09-17 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-12-31 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
           }
         },
         {
@@ -9475,12 +9475,12 @@
         {
           "path": "AGENTS.md",
           "locator": "Repository Guidelines",
-          "observedAt": "2026-09-06",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-10-09 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-09-06 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
-            "en": "CL-10-09 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-09-06 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
+            "de": "CL-10-09 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
+            "en": "CL-10-09 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-12-31 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
           }
         },
         {
@@ -10826,12 +10826,12 @@
         {
           "path": "AGENTS.md",
           "locator": "Repository Guidelines",
-          "observedAt": "2026-09-06",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-12-02 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-09-06 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
-            "en": "CL-12-02 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-09-06 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
+            "de": "CL-12-02 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
+            "en": "CL-12-02 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-12-31 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
           }
         },
         {
@@ -10909,12 +10909,12 @@
         {
           "path": "AGENTS.md",
           "locator": "Repository Guidelines",
-          "observedAt": "2026-09-06",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-12-03 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-09-06 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
-            "en": "CL-12-03 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-09-06 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
+            "de": "CL-12-03 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
+            "en": "CL-12-03 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-12-31 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
           }
         },
         {
@@ -10992,12 +10992,12 @@
         {
           "path": "AGENTS.md",
           "locator": "Repository Guidelines",
-          "observedAt": "2026-09-06",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-12-04 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-09-06 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
-            "en": "CL-12-04 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-09-06 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
+            "de": "CL-12-04 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
+            "en": "CL-12-04 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-12-31 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
           }
         },
         {
@@ -11126,12 +11126,12 @@
         {
           "path": ".specify/presets/.registry",
           "locator": "\"schema_version\": \"1.0\"",
-          "observedAt": "2026-09-13",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-12-06 ist durch .specify/presets/.registry am exakten Locator '\"schema_version\": \"1.0\"' belegt. Der am 2026-09-13 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Fulfilled.",
-            "en": "CL-12-06 is bound to .specify/presets/.registry at the exact locator '\"schema_version\": \"1.0\"'. The content observed on 2026-09-13 as Revalidated supports only the Applicable / Fulfilled disposition."
+            "de": "CL-12-06 ist durch .specify/presets/.registry am exakten Locator '\"schema_version\": \"1.0\"' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Fulfilled.",
+            "en": "CL-12-06 is bound to .specify/presets/.registry at the exact locator '\"schema_version\": \"1.0\"'. The content observed on 2026-12-31 as Revalidated supports only the Applicable / Fulfilled disposition."
           }
         },
         {
@@ -11327,12 +11327,12 @@
         {
           "path": "AGENTS.md",
           "locator": "Repository Guidelines",
-          "observedAt": "2026-09-06",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-12-09 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-09-06 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
-            "en": "CL-12-09 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-09-06 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
+            "de": "CL-12-09 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
+            "en": "CL-12-09 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-12-31 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
           }
         },
         {
@@ -11410,12 +11410,12 @@
         {
           "path": "AGENTS.md",
           "locator": "Repository Guidelines",
-          "observedAt": "2026-09-06",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "CL-12-10 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-09-06 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
-            "en": "CL-12-10 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-09-06 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
+            "de": "CL-12-10 ist durch AGENTS.md am exakten Locator 'Repository Guidelines' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable / Partly Fulfilled.",
+            "en": "CL-12-10 is bound to AGENTS.md at the exact locator 'Repository Guidelines'. The content observed on 2026-12-31 as Revalidated supports only the Applicable / Partly Fulfilled disposition."
           }
         },
         {
@@ -12471,7 +12471,7 @@
   "presetAssessments": [
     {
       "presetId": "a11y-governance",
-      "version": "0.4.7",
+      "version": "0.4.10",
       "priority": 40,
       "standardMatrixMember": true,
       "applicability": "Applicable",
@@ -12498,18 +12498,18 @@
         {
           "path": ".specify/presets/a11y-governance/preset.yml",
           "locator": "id: \"a11y-governance\"",
-          "observedAt": "2026-10-24",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "a11y-governance ist durch .specify/presets/a11y-governance/preset.yml am exakten Locator 'id: \"a11y-governance\"' belegt. Der am 2026-10-24 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable.",
-            "en": "a11y-governance is bound to .specify/presets/a11y-governance/preset.yml at the exact locator 'id: \"a11y-governance\"'. The content observed on 2026-10-24 as Revalidated supports only the Applicable disposition."
+            "de": "a11y-governance ist durch .specify/presets/a11y-governance/preset.yml am exakten Locator 'id: \"a11y-governance\"' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable.",
+            "en": "a11y-governance is bound to .specify/presets/a11y-governance/preset.yml at the exact locator 'id: \"a11y-governance\"'. The content observed on 2026-12-31 as Revalidated supports only the Applicable disposition."
           }
         }
       ],
       "rationale": {
-        "de": "a11y-governance 0.4.7 ist am exakten Preset-Locator inventarisiert und auf 12 Checklistenzeilen sowie 3 Feature-Gates abgebildet.",
-        "en": "a11y-governance 0.4.7 is inventoried at its exact preset locator and mapped to 12 checklist rows and 3 feature gates."
+        "de": "a11y-governance 0.4.10 ist am exakten Preset-Locator inventarisiert und auf 12 Checklistenzeilen sowie 3 Feature-Gates abgebildet.",
+        "en": "a11y-governance 0.4.10 is inventoried at its exact preset locator and mapped to 12 checklist rows and 3 feature gates."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",
@@ -12528,7 +12528,7 @@
     },
     {
       "presetId": "agent-parity-governance",
-      "version": "0.4.6",
+      "version": "0.6.1",
       "priority": 60,
       "standardMatrixMember": true,
       "applicability": "Applicable",
@@ -12588,18 +12588,18 @@
         {
           "path": ".specify/presets/agent-parity-governance/preset.yml",
           "locator": "id: \"agent-parity-governance\"",
-          "observedAt": "2026-10-24",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "agent-parity-governance ist durch .specify/presets/agent-parity-governance/preset.yml am exakten Locator 'id: \"agent-parity-governance\"' belegt. Der am 2026-10-24 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable.",
-            "en": "agent-parity-governance is bound to .specify/presets/agent-parity-governance/preset.yml at the exact locator 'id: \"agent-parity-governance\"'. The content observed on 2026-10-24 as Revalidated supports only the Applicable disposition."
+            "de": "agent-parity-governance ist durch .specify/presets/agent-parity-governance/preset.yml am exakten Locator 'id: \"agent-parity-governance\"' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable.",
+            "en": "agent-parity-governance is bound to .specify/presets/agent-parity-governance/preset.yml at the exact locator 'id: \"agent-parity-governance\"'. The content observed on 2026-12-31 as Revalidated supports only the Applicable disposition."
           }
         }
       ],
       "rationale": {
-        "de": "agent-parity-governance 0.4.6 ist am exakten Preset-Locator inventarisiert und auf 46 Checklistenzeilen sowie 2 Feature-Gates abgebildet.",
-        "en": "agent-parity-governance 0.4.6 is inventoried at its exact preset locator and mapped to 46 checklist rows and 2 feature gates."
+        "de": "agent-parity-governance 0.6.1 ist am exakten Preset-Locator inventarisiert und auf 46 Checklistenzeilen sowie 2 Feature-Gates abgebildet.",
+        "en": "agent-parity-governance 0.6.1 is inventoried at its exact preset locator and mapped to 46 checklist rows and 2 feature gates."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",
@@ -12618,7 +12618,7 @@
     },
     {
       "presetId": "architecture-governance",
-      "version": "0.6.6",
+      "version": "0.6.8",
       "priority": 20,
       "standardMatrixMember": true,
       "applicability": "Applicable",
@@ -12658,18 +12658,18 @@
         {
           "path": ".specify/presets/architecture-governance/preset.yml",
           "locator": "id: \"architecture-governance\"",
-          "observedAt": "2026-10-24",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "architecture-governance ist durch .specify/presets/architecture-governance/preset.yml am exakten Locator 'id: \"architecture-governance\"' belegt. Der am 2026-10-24 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable.",
-            "en": "architecture-governance is bound to .specify/presets/architecture-governance/preset.yml at the exact locator 'id: \"architecture-governance\"'. The content observed on 2026-10-24 as Revalidated supports only the Applicable disposition."
+            "de": "architecture-governance ist durch .specify/presets/architecture-governance/preset.yml am exakten Locator 'id: \"architecture-governance\"' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable.",
+            "en": "architecture-governance is bound to .specify/presets/architecture-governance/preset.yml at the exact locator 'id: \"architecture-governance\"'. The content observed on 2026-12-31 as Revalidated supports only the Applicable disposition."
           }
         }
       ],
       "rationale": {
-        "de": "architecture-governance 0.6.6 ist am exakten Preset-Locator inventarisiert und auf 23 Checklistenzeilen sowie 5 Feature-Gates abgebildet.",
-        "en": "architecture-governance 0.6.6 is inventoried at its exact preset locator and mapped to 23 checklist rows and 5 feature gates."
+        "de": "architecture-governance 0.6.8 ist am exakten Preset-Locator inventarisiert und auf 23 Checklistenzeilen sowie 5 Feature-Gates abgebildet.",
+        "en": "architecture-governance 0.6.8 is inventoried at its exact preset locator and mapped to 23 checklist rows and 5 feature gates."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",
@@ -12688,7 +12688,7 @@
     },
     {
       "presetId": "autonomous-run-governance",
-      "version": "0.4.12",
+      "version": "0.7.1",
       "priority": 70,
       "standardMatrixMember": true,
       "applicability": "Applicable",
@@ -12751,18 +12751,18 @@
         {
           "path": ".specify/presets/autonomous-run-governance/preset.yml",
           "locator": "id: \"autonomous-run-governance\"",
-          "observedAt": "2026-11-08",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "autonomous-run-governance ist durch .specify/presets/autonomous-run-governance/preset.yml am exakten Locator 'id: \"autonomous-run-governance\"' belegt. Der am 2026-11-08 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable.",
-            "en": "autonomous-run-governance is bound to .specify/presets/autonomous-run-governance/preset.yml at the exact locator 'id: \"autonomous-run-governance\"'. The content observed on 2026-11-08 as Revalidated supports only the Applicable disposition."
+            "de": "autonomous-run-governance ist durch .specify/presets/autonomous-run-governance/preset.yml am exakten Locator 'id: \"autonomous-run-governance\"' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable.",
+            "en": "autonomous-run-governance is bound to .specify/presets/autonomous-run-governance/preset.yml at the exact locator 'id: \"autonomous-run-governance\"'. The content observed on 2026-12-31 as Revalidated supports only the Applicable disposition."
           }
         }
       ],
       "rationale": {
-        "de": "autonomous-run-governance 0.4.12 ist am exakten Preset-Locator inventarisiert und unverändert auf 42 Checklistenzeilen sowie 9 Feature-Gates abgebildet; physische Rename-Pfade, reguläre Indexmodi und Indexbytes stärken GSDB-GATE-027.",
-        "en": "autonomous-run-governance 0.4.12 is inventoried at its exact preset locator and remains mapped to 42 checklist rows and 9 feature gates; physical rename paths, regular index modes, and index bytes strengthen GSDB-GATE-027."
+        "de": "autonomous-run-governance 0.7.1 ist am exakten Preset-Locator inventarisiert und unverändert auf 42 Checklistenzeilen sowie 9 Feature-Gates abgebildet; physische Rename-Pfade, reguläre Indexmodi und Indexbytes stärken GSDB-GATE-027.",
+        "en": "autonomous-run-governance 0.7.1 is inventoried at its exact preset locator and remains mapped to 42 checklist rows and 9 feature gates; physical rename paths, regular index modes, and index bytes strengthen GSDB-GATE-027."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",
@@ -12781,7 +12781,7 @@
     },
     {
       "presetId": "constitution-governance",
-      "version": "0.1.5",
+      "version": "0.2.2",
       "priority": 5,
       "standardMatrixMember": true,
       "applicability": "Applicable",
@@ -12793,7 +12793,7 @@
         {
           "path": ".specify/presets/constitution-governance/preset.yml",
           "locator": "id: \"constitution-governance\"",
-          "observedAt": "2026-12-18",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
@@ -12823,7 +12823,7 @@
     },
     {
       "presetId": "cross-platform-governance",
-      "version": "0.2.6",
+      "version": "0.2.9",
       "priority": 50,
       "standardMatrixMember": true,
       "applicability": "Applicable",
@@ -12868,18 +12868,18 @@
         {
           "path": ".specify/presets/cross-platform-governance/preset.yml",
           "locator": "id: \"cross-platform-governance\"",
-          "observedAt": "2026-10-24",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "cross-platform-governance ist durch .specify/presets/cross-platform-governance/preset.yml am exakten Locator 'id: \"cross-platform-governance\"' belegt. Der am 2026-10-24 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable.",
-            "en": "cross-platform-governance is bound to .specify/presets/cross-platform-governance/preset.yml at the exact locator 'id: \"cross-platform-governance\"'. The content observed on 2026-10-24 as Revalidated supports only the Applicable disposition."
+            "de": "cross-platform-governance ist durch .specify/presets/cross-platform-governance/preset.yml am exakten Locator 'id: \"cross-platform-governance\"' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable.",
+            "en": "cross-platform-governance is bound to .specify/presets/cross-platform-governance/preset.yml at the exact locator 'id: \"cross-platform-governance\"'. The content observed on 2026-12-31 as Revalidated supports only the Applicable disposition."
           }
         }
       ],
       "rationale": {
-        "de": "cross-platform-governance 0.2.6 ist am exakten Preset-Locator inventarisiert und auf 30 Checklistenzeilen sowie 3 Feature-Gates abgebildet.",
-        "en": "cross-platform-governance 0.2.6 is inventoried at its exact preset locator and mapped to 30 checklist rows and 3 feature gates."
+        "de": "cross-platform-governance 0.2.9 ist am exakten Preset-Locator inventarisiert und auf 30 Checklistenzeilen sowie 3 Feature-Gates abgebildet.",
+        "en": "cross-platform-governance 0.2.9 is inventoried at its exact preset locator and mapped to 30 checklist rows and 3 feature gates."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",
@@ -12898,7 +12898,7 @@
     },
     {
       "presetId": "intake-authoring-governance",
-      "version": "0.3.14",
+      "version": "0.3.17",
       "priority": 64,
       "standardMatrixMember": true,
       "applicability": "Applicable",
@@ -12942,18 +12942,18 @@
         {
           "path": ".specify/presets/intake-authoring-governance/preset.yml",
           "locator": "id: \"intake-authoring-governance\"",
-          "observedAt": "2026-11-08",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "intake-authoring-governance ist durch .specify/presets/intake-authoring-governance/preset.yml am exakten Locator 'id: \"intake-authoring-governance\"' belegt. Der am 2026-11-08 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable.",
-            "en": "intake-authoring-governance is bound to .specify/presets/intake-authoring-governance/preset.yml at the exact locator 'id: \"intake-authoring-governance\"'. The content observed on 2026-11-08 as Revalidated supports only the Applicable disposition."
+            "de": "intake-authoring-governance ist durch .specify/presets/intake-authoring-governance/preset.yml am exakten Locator 'id: \"intake-authoring-governance\"' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable.",
+            "en": "intake-authoring-governance is bound to .specify/presets/intake-authoring-governance/preset.yml at the exact locator 'id: \"intake-authoring-governance\"'. The content observed on 2026-12-31 as Revalidated supports only the Applicable disposition."
           }
         }
       ],
       "rationale": {
-        "de": "intake-authoring-governance 0.3.14 ist am exakten Preset-Locator inventarisiert und auf 29 Checklistenzeilen sowie 3 Feature-Gates abgebildet.",
-        "en": "intake-authoring-governance 0.3.14 is inventoried at its exact preset locator and mapped to 29 checklist rows and 3 feature gates."
+        "de": "intake-authoring-governance 0.3.17 ist am exakten Preset-Locator inventarisiert und auf 29 Checklistenzeilen sowie 3 Feature-Gates abgebildet.",
+        "en": "intake-authoring-governance 0.3.17 is inventoried at its exact preset locator and mapped to 29 checklist rows and 3 feature gates."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",
@@ -12972,7 +12972,7 @@
     },
     {
       "presetId": "intake-review-governance",
-      "version": "0.2.9",
+      "version": "0.2.12",
       "priority": 65,
       "standardMatrixMember": true,
       "applicability": "Applicable",
@@ -13029,18 +13029,18 @@
         {
           "path": ".specify/presets/intake-review-governance/preset.yml",
           "locator": "id: \"intake-review-governance\"",
-          "observedAt": "2026-11-08",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "intake-review-governance ist durch .specify/presets/intake-review-governance/preset.yml am exakten Locator 'id: \"intake-review-governance\"' belegt. Der am 2026-11-08 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable.",
-            "en": "intake-review-governance is bound to .specify/presets/intake-review-governance/preset.yml at the exact locator 'id: \"intake-review-governance\"'. The content observed on 2026-11-08 as Revalidated supports only the Applicable disposition."
+            "de": "intake-review-governance ist durch .specify/presets/intake-review-governance/preset.yml am exakten Locator 'id: \"intake-review-governance\"' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable.",
+            "en": "intake-review-governance is bound to .specify/presets/intake-review-governance/preset.yml at the exact locator 'id: \"intake-review-governance\"'. The content observed on 2026-12-31 as Revalidated supports only the Applicable disposition."
           }
         }
       ],
       "rationale": {
-        "de": "intake-review-governance 0.2.9 ist am exakten Preset-Locator inventarisiert und auf 42 Checklistenzeilen sowie 3 Feature-Gates abgebildet.",
-        "en": "intake-review-governance 0.2.9 is inventoried at its exact preset locator and mapped to 42 checklist rows and 3 feature gates."
+        "de": "intake-review-governance 0.2.12 ist am exakten Preset-Locator inventarisiert und auf 42 Checklistenzeilen sowie 3 Feature-Gates abgebildet.",
+        "en": "intake-review-governance 0.2.12 is inventoried at its exact preset locator and mapped to 42 checklist rows and 3 feature gates."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",
@@ -13059,7 +13059,7 @@
     },
     {
       "presetId": "intake-sequencing-governance",
-      "version": "0.2.14",
+      "version": "0.4.1",
       "priority": 66,
       "standardMatrixMember": true,
       "applicability": "Applicable",
@@ -13103,18 +13103,18 @@
         {
           "path": ".specify/presets/intake-sequencing-governance/preset.yml",
           "locator": "id: \"intake-sequencing-governance\"",
-          "observedAt": "2026-11-12",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "intake-sequencing-governance ist durch .specify/presets/intake-sequencing-governance/preset.yml am exakten Locator 'id: \"intake-sequencing-governance\"' belegt. Der am 2026-11-12 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable.",
-            "en": "intake-sequencing-governance is bound to .specify/presets/intake-sequencing-governance/preset.yml at the exact locator 'id: \"intake-sequencing-governance\"'. The content observed on 2026-11-12 as Revalidated supports only the Applicable disposition."
+            "de": "intake-sequencing-governance ist durch .specify/presets/intake-sequencing-governance/preset.yml am exakten Locator 'id: \"intake-sequencing-governance\"' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable.",
+            "en": "intake-sequencing-governance is bound to .specify/presets/intake-sequencing-governance/preset.yml at the exact locator 'id: \"intake-sequencing-governance\"'. The content observed on 2026-12-31 as Revalidated supports only the Applicable disposition."
           }
         }
       ],
       "rationale": {
-        "de": "intake-sequencing-governance 0.2.14 ist am exakten Preset-Locator inventarisiert und auf 29 Checklistenzeilen sowie 3 Feature-Gates abgebildet.",
-        "en": "intake-sequencing-governance 0.2.14 is inventoried at its exact preset locator and mapped to 29 checklist rows and 3 feature gates."
+        "de": "intake-sequencing-governance 0.4.1 ist am exakten Preset-Locator inventarisiert und auf 29 Checklistenzeilen sowie 3 Feature-Gates abgebildet.",
+        "en": "intake-sequencing-governance 0.4.1 is inventoried at its exact preset locator and mapped to 29 checklist rows and 3 feature gates."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",
@@ -13133,7 +13133,7 @@
     },
     {
       "presetId": "isaqb-architecture-governance",
-      "version": "0.2.6",
+      "version": "0.2.7",
       "priority": 30,
       "standardMatrixMember": true,
       "applicability": "Applicable",
@@ -13169,18 +13169,18 @@
         {
           "path": ".specify/presets/isaqb-architecture-governance/preset.yml",
           "locator": "id: \"isaqb-architecture-governance\"",
-          "observedAt": "2026-10-24",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "isaqb-architecture-governance ist durch .specify/presets/isaqb-architecture-governance/preset.yml am exakten Locator 'id: \"isaqb-architecture-governance\"' belegt. Der am 2026-10-24 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable.",
-            "en": "isaqb-architecture-governance is bound to .specify/presets/isaqb-architecture-governance/preset.yml at the exact locator 'id: \"isaqb-architecture-governance\"'. The content observed on 2026-10-24 as Revalidated supports only the Applicable disposition."
+            "de": "isaqb-architecture-governance ist durch .specify/presets/isaqb-architecture-governance/preset.yml am exakten Locator 'id: \"isaqb-architecture-governance\"' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable.",
+            "en": "isaqb-architecture-governance is bound to .specify/presets/isaqb-architecture-governance/preset.yml at the exact locator 'id: \"isaqb-architecture-governance\"'. The content observed on 2026-12-31 as Revalidated supports only the Applicable disposition."
           }
         }
       ],
       "rationale": {
-        "de": "isaqb-architecture-governance 0.2.6 ist am exakten Preset-Locator inventarisiert und auf 23 Checklistenzeilen sowie 1 Feature-Gates abgebildet.",
-        "en": "isaqb-architecture-governance 0.2.6 is inventoried at its exact preset locator and mapped to 23 checklist rows and 1 feature gates."
+        "de": "isaqb-architecture-governance 0.2.7 ist am exakten Preset-Locator inventarisiert und auf 23 Checklistenzeilen sowie 1 Feature-Gates abgebildet.",
+        "en": "isaqb-architecture-governance 0.2.7 is inventoried at its exact preset locator and mapped to 23 checklist rows and 1 feature gates."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",
@@ -13199,7 +13199,7 @@
     },
     {
       "presetId": "model-routing-governance",
-      "version": "0.2.9",
+      "version": "0.3.2",
       "priority": 61,
       "standardMatrixMember": true,
       "applicability": "Applicable",
@@ -13242,18 +13242,18 @@
         {
           "path": ".specify/presets/model-routing-governance/preset.yml",
           "locator": "id: \"model-routing-governance\"",
-          "observedAt": "2026-11-08",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "model-routing-governance ist durch .specify/presets/model-routing-governance/preset.yml am exakten Locator 'id: \"model-routing-governance\"' belegt. Der am 2026-11-08 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable.",
-            "en": "model-routing-governance is bound to .specify/presets/model-routing-governance/preset.yml at the exact locator 'id: \"model-routing-governance\"'. The content observed on 2026-11-08 as Revalidated supports only the Applicable disposition."
+            "de": "model-routing-governance ist durch .specify/presets/model-routing-governance/preset.yml am exakten Locator 'id: \"model-routing-governance\"' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable.",
+            "en": "model-routing-governance is bound to .specify/presets/model-routing-governance/preset.yml at the exact locator 'id: \"model-routing-governance\"'. The content observed on 2026-12-31 as Revalidated supports only the Applicable disposition."
           }
         }
       ],
       "rationale": {
-        "de": "model-routing-governance 0.2.9 ist am exakten Preset-Locator inventarisiert und auf 29 Checklistenzeilen sowie 2 Feature-Gates abgebildet.",
-        "en": "model-routing-governance 0.2.9 is inventoried at its exact preset locator and mapped to 29 checklist rows and 2 feature gates."
+        "de": "model-routing-governance 0.3.2 ist am exakten Preset-Locator inventarisiert und auf 29 Checklistenzeilen sowie 2 Feature-Gates abgebildet.",
+        "en": "model-routing-governance 0.3.2 is inventoried at its exact preset locator and mapped to 29 checklist rows and 2 feature gates."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",
@@ -13272,7 +13272,7 @@
     },
     {
       "presetId": "parallel-autonomous-run-governance",
-      "version": "0.2.13",
+      "version": "0.5.1",
       "priority": 80,
       "standardMatrixMember": true,
       "applicability": "N/A",
@@ -13314,18 +13314,18 @@
         {
           "path": ".specify/presets/parallel-autonomous-run-governance/preset.yml",
           "locator": "id: \"parallel-autonomous-run-governance\"",
-          "observedAt": "2026-11-08",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "parallel-autonomous-run-governance ist durch .specify/presets/parallel-autonomous-run-governance/preset.yml am exakten Locator 'id: \"parallel-autonomous-run-governance\"' belegt. Der am 2026-11-08 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung N/A.",
-            "en": "parallel-autonomous-run-governance is bound to .specify/presets/parallel-autonomous-run-governance/preset.yml at the exact locator 'id: \"parallel-autonomous-run-governance\"'. The content observed on 2026-11-08 as Revalidated supports only the N/A disposition."
+            "de": "parallel-autonomous-run-governance ist durch .specify/presets/parallel-autonomous-run-governance/preset.yml am exakten Locator 'id: \"parallel-autonomous-run-governance\"' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung N/A.",
+            "en": "parallel-autonomous-run-governance is bound to .specify/presets/parallel-autonomous-run-governance/preset.yml at the exact locator 'id: \"parallel-autonomous-run-governance\"'. The content observed on 2026-12-31 as Revalidated supports only the N/A disposition."
           }
         }
       ],
       "rationale": {
-        "de": "parallel-autonomous-run-governance 0.2.13 ist am exakten Preset-Locator inventarisiert und auf 29 Checklistenzeilen sowie 1 Feature-Gates abgebildet.",
-        "en": "parallel-autonomous-run-governance 0.2.13 is inventoried at its exact preset locator and mapped to 29 checklist rows and 1 feature gates."
+        "de": "parallel-autonomous-run-governance 0.5.1 ist am exakten Preset-Locator inventarisiert und auf 29 Checklistenzeilen sowie 1 Feature-Gates abgebildet.",
+        "en": "parallel-autonomous-run-governance 0.5.1 is inventoried at its exact preset locator and mapped to 29 checklist rows and 1 feature gates."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",
@@ -13344,7 +13344,7 @@
     },
     {
       "presetId": "project-statistics-governance",
-      "version": "0.1.5",
+      "version": "0.1.8",
       "priority": 90,
       "standardMatrixMember": true,
       "applicability": "Applicable",
@@ -13356,7 +13356,7 @@
         {
           "path": ".specify/presets/project-statistics-governance/preset.yml",
           "locator": "id: \"project-statistics-governance\"",
-          "observedAt": "2026-10-24",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
@@ -13386,7 +13386,7 @@
     },
     {
       "presetId": "secure-development-assurance-governance",
-      "version": "0.1.11",
+      "version": "0.1.13",
       "priority": 15,
       "standardMatrixMember": true,
       "applicability": "Applicable",
@@ -13572,18 +13572,18 @@
         {
           "path": ".specify/presets/secure-development-assurance-governance/preset.yml",
           "locator": "id: \"secure-development-assurance-governance\"",
-          "observedAt": "2026-11-08",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "secure-development-assurance-governance ist durch .specify/presets/secure-development-assurance-governance/preset.yml am exakten Locator 'id: \"secure-development-assurance-governance\"' belegt. Der am 2026-11-08 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable.",
-            "en": "secure-development-assurance-governance is bound to .specify/presets/secure-development-assurance-governance/preset.yml at the exact locator 'id: \"secure-development-assurance-governance\"'. The content observed on 2026-11-08 as Revalidated supports only the Applicable disposition."
+            "de": "secure-development-assurance-governance ist durch .specify/presets/secure-development-assurance-governance/preset.yml am exakten Locator 'id: \"secure-development-assurance-governance\"' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable.",
+            "en": "secure-development-assurance-governance is bound to .specify/presets/secure-development-assurance-governance/preset.yml at the exact locator 'id: \"secure-development-assurance-governance\"'. The content observed on 2026-12-31 as Revalidated supports only the Applicable disposition."
           }
         }
       ],
       "rationale": {
-        "de": "secure-development-assurance-governance 0.1.11 ist am exakten Preset-Locator inventarisiert und auf 157 Checklistenzeilen sowie 17 Feature-Gates abgebildet.",
-        "en": "secure-development-assurance-governance 0.1.11 is inventoried at its exact preset locator and mapped to 157 checklist rows and 17 feature gates."
+        "de": "secure-development-assurance-governance 0.1.13 ist am exakten Preset-Locator inventarisiert und auf 157 Checklistenzeilen sowie 17 Feature-Gates abgebildet.",
+        "en": "secure-development-assurance-governance 0.1.13 is inventoried at its exact preset locator and mapped to 157 checklist rows and 17 feature gates."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",
@@ -13602,7 +13602,7 @@
     },
     {
       "presetId": "security-governance",
-      "version": "0.7.5",
+      "version": "0.7.7",
       "priority": 10,
       "standardMatrixMember": true,
       "applicability": "Applicable",
@@ -13691,18 +13691,18 @@
         {
           "path": ".specify/presets/security-governance/preset.yml",
           "locator": "id: \"security-governance\"",
-          "observedAt": "2026-10-24",
+          "observedAt": "2026-12-31",
           "freshness": "Revalidated",
           "availability": "Existing",
           "supports": {
-            "de": "security-governance ist durch .specify/presets/security-governance/preset.yml am exakten Locator 'id: \"security-governance\"' belegt. Der am 2026-10-24 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable.",
-            "en": "security-governance is bound to .specify/presets/security-governance/preset.yml at the exact locator 'id: \"security-governance\"'. The content observed on 2026-10-24 as Revalidated supports only the Applicable disposition."
+            "de": "security-governance ist durch .specify/presets/security-governance/preset.yml am exakten Locator 'id: \"security-governance\"' belegt. Der am 2026-12-31 als Revalidated geprüfte Inhalt stützt ausschließlich die Einstufung Applicable.",
+            "en": "security-governance is bound to .specify/presets/security-governance/preset.yml at the exact locator 'id: \"security-governance\"'. The content observed on 2026-12-31 as Revalidated supports only the Applicable disposition."
           }
         }
       ],
       "rationale": {
-        "de": "security-governance 0.7.5 ist am exakten Preset-Locator inventarisiert und auf 65 Checklistenzeilen sowie 12 Feature-Gates abgebildet.",
-        "en": "security-governance 0.7.5 is inventoried at its exact preset locator and mapped to 65 checklist rows and 12 feature gates."
+        "de": "security-governance 0.7.7 ist am exakten Preset-Locator inventarisiert und auf 65 Checklistenzeilen sowie 12 Feature-Gates abgebildet.",
+        "en": "security-governance 0.7.7 is inventoried at its exact preset locator and mapped to 65 checklist rows and 12 feature gates."
       },
       "owner": "Spec Kit governance role",
       "reviewer": "Independent technical review role",

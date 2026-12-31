@@ -68,23 +68,23 @@ $script:ExpectedFamilyCounts = [ordered]@{
 }
 
 $script:ExpectedPresets = [ordered]@{
-    'a11y-governance' = @{ Version = '0.4.7'; Priority = 40; Standard = $true; Families = @('CL-01'); Gates = @('019', '020', '025') }
-    'agent-parity-governance' = @{ Version = '0.4.6'; Priority = 60; Standard = $true; Families = @('CL-09', 'CL-10', 'CL-12'); Gates = @('025', '026') }
-    'architecture-governance' = @{ Version = '0.6.6'; Priority = 20; Standard = $true; Families = @('CL-02', 'CL-04'); Gates = @('010', '015', '016', '017', '018') }
-    'autonomous-run-governance' = @{ Version = '0.4.12'; Priority = 70; Standard = $true; Families = @('CL-05', 'CL-09', 'CL-12'); Gates = @('001', '002', '027', '028', '029', '030', '031', '032', '033') }
-    'constitution-governance' = @{ Version = '0.1.5'; Priority = 5; Standard = $true; Families = @(); Gates = @('003') }
-    'cross-platform-governance' = @{ Version = '0.2.6'; Priority = 50; Standard = $true; Families = @('CL-05', 'CL-10'); Gates = @('021', '023', '026') }
-    'intake-authoring-governance' = @{ Version = '0.3.14'; Priority = 64; Standard = $true; Families = @('CL-09', 'CL-12'); Gates = @('001', '032', '033') }
-    'intake-review-governance' = @{ Version = '0.2.9'; Priority = 65; Standard = $true; Families = @('CL-08', 'CL-09', 'CL-12'); Gates = @('001', '028', '032') }
-    'intake-sequencing-governance' = @{ Version = '0.2.14'; Priority = 66; Standard = $true; Families = @('CL-09', 'CL-12'); Gates = @('001', '032', '033') }
-    'isaqb-architecture-governance' = @{ Version = '0.2.6'; Priority = 30; Standard = $true; Families = @('CL-02', 'CL-04'); Gates = @('010') }
-    'model-routing-governance' = @{ Version = '0.2.9'; Priority = 61; Standard = $true; Families = @('CL-09', 'CL-12'); Gates = @('001', '002') }
-    'parallel-autonomous-run-governance' = @{ Version = '0.2.13'; Priority = 80; Standard = $true; Families = @('CL-09', 'CL-12'); Gates = @('033') }
+    'a11y-governance' = @{ Version = '0.4.10'; Priority = 40; Standard = $true; Families = @('CL-01'); Gates = @('019', '020', '025') }
+    'agent-parity-governance' = @{ Version = '0.6.1'; Priority = 60; Standard = $true; Families = @('CL-09', 'CL-10', 'CL-12'); Gates = @('025', '026') }
+    'architecture-governance' = @{ Version = '0.6.8'; Priority = 20; Standard = $true; Families = @('CL-02', 'CL-04'); Gates = @('010', '015', '016', '017', '018') }
+    'autonomous-run-governance' = @{ Version = '0.7.1'; Priority = 70; Standard = $true; Families = @('CL-05', 'CL-09', 'CL-12'); Gates = @('001', '002', '027', '028', '029', '030', '031', '032', '033') }
+    'constitution-governance' = @{ Version = '0.2.2'; Priority = 5; Standard = $true; Families = @(); Gates = @('003') }
+    'cross-platform-governance' = @{ Version = '0.2.9'; Priority = 50; Standard = $true; Families = @('CL-05', 'CL-10'); Gates = @('021', '023', '026') }
+    'intake-authoring-governance' = @{ Version = '0.3.17'; Priority = 64; Standard = $true; Families = @('CL-09', 'CL-12'); Gates = @('001', '032', '033') }
+    'intake-review-governance' = @{ Version = '0.2.12'; Priority = 65; Standard = $true; Families = @('CL-08', 'CL-09', 'CL-12'); Gates = @('001', '028', '032') }
+    'intake-sequencing-governance' = @{ Version = '0.4.1'; Priority = 66; Standard = $true; Families = @('CL-09', 'CL-12'); Gates = @('001', '032', '033') }
+    'isaqb-architecture-governance' = @{ Version = '0.2.7'; Priority = 30; Standard = $true; Families = @('CL-02', 'CL-04'); Gates = @('010') }
+    'model-routing-governance' = @{ Version = '0.3.2'; Priority = 61; Standard = $true; Families = @('CL-09', 'CL-12'); Gates = @('001', '002') }
+    'parallel-autonomous-run-governance' = @{ Version = '0.5.1'; Priority = 80; Standard = $true; Families = @('CL-09', 'CL-12'); Gates = @('033') }
     # DE: Statistik belegt Dokumentationspflege, nicht die Erfüllung von Sicherheitskontrollen.
     # EN: Statistics support documentation maintenance, not fulfilment of security controls.
-    'project-statistics-governance' = @{ Version = '0.1.5'; Priority = 90; Standard = $true; Families = @(); Gates = @('025') }
-    'secure-development-assurance-governance' = @{ Version = '0.1.11'; Priority = 15; Standard = $true; Families = @('CL-01', 'CL-02', 'CL-03', 'CL-04', 'CL-05', 'CL-06', 'CL-07', 'CL-08', 'CL-09', 'CL-10', 'CL-11', 'CL-12'); Gates = @('003', '004', '005', '006', '007', '008', '009', '010', '011', '012', '013', '014', '015', '016', '017', '018', '026') }
-    'security-governance' = @{ Version = '0.7.5'; Priority = 10; Standard = $true; Families = @('CL-01', 'CL-03', 'CL-05', 'CL-07', 'CL-08'); Gates = @('008', '009', '010', '011', '012', '013', '014', '015', '016', '017', '018', '024') }
+    'project-statistics-governance' = @{ Version = '0.1.8'; Priority = 90; Standard = $true; Families = @(); Gates = @('025') }
+    'secure-development-assurance-governance' = @{ Version = '0.1.13'; Priority = 15; Standard = $true; Families = @('CL-01', 'CL-02', 'CL-03', 'CL-04', 'CL-05', 'CL-06', 'CL-07', 'CL-08', 'CL-09', 'CL-10', 'CL-11', 'CL-12'); Gates = @('003', '004', '005', '006', '007', '008', '009', '010', '011', '012', '013', '014', '015', '016', '017', '018', '026') }
+    'security-governance' = @{ Version = '0.7.7'; Priority = 10; Standard = $true; Families = @('CL-01', 'CL-03', 'CL-05', 'CL-07', 'CL-08'); Gates = @('008', '009', '010', '011', '012', '013', '014', '015', '016', '017', '018', '024') }
 }
 
 function Stop-GsdbValidation {
