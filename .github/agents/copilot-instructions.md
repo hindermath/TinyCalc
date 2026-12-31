@@ -126,8 +126,8 @@ For GitLab repositories, use the authenticated `glab` CLI first for equivalent a
 
 ## Governance-Pilot und Liefergrenzen / Governance pilot and delivery boundaries
 
-DE: Das 15er-Profil bindet Security 0.7.5, Architecture 0.6.6 und Intake
-Authoring 0.3.14 / Review 0.2.9 / Sequencing 0.2.14. Produkt, Werkzeuge und
+DE: Das 15er-Profil bindet Security 0.7.7, Architecture 0.6.8 und Intake
+Authoring 0.3.17 / Review 0.2.12 / Sequencing 0.4.1. Produkt, Werkzeuge und
 Organisation werden regulatorisch getrennt bewertet; Ausbildungszweck und
 AI-SBOM N/A ersetzen keine DS-GVO-/KI-VO-Anwendbarkeitspruefung.
 Unbekannte Rollen, Jurisdiktionen oder direkte/vertragliche Pflichten bleiben Open.
@@ -274,9 +274,9 @@ across Spec Kit updates.*
 
 DE: Level 0 und alle kanonischen Level-1/2-Ziele verwenden
 `constitution-fifteen-governance-presets`. Die 15 Presets enthalten
-`secure-development-assurance-governance` v0.1.11 (Priorität 15),
-`project-statistics-governance` v0.1.5 (90) und
-`constitution-governance` v0.1.5 (5). Die Quellrepos der Klasse
+`secure-development-assurance-governance` v0.1.13 (Priorität 15),
+`project-statistics-governance` v0.1.8 (90) und
+`constitution-governance` v0.2.2 (5). Die Quellrepos der Klasse
 `preset` bleiben ausgeschlossen. Für Verfassungsbefehle auf Level 1/2
 eine vertrauenswürdige Level-0-Quelle wählen. Installation ändert keine
 Verfassung und startet weder Messung noch Rollout. Die bestehende Statistik
@@ -284,9 +284,9 @@ bleibt maßgeblich. Keine Bewertung von Lernenden durch Statistik.
 
 EN: Level 0 and all canonical Level 1/2 targets use
 `constitution-fifteen-governance-presets`. The 15 presets include
-`secure-development-assurance-governance` v0.1.11 (priority 15),
-`project-statistics-governance` v0.1.5 (90) and
-`constitution-governance` v0.1.5 (5). Source repositories in the
+`secure-development-assurance-governance` v0.1.13 (priority 15),
+`project-statistics-governance` v0.1.8 (90) and
+`constitution-governance` v0.2.2 (5). Source repositories in the
 `preset` class stay excluded. Select a trusted Level 0 source for
 constitution commands on Levels 1/2. Installation does not change a
 constitution or start measurement or rollout. Existing statistics stay
